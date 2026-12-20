@@ -1,0 +1,181 @@
+agentHub · 专有软件许可 / Proprietary Software License
+Copyright © 2026 woody20100715-collab. All rights reserved.
+
+简体中文 · 繁體中文 · English · 日本語 · 한국어
+
+简体中文
+如译文存在差异，在适用法律允许的范围内，以简体中文版本为准。
+
+1. 权利与范围
+
+本许可适用于 agentHub 中由权利人享有权利的原创源代码、程序、界面设计、图形、启动动画、文档、安装程序及相关素材。所有未明确授予的权利均予保留。本许可不改变第三方作品或开源组件适用的许可条款。
+
+2. 使用许可
+
+经权利人合法授权取得本软件的用户，可在自己控制的设备上安装和运行所获版本，并可为本人恢复使用保留必要的备份。此许可为有限、非独占、不可转让、不可再许可的许可。取得访问权限、收到文件或能够读取源代码，本身不授予复制发布、修改或再授权的权利。
+
+3. 限制
+
+除适用法律强制允许、第三方许可另有规定或权利人事先书面同意的范围外，未经许可不得进行以下行为。
+
+- 修改、改编、翻译、移植、拆分、合并、二次开发、重制本软件或制作衍生作品。
+- 复制、镜像、公开、上传、转发、分发、转售、出租、出借、再许可或以其他方式向第三人提供软件、源代码、资源或修改版本。
+- 删除、遮蔽、替换或伪造作者署名、版权声明、来源信息、品牌标志及许可文件。
+- 将本软件或其有实质性的部分冒充本人或他人作品，以其他名称重新打包、换标发布、抢先登记、主张所有权或暗示官方授权。
+- 将本软件或其原创部分用于对外商业发行、贴牌产品、托管服务或收费转售。
+
+4. 第三方权利与用户资料
+
+第三方库、语音模型、客户端、商标和其他第三方内容归相应权利人所有，详见 THIRD_PARTY_NOTICES.md 和随附许可。本许可不限制用户依照第三方许可享有的权利，也不对用户的输入、工作文件、对话或生成结果主张所有权。
+
+5. 终止与责任
+
+违反本许可时，在适用法律允许的范围内，权利人可终止使用许可并要求停止侵权行为。终止后应停止未经授权的使用和传播。软件按现状提供，强制性法律规定的用户权利不受影响。使用前请自行备份重要文件并核对客户端权限。
+
+6. 授权联系
+
+额外使用、定制、合作或发布许可须由权利人书面确认。请通过 GitHub 账号 woody20100715-collab 联系权利人。未获回复不构成同意。
+
+────────────────────────────────────────
+繁體中文 · agentHub 專有軟體授權
+© 2026 woody20100715-collab。保留所有權利。
+
+如譯文有差異，在適用法律允許的範圍內，以簡體中文版本為準。
+
+1. 權利與範圍
+
+本授權適用於權利人享有權利的 agentHub 原創原始碼、程式、介面設計、圖形、啟動動畫、文件、安裝程式及相關素材。保留所有未明確授予的權利。本授權不變更適用於第三方作品或開放原始碼元件的條款。
+
+2. 使用授權
+
+經權利人合法授權取得本軟體的使用者，可在自己控制的裝置上安裝和執行所取得的版本，並可為自己復原使用而保留必要的備份。此授權有限、非專屬、不可轉讓且不可再授權。取得存取權、收到檔案或能閱讀原始碼，本身不授予複製發行、修改或再授權的權利。
+
+3. 限制
+
+除適用法律強制允許、第三方授權另有規定或權利人事先書面同意的範圍外，未經許可不得從事下列行為。
+
+- 修改、改編、翻譯、移植、拆分、合併、二次開發、重製本軟體或製作衍生作品。
+- 複製、鏡像、公開、上傳、轉傳、散布、轉售、出租、出借、再授權，或以其他方式向第三人提供軟體、原始碼、資源或修改版本。
+- 刪除、遮蔽、替換或偽造作者署名、著作權聲明、來源資訊、品牌標誌及授權文件。
+- 將本軟體或實質部分冒充自己或他人作品，以其他名稱重新封裝、換標發行、搶先登記、主張所有權或暗示官方授權。
+- 將本軟體或其原創部分用於對外商業發行、貼牌產品、託管服務或收費轉售。
+
+4. 第三方權利與使用者資料
+
+第三方函式庫、語音模型、用戶端、商標和其他第三方內容歸相應權利人所有，詳見 THIRD_PARTY_NOTICES.md 和隨附授權。本授權不限制使用者依第三方授權享有的權利，也不對使用者的輸入、工作檔案、對話或生成結果主張所有權。
+
+5. 終止與責任
+
+違反本授權時，在適用法律允許的範圍內，權利人可終止使用授權並要求停止侵權行為。終止後應停止未經授權的使用和散布。軟體按現況提供，法律強制保障的使用者權利不受影響。使用前請備份重要檔案並核對用戶端權限。
+
+6. 授權聯絡
+
+額外使用、客製化、合作或發行許可須由權利人書面確認。請透過 GitHub 帳號 woody20100715-collab 聯絡權利人。未獲回覆不代表同意。
+
+────────────────────────────────────────
+English · agentHub Proprietary Software License
+Copyright © 2026 woody20100715-collab. All rights reserved.
+
+If translations differ, the Simplified Chinese text governs to the extent permitted by applicable law.
+
+1. Scope and rights
+
+This license covers the original agentHub source code, programs, interface designs, graphics, startup animation, documentation, installer and related assets to the extent the rights holder owns the relevant rights. All rights not expressly granted are reserved. This license does not alter terms applicable to third-party works or open-source components.
+
+2. Permission to use
+
+A user who lawfully obtains the software with the rights holder’s authorization may install and run that version on devices under the user’s control and keep necessary backups for personal recovery. This permission is limited, nonexclusive, nontransferable and nonsublicensable. Access to the repository, receipt of files or the ability to read source code does not by itself confer rights to reproduce for distribution, modify or sublicense the software.
+
+3. Restrictions
+
+Except where mandatory law permits an act, a third-party license provides otherwise or the rights holder has given prior written consent, you may not do any of the following.
+
+- Modify, adapt, translate, port, split, combine, further develop, remake or create derivative works of the software.
+- Copy, mirror, publish, upload, forward, distribute, resell, rent, lend, sublicense or otherwise supply the software, source code, assets or modified versions to third parties.
+- Remove, obscure, replace or falsify author credits, copyright notices, provenance, branding or license files.
+- Claim the software or a substantial part of it as your own or someone else’s work, repackage it under another name, rebrand and release it, register it preemptively, claim ownership or imply official authorization.
+- Use the software or its original portions for commercial distribution, white-label products, hosted services or paid resale.
+
+4. Third-party rights and user data
+
+Third-party libraries, speech models, clients, trademarks and other content belong to their respective rights holders. See THIRD_PARTY_NOTICES.md and the accompanying licenses. This license does not restrict rights granted by third-party licenses or assert ownership of user inputs, work files, conversations or generated results.
+
+5. Termination and responsibility
+
+If you violate this license, the rights holder may terminate permission and require infringing activity to cease to the extent permitted by applicable law. After termination you must cease unauthorized use and distribution. The software is provided as is, without affecting mandatory statutory rights. Back up important files and check client permissions before use.
+
+6. Permissions
+
+Additional use, customization, collaboration or publication requires written confirmation from the rights holder. Contact woody20100715-collab on GitHub. Silence does not constitute consent.
+
+────────────────────────────────────────
+日本語 · agentHub 独自ソフトウェア使用許諾
+© 2026 woody20100715-collab。すべての権利を留保します。
+
+各言語版に相違がある場合、適用法令が認める範囲で簡体字中国語版を優先します。
+
+1. 権利と対象範囲
+
+本許諾は、権利者が権利を有する agentHub 独自のソースコード、プログラム、画面設計、画像、起動アニメーション、文書、インストーラーおよび関連素材に適用されます。明示的に許諾されていない権利はすべて留保されます。第三者の著作物やオープンソースの構成要素に適用される条件は変更されません。
+
+2. 使用許諾
+
+権利者の許可を得て適法に入手した利用者は、自ら管理する端末に当該バージョンをインストールして実行し、自身の復旧に必要なバックアップを保管できます。この許諾は限定的かつ非独占的であり、譲渡および再許諾はできません。リポジトリへのアクセス、ファイルの受領またはソースコードの閲覧だけでは、頒布目的の複製、変更、再許諾の権利は生じません。
+
+3. 制限
+
+適用法令の強行規定によって認められる場合、第三者のライセンスに別段の定めがある場合、または権利者が事前に書面で同意した場合を除き、以下の行為を禁止します。
+
+- 変更、翻案、翻訳、移植、分割、結合、二次開発、再制作または派生物の作成。
+- ソフトウェア、ソースコード、素材または変更版の複製、ミラーリング、公開、アップロード、転送、頒布、転売、賃貸、貸与、再許諾その他の第三者への提供。
+- 著作者名、著作権表示、出所情報、ブランド表示、許諾文書の削除、隠蔽、置換または偽造。
+- 本ソフトウェアまたは実質的な部分を自分もしくは他人の作品と偽る行為、別名での再包装、ブランドを変更した公開、先取り登録、所有権の主張、公式な許諾を受けたかのような表示。
+- 本ソフトウェアまたは独自部分の商業頒布、他社ブランド製品、ホスティングサービス、有償転売への利用。
+
+4. 第三者の権利と利用者のデータ
+
+第三者のライブラリ、音声モデル、クライアント、商標その他の内容は各権利者に帰属します。THIRD_PARTY_NOTICES.md と同梱の許諾文書を参照してください。第三者の許諾に基づく権利を制限せず、利用者の入力、作業ファイル、会話および生成結果に対する所有権を主張しません。
+
+5. 終了と責任
+
+違反があった場合、適用法令が認める範囲で権利者は使用許諾を終了し、侵害行為の停止を求めることができます。終了後は無許可の使用と頒布を停止してください。ソフトウェアは現状のまま提供され、法令により保障される利用者の権利には影響しません。使用前に重要なファイルをバックアップし、クライアントの権限を確認してください。
+
+6. 許諾の問い合わせ
+
+追加利用、カスタマイズ、協業または公開には権利者による書面での確認が必要です。GitHub の woody20100715-collab にお問い合わせください。返信がないことは同意を意味しません。
+
+────────────────────────────────────────
+한국어 · agentHub 독점 소프트웨어 사용 허가
+© 2026 woody20100715-collab. 모든 권리를 보유합니다.
+
+번역본 사이에 차이가 있으면 관련 법령이 허용하는 범위에서 중국어 간체 원문이 우선합니다.
+
+1. 권리와 범위
+
+이 사용 허가는 권리자가 권리를 보유한 agentHub의 독창적인 소스 코드, 프로그램, 화면 디자인, 그래픽, 시작 애니메이션, 문서, 설치 프로그램 및 관련 자료에 적용됩니다. 명시적으로 허용하지 않은 모든 권리는 권리자에게 있습니다. 제3자 저작물과 오픈 소스 구성 요소에 적용되는 조건은 변경되지 않습니다.
+
+2. 사용 허가
+
+권리자의 허가를 받아 적법하게 소프트웨어를 취득한 사용자는 직접 관리하는 기기에 해당 버전을 설치하고 실행하며 본인의 복구에 필요한 백업을 보관할 수 있습니다. 이 허가는 제한적이고 비독점적이며 양도하거나 재허가할 수 없습니다. 저장소 접근, 파일 수령 또는 소스 코드 열람만으로 배포 목적의 복제, 변경 또는 재허가 권한이 부여되지는 않습니다.
+
+3. 제한 사항
+
+관련 강행 법규가 허용하거나 제3자 라이선스에 별도 규정이 있거나 권리자가 사전에 서면으로 동의한 경우를 제외하고 다음 행위를 금지합니다.
+
+- 소프트웨어의 수정, 각색, 번역, 이식, 분할, 결합, 2차 개발, 재제작 또는 파생 저작물 작성.
+- 소프트웨어, 소스 코드, 자료 또는 수정본의 복제, 미러링, 공개, 업로드, 전달, 배포, 재판매, 대여, 대출, 재허가 또는 기타 제3자 제공.
+- 저자 표시, 저작권 고지, 출처 정보, 브랜드 표시 및 라이선스 파일의 삭제, 은폐, 교체 또는 위조.
+- 소프트웨어 또는 상당 부분을 본인이나 타인의 작품으로 사칭하거나 다른 이름으로 재포장하고 브랜드를 바꿔 배포하거나 선점 등록, 소유권 주장 또는 공식 허가를 받은 것처럼 표시하는 행위.
+- 소프트웨어 또는 독창적인 부분을 상업적 배포, 자체 상표 제품, 호스팅 서비스 또는 유료 재판매에 사용하는 행위.
+
+4. 제3자의 권리와 사용자 데이터
+
+제3자 라이브러리, 음성 모델, 클라이언트, 상표 및 기타 콘텐츠는 각 권리자에게 귀속됩니다. THIRD_PARTY_NOTICES.md 및 동봉된 라이선스를 참조하세요. 이 사용 허가는 제3자 라이선스가 부여한 권리를 제한하거나 사용자의 입력, 작업 파일, 대화 또는 생성 결과에 대한 소유권을 주장하지 않습니다.
+
+5. 종료와 책임
+
+위반 시 관련 법령이 허용하는 범위에서 권리자는 사용 허가를 종료하고 침해 행위의 중단을 요구할 수 있습니다. 종료 후 허가되지 않은 사용과 배포를 중단해야 합니다. 소프트웨어는 현 상태로 제공되며 법으로 보장되는 사용자의 권리에는 영향을 주지 않습니다. 사용 전에 중요한 파일을 백업하고 클라이언트 권한을 확인하세요.
+
+6. 허가 문의
+
+추가 사용, 맞춤 제작, 협업 또는 공개에는 권리자의 서면 확인이 필요합니다. GitHub의 woody20100715-collab 계정으로 문의하세요. 답변이 없다고 해서 동의한 것은 아닙니다.

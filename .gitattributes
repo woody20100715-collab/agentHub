@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bin binary
+*.ico binary
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.pptx binary
+*.docx binary
+*.zip binary
+*.dat binary
+*.dll binary
+*.onnx binary
+*.svg text eol=lf

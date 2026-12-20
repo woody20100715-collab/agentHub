@@ -1,0 +1,994 @@
+zh-CN	en-US	ja-JP	ko-KR	zh-TW
+文件	File	ファイル	파일	檔案
+编辑	Edit	編集	편집	編輯
+视图	View	表示	보기	檢視
+帮助	Help	ヘルプ	도움말	說明
+新建对话	New chat	新しいチャット	새 채팅	新增對話
+设置	Settings	設定	설정	設定
+退出	Quit	終了	종료	結束
+显示主窗口	Show main window	メイン画面を表示	메인 창 표시	顯示主視窗
+关闭到系统托盘	Close to system tray	閉じてもトレイに常駐	닫을 때 트레이로 이동	關閉至系統匣
+关闭窗口后继续运行任务，右键托盘图标可退出。	Keep tasks running when the window closes. Right-click the tray icon to quit.	ウィンドウを閉じてもタスクを続行します。終了するにはトレイアイコンを右クリックします。	창을 닫아도 작업을 계속합니다. 종료하려면 트레이 아이콘을 우클릭하세요.	關閉視窗後繼續執行任務，按右鍵點選系統匣圖示即可結束。
+托盘图标暂时不可用，窗口将保持打开	The tray is unavailable. The window will stay open.	トレイを利用できないためウィンドウを開いたままにします。	트레이를 사용할 수 없어 창을 열어 둡니다.	系統匣暫時無法使用，視窗將保持開啟
+保留所有权利。	All rights reserved.	無断転載・複製を禁じます。	모든 권리 보유.	保留所有權利。
+使用指南	User guide	使い方	사용 안내	使用指南
+许可条款	License	使用許諾	라이선스	授權條款
+剪切	Cut	切り取り	잘라내기	剪下
+复制	Copy	コピー	복사	複製
+粘贴	Paste	貼り付け	붙여넣기	貼上
+全选	Select all	すべて選択	모두 선택	全選
+返回应用	Back to app	アプリに戻る	앱으로 돌아가기	返回應用程式
+收起协作图	Hide graph	グラフを閉じる	그래프 숨기기	收合協作圖
+展开协作图	Show graph	グラフを表示	그래프 표시	展開協作圖
+查看对话	View chats	チャットを表示	채팅 보기	查看對話
+展开侧栏	Show sidebar	サイドバーを開く	사이드바 표시	展開側欄
+收起侧栏	Hide sidebar	サイドバーを閉じる	사이드바 숨기기	收合側欄
+外观	Appearance	外観	모양	外觀
+键盘快捷键	Keyboard shortcuts	キーボードショートカット	키보드 단축키	鍵盤快速鍵
+关于 agentHub	About agentHub	agentHub について	agentHub 정보	關於 agentHub
+还原	Restore	元のサイズに戻す	이전 크기로	還原
+最大化	Maximize	最大化	최대화	最大化
+最小化	Minimize	最小化	최소화	最小化
+搜索对话	Search chats	チャットを検索	채팅 검색	搜尋對話
+今天	Today	今日	오늘	今天
+昨天	Yesterday	昨日	어제	昨天
+过去 7 天	Last 7 days	過去7日間	지난 7일	過去 7 天
+更早	Earlier	それ以前	이전	更早
+对话选项	Chat options	チャットのオプション	채팅 옵션	對話選項
+应用	App	アプリ	앱	應用程式
+语言 偏好 输入 发送 回车 Enter 消息 工作目录 工作文件夹 新对话的默认文件夹 自选文件夹 文档 路径 保存位置 托盘 关闭 后台 退出	Language display preferences locale English Japanese Korean Chinese input send Enter default folder documents location chat tray close background quit	言語 表示 送信 入力 改行 新しいチャット フォルダー 書類 場所 トレイ 常駐 閉じる 終了	언어 설정 표시 입력 전송 엔터 폴더 문서 경로 채팅 트레이 닫기 백그라운드 종료	語言 偏好 輸入 傳送 換行 預設資料夾 文件 路徑 系統匣 背景 關閉 結束
+颜色 主题 系统 深色 浅色 黑白 模型 动画 启动动画 开场 粒子 预览	Color theme system dark light launch startup animation preview motion	色 テーマ システム ダーク ライト 起動 アニメーション プレビュー	색 테마 시스템 다크 라이트 시작 애니메이션 미리보기	顏色 主題 系統 深色 淺色 啟動動畫 預覽
+通知	Notifications	通知	알림	通知
+桌面通知 轮次 协作完成 任务完成 后台 聚焦 权限申请 批准 问题 客户端提问 补充信息 反馈请求与任务异常 执行失败 消息 提醒 通知提示音 声音 静音	Desktop background task completion permissions approval question feedback errors sound mute	デスクトップ バックグラウンド 完了 権限 質問 フィードバック 通知音	데스크톱 백그라운드 작업 완료 권한 질문 오류 소리 음소거	桌面 背景 完成 權限 核准 提問 意見回饋 提示音 靜音
+语音	Voice	音声	음성	語音
+听写 语音 语言 麦克风 录音 声音 离线 识别	Dictation speech language microphone recording offline recognition	音声入力 言語 マイク 録音 認識	받아쓰기 음성 언어 마이크 녹음 오프라인 인식	聽寫 語音 語言 麥克風 錄音 離線 辨識
+客户端 协作 角色 分工	Clients team collaboration roles assignment	クライアント チーム 役割 分担	클라이언트 팀 협업 역할 분담	用戶端 協作 角色 分工
+个性化	Personalization	カスタマイズ	개인 설정	個人化
+自定义背景 照片 图片 壁纸 透明度 磨砂 玻璃 导入照片 更换照片 移除背景	Background photo image wallpaper transparency opacity glass import replace remove	背景 写真 画像 壁紙 透明度 追加 削除 変更	배경 사진 이미지 배경화면 투명도 유리 가져오기 변경 제거	自訂背景 相片 圖片 桌布 透明度 匯入 更換 移除
+按键 快捷方式 自定义 热键 改键 恢复默认 新建对话 搜索对话 切换侧栏 切换标签页 搜索设置 返回应用	Keys shortcuts hotkeys reset customize chat sidebar tabs	キー ショートカット 初期設定 変更 タブ	키 단축키 기본값 복원 변경 탭	按鍵 快速鍵 自訂 還原預設 分頁
+数据与隐私	Data & privacy	データとプライバシー	데이터 및 개인정보	資料與隱私
+导入对话 导出对话 一键导出 聊天记录 备份 恢复 迁移 JSON 文件夹	Import export chat history backup restore transfer JSON folder	インポート エクスポート チャット 移行 履歴 バックアップ JSON	가져오기 내보내기 채팅 기록 백업 복원 JSON	匯入 匯出 對話 記錄 備份 還原 移轉 JSON
+对话 归档 取消归档 恢复 聊天记录	Chat archive unarchive restore history	アーカイブ チャット 履歴 復元	채팅 보관 해제 복원 기록	對話 封存 取消封存 還原
+设备存储	Device storage	デバイスのストレージ	기기 저장소	裝置儲存空間
+集成	Integrations	連携	연동	整合
+插件	Plugins	プラグイン	플러그인	外掛程式
+正在开发	In development	開発中	개발 중	開發中
+没有匹配的设置	No matching settings	一致する設定がありません	일치하는 설정이 없습니다	找不到相符的設定
+搜索设置	Search settings	設定を検索	설정 검색	搜尋設定
+搜索	Search	検索	검색	搜尋
+清空搜索	Clear search	検索をクリア	검색 지우기	清除搜尋
+设置应用语言和其他偏好	Choose your language and other preferences	表示言語やその他の設定を変更します	표시 언어 및 기타 환경설정을 변경합니다	設定應用程式語言和其他偏好
+应用语言	App language	アプリの言語	앱 언어	應用程式語言
+当前界面使用的语言	Choose the language used in agentHub	画面に表示する言語	화면에 표시할 언어	目前介面使用的語言
+按 Enter 发送	Send with Enter	Enter キーで送信	Enter로 전송	按 Enter 傳送
+关闭后，按 Enter 换行，按 Ctrl + Enter 发送	When off, Enter starts a new line and Ctrl + Enter sends.	オフの場合は Enter で改行し、Ctrl + Enter で送信します。	끄면 Enter로 줄을 바꾸고 Ctrl + Enter로 전송합니다.	關閉後，按 Enter 換行，按 Ctrl + Enter 傳送
+新对话的默认文件夹	Default folder for new chats	新しいチャットの既定フォルダー	새 채팅의 기본 폴더	新對話的預設資料夾
+更改文件夹	Change folder	フォルダーを変更	폴더 변경	變更資料夾
+显示模型名称	Show model names	モデル名を表示	모델 이름 표시	顯示模型名稱
+在客户端卡片中显示模型名称	Display model names on client cards	クライアントのカードにモデル名を表示します	클라이언트 카드에 모델 이름을 표시합니다	在用戶端卡片上顯示模型名稱
+减少动态效果	Reduce motion	動きを減らす	동작 줄이기	減少動態效果
+跳过启动动画，并暂停协作图连线和进度图标的动画	Skip the launch animation and pause animations for connections and progress icons.	起動アニメーションを省略し、接続線と進行状況アイコンの動きを止めます。	시작 애니메이션을 건너뛰고 연결선과 진행 아이콘의 움직임을 멈춥니다.	略過啟動動畫，並暫停協作圖連線和進度圖示的動畫
+选择界面主题	Choose a theme for the app	アプリのテーマを選択します	앱 테마를 선택합니다	選擇介面主題
+主题	Theme	テーマ	테마	主題
+跟随系统	Use system setting	システムに合わせる	시스템 설정 사용	跟隨系統
+浅色	Light	ライト	라이트	淺色
+深色	Dark	ダーク	다크	深色
+默认跟随 Windows 的应用主题。手动选择后，应用会记住你的设置。	By default, agentHub uses the Windows app theme. Your selection is saved automatically.	既定では Windows のアプリテーマに従います。選択したテーマは自動的に保存されます。	기본적으로 Windows 앱 테마를 사용합니다. 직접 선택한 테마는 자동으로 저장됩니다.	預設跟隨 Windows 的應用程式主題。手動選擇後會記住你的設定。
+管理当前对话使用的客户端	Manage the clients in this chat	このチャットで使用するクライアントを管理します	현재 채팅의 클라이언트를 관리합니다	管理目前對話使用的用戶端
+协作	Collaboration	共同作業	협업	協作
+检查安装、后台连通性和实际可用性	Check installation, connectivity and responses	インストール状況、接続、応答を確認します	설치, 연결 및 응답 상태를 확인합니다	檢查安裝、後端連線和實際回覆
+当前分工	Team roles	現在の役割	현재 역할	目前分工
+至少保留一名决策者和一名执行者，监督者可选	Keep at least one planner and one executor. A reviewer is optional.	計画担当と実行担当がそれぞれ1名以上必要です。確認担当は任意です。	계획 담당과 실행 담당은 각각 한 명 이상 필요합니다. 검토 담당은 선택 사항입니다.	至少保留一位決策者和一位執行者，監督者可選
+本地对话和客户端配置	Local chats and client settings	ローカルのチャットとクライアント設定	로컬 채팅 및 클라이언트 설정	本機對話和用戶端設定
+本机存储	Local storage	ローカルストレージ	로컬 저장소	本機儲存空間
+对话记录	Chat history	チャット履歴	채팅 기록	對話記錄
+使用当前 Windows 用户的加密保护保存草稿、任务与回复。删除对话会一并移除其记录。	Drafts, tasks and replies are encrypted for this Windows account. Deleting a chat removes its history.	下書き、タスク、回答はこの Windows アカウント用に暗号化されます。チャットを削除すると履歴も消えます。	초안, 작업 및 답변은 현재 Windows 계정으로 암호화됩니다. 채팅을 삭제하면 기록도 삭제됩니다.	草稿、任務和回覆使用目前 Windows 帳戶加密。刪除對話也會移除記錄。
+附件	Attachments	添付ファイル	첨부 파일	附件
+只保存文件位置和基本信息。临时目录中未修改的附件副本会在本轮结束后清理。	Only paths and basic details are saved. Unmodified temporary copies are removed after each turn.	場所と基本情報のみ保存します。変更していない一時コピーは処理後に削除します。	경로와 기본 정보만 저장합니다. 수정되지 않은 임시 사본은 작업 후 삭제됩니다.	只儲存檔案位置和基本資訊。每輪結束後會清除未修改的暫存副本。
+本机	Local	このデバイス	이 기기	本機
+本地记录位置	Storage location	保存場所	저장 위치	本機記錄位置
+当前窗口未开启保存	Saving is disabled in this window	このウィンドウでは保存が無効です	이 창에서는 저장이 꺼져 있습니다	此視窗未啟用儲存
+{0} 个对话	Chats · {0}	チャット {0} 件	채팅 {0}개	{0} 個對話
+已启用 {0}	Now using {0}	{0} に変更しました	{0} 적용됨	已使用 {0}
+当前对话选项	Chat options	チャットのオプション	채팅 옵션	目前對話選項
+协作图	Team graph	チーム図	협업 그래프	協作圖
+想让团队一起完成什么？	What should the team work on?	チームで何に取り組みますか？	팀과 함께 무엇을 할까요?	想讓團隊一起完成什麼？
+发送后将调用当前分工中的客户端	Your task will go to the clients on this team.	送信すると、このチームのクライアントが作業を開始します。	보내면 현재 팀의 클라이언트가 작업을 시작합니다.	傳送後，將由目前分工中的用戶端處理
+检查客户端	Check clients	クライアントを確認	클라이언트 확인	檢查用戶端
+选择工作文件夹	Choose work folder	作業フォルダーを選択	작업 폴더 선택	選擇工作資料夾
+已复制到剪贴板	Copied to clipboard	クリップボードにコピーしました	클립보드에 복사했습니다	已複製到剪貼簿
+无法访问剪贴板，请关闭占用剪贴板的程序后重试	Clipboard busy. Close other apps using it and try again.	クリップボードを使用中のアプリを閉じて、もう一度お試しください。	클립보드를 사용하는 앱을 닫고 다시 시도하세요.	無法存取剪貼簿，請關閉佔用剪貼簿的程式後重試
+工作目录	Working directory	作業ディレクトリ	작업 디렉터리	工作目錄
+已核实的写入文件	Verified file writes	書き込みを確認したファイル	쓰기가 확인된 파일	已核實的寫入檔案
+目录内文件变化	File changes	ファイルの変更	파일 변경 사항	目錄內檔案變更
+分配的任务	Assigned task	割り当てたタスク	배정된 작업	指派的任務
+客户端回复	Client reply	クライアントの回答	클라이언트 응답	用戶端回覆
+客户端回复会在这一步完成后显示。	The reply will appear when this step finishes.	このステップが完了すると、回答が表示されます。	이 단계가 완료되면 응답이 표시됩니다.	此步驟完成後會顯示用戶端回覆。
+复制回复	Copy reply	回答をコピー	답변 복사	複製回覆
+较长的代码已折叠。	Long code blocks are collapsed.	長いコードを折りたたみました。	긴 코드를 접었습니다.	已收合較長的程式碼。
+复制摘要	Copy summary	要約をコピー	요약 복사	複製摘要
+复制本轮回复	Copy reply	この回答をコピー	이번 답변 복사	複製本輪回覆
+查看完整结果	Full result	結果の全文	전체 결과 보기	查看完整結果
+重新编辑	Edit again	再編集	다시 편집	重新編輯
+更换工作文件夹	Change folder	作業フォルダーを変更	작업 폴더 변경	變更工作資料夾
+补充回答	Add details	回答を追加	답변 추가	補充回答
+正在准备工作目录并核对客户端…	Preparing the work folder and checking clients…	作業フォルダーを準備し、クライアントを確認中…	작업 폴더 준비 및 클라이언트 확인 중…	正在準備工作目錄並核對用戶端…
+移除附件	Remove attachment	添付ファイルを削除	첨부 파일 제거	移除附件
+协作进度	Team progress	チームの進捗	협업 진행 상황	協作進度
+收起步骤	Collapse steps	手順を閉じる	단계 접기	收合步驟
+展开步骤	Expand steps	手順を表示	단계 펼치기	展開步驟
+停止本轮任务	Stop this task	今回のタスクを停止	현재 작업 중지	停止本輪任務
+任务输入框	Task input	タスク入力	작업 입력	任務輸入框
+输入任务，或 @ 指定客户端…	Enter a task or @mention a client…	タスクを入力するか、@でクライアントを指定…	작업을 입력하거나 @로 클라이언트 지정…	輸入任務，或用 @ 指定用戶端…
+添加附件	Attach file	ファイルを添付	파일 첨부	新增附件
+指定客户端	Choose a client	クライアントを指定	클라이언트 지정	指定用戶端
+自定义分工	Custom team	カスタム	사용자 지정	自訂分工
+默认分工	Default team	既定のチーム	기본 팀	預設分工
+调整客户端分工	Edit team roles	役割を変更	역할 조정	調整用戶端分工
+停止任务	Stop task	タスクを停止	작업 중지	停止任務
+发送  Enter	Send  Enter	送信  Enter	전송  Enter	傳送  Enter
+发送  Ctrl+Enter	Send  Ctrl+Enter	送信  Ctrl+Enter	전송  Ctrl+Enter	傳送  Ctrl+Enter
+开始听写	Start dictation	音声入力を開始	받아쓰기 시작	開始聽寫
+缩小	Zoom out	縮小	축소	縮小
+放大	Zoom in	拡大	확대	放大
+适应画布	Fit to canvas	画面に合わせる	화면에 맞추기	符合畫布
+重置缩放	Reset zoom	ズームをリセット	확대 비율 초기화	重設縮放
+自动布局	Auto layout	自動配置	자동 배치	自動配置
+agentHub，调整分工	agentHub, edit roles	agentHub の役割を変更	agentHub 역할 조정	agentHub，調整分工
+汇总中	Summarizing	要約中	요약 중	彙整中
+分析目标，确定方案与优先级	Set priorities and plan the work	目標を分析し、方針と優先順位を決めます	목표를 분석하고 계획과 우선순위를 정합니다	分析目標，確定方案與優先順序
+按方案处理任务，返回结果	Carry out the plan and report the result	計画に沿って作業し、結果を返します	계획을 실행하고 결과를 보고합니다	按方案處理任務，回報結果
+检查结果，核对任务要求	Check results against requirements	要件を満たすか結果を確認します	결과가 요구 사항에 맞는지 확인합니다	檢查結果，核對任務需求
+任务正在运行，停止或完成后可以调整分工	Wait for the task to finish or stop it before editing roles.	処理が完了するか、停止してから役割を変更してください。	작업이 끝날 때까지 기다리거나 중지한 후 역할을 변경하세요.	任務正在進行，停止或完成後可調整分工
+请保留决策者和执行者，一个配置只能分配一次	Keep a planner and executor. Assign each profile only once.	計画担当と実行担当が必要です。同じ設定は重複して使えません。	계획 및 실행 담당을 유지하고 각 프로필을 한 번만 배정하세요.	請保留決策者和執行者，每個設定只能指派一次
+请等本轮完成，或先停止任务	Wait for this task to finish or stop it first.	タスクの完了を待つか、先に停止してください。	현재 작업이 끝날 때까지 기다리거나 중지하세요.	請等本輪完成，或先停止任務
+请先输入任务或添加附件	Enter a task or attach a file.	タスクを入力するか、ファイルを添付してください。	작업을 입력하거나 파일을 첨부하세요.	請先輸入任務或新增附件
+正在检查所选客户端，请稍候	Checking selected clients. Please wait.	選択したクライアントを確認しています。	선택한 클라이언트를 확인 중입니다.	正在檢查所選用戶端，請稍候
+请先停止当前任务	Stop the current task first.	先にタスクを停止してください。	현재 작업을 먼저 중지하세요.	請先停止目前的任務
+请先处理输入框里的草稿	Finish editing the current draft first.	先に入力中の下書きを処理してください。	먼저 현재 초안 편집을 마치세요.	請先處理輸入框裡的草稿
+已恢复到输入框，确认分工后可再次发送	Draft restored. Check roles before sending again.	下書きを復元しました。役割を確認して再送信できます。	초안을 복원했습니다. 역할을 확인한 후 다시 보내세요.	已還原到輸入框，確認分工後可再次傳送
+正在停止本轮任务…	Stopping task…	タスクを停止中…	작업 중지 중…	正在停止本輪任務…
+进行中	Running	実行中	진행 중	進行中
+已完成	Done	完了	완료	已完成
+失败	Failed	失敗	실패	失敗
+未执行	Skipped	スキップ	건너뜀	未執行
+待处理	Needs input	要対応	입력 필요	待處理
+欢迎使用 agentHub	Welcome to agentHub	agentHub へようこそ	agentHub에 오신 것을 환영합니다	歡迎使用 agentHub
+agentHub 启动动画，播放完成后进入应用	agentHub launch animation. The app opens when playback finishes.	agentHub の起動アニメーション。再生が終わるとアプリが開きます。	agentHub 시작 애니메이션. 재생이 끝나면 앱이 열립니다.	agentHub 啟動動畫，播放完成後進入應用程式
+预览	Preview	プレビュー	미리보기	預覽
+启动时播放动画	Play animation on launch	起動時にアニメーションを再生	시작 시 애니메이션 재생	啟動時播放動畫
+启动	Startup	起動時	시작	啟動
+启动动画	Launch animation	起動アニメーション	시작 애니메이션	啟動動畫
+已开启「减少动态效果」，启动时会跳过动画。	Reduce motion is on. The launch animation will be skipped.	動きを減らす設定のため、起動アニメーションは再生されません。	동작 줄이기가 켜져 있어 시작 애니메이션을 건너뜁니다.	已啟用「減少動態效果」，啟動時會略過動畫。
+启动时播放「星轨」，粒子散开后显示主界面。	Play “Star Trails” on launch. The particles disperse to reveal the app.	起動時に「星の軌跡」を再生し、粒子が散るとメイン画面が現れます。	시작할 때 ‘별의 궤적’을 재생합니다. 입자가 흩어지며 메인 화면이 나타납니다.	啟動時播放「星軌」，粒子散開後顯示主畫面。
+决策者	Planner	計画担当	계획 담당	決策者
+执行者	Executor	実行担当	실행 담당	執行者
+监督者	Reviewer	確認担当	검토 담당	監督者
+{0}的过程	Progress for {0}	{0} の進捗	{0} 진행 상황	{0} 的過程
+{0}记录	{0} details	{0}の記録	{0} 기록	{0}記錄
+查看 {0} 的{1}记录	{0} · {1} details	{0} の{1}記録を表示	{0}의 {1} 기록 보기	查看 {0} 的{1}記錄
+{0} 正在{1}…	{0} · {1} in progress…	{0} が{1}中…	{0} · {1} 진행 중…	{0} 正在{1}…
+模型  {0}    思考强度  {1}	Model  {0}    Effort  {1}	モデル  {0}    推論の強度  {1}	모델  {0}    추론 강도  {1}	模型  {0}    思考強度  {1}
+目录一致	Folder verified	フォルダー確認済み	폴더 확인됨	目錄一致
+仅保留了文件名，发送前请重新添加	Only the name is saved. Attach the file again before sending.	ファイル名のみ保存されています。送信前に添付し直してください。	이름만 저장되었습니다. 보내기 전에 파일을 다시 첨부하세요.	只保留檔名，傳送前請重新新增
+我的补充	More details	補足	추가 정보	我的補充
+建议	Advice	提案	제안	建議
+决策	Planning	計画	계획	決策
+执行	Execution	実行	실행	執行
+监督	Review	確認	검토	監督
+汇总	Summary	集約	요약	彙整
+仅文本	Text only	テキストのみ	텍스트만	純文字
+本轮可写	Write enabled	書き込み可	쓰기 가능	本輪可寫
+只读	Read only	読み取り専用	읽기 전용	唯讀
+点击检查按钮，或选择单个客户端查看详情。	Run a check or select a client for details.	チェックを実行するか、クライアントの詳細を開いてください。	검사를 실행하거나 클라이언트 세부 정보를 확인하세요.	點選檢查按鈕，或選擇用戶端查看詳細資料。
+未找到	Not found	未検出	찾을 수 없음	找不到
+检查中	Checking	確認中	확인 중	檢查中
+可用	Ready	利用可能	사용 가능	可用
+已连通	Connected	接続済み	연결됨	已連線
+已安装	Installed	導入済み	설치됨	已安裝
+副本	Copy	コピー	사본	副本
+移除	Remove	削除	제거	移除
+已移除客户端配置，未卸载本机程序。	Profile removed. The app is still installed.	設定を削除しました。アプリはインストールされたままです。	프로필을 제거했습니다. 앱은 설치되어 있습니다.	已移除用戶端設定，本機程式仍然保留。
+移除配置	Remove profile	設定を削除	프로필 제거	移除設定
+新建客户端	New client	新規クライアント	새 클라이언트	新增用戶端
+调整分工	Edit roles	役割を変更	역할 편집	調整分工
+一键检查安装	Scan installs	一括検出	설치 확인	一鍵檢查安裝
+检查连通性	Test connection	接続確認	연결 확인	檢查連線
+检查可用性	Test response	応答確認	응답 확인	檢查可用性
+停止检查	Stop checks	確認を停止	검사 중지	停止檢查
+安装检查覆盖全部客户端。连通性和可用性检查当前列表，可用性测试可能消耗额度。	Installation scans include all clients. Connection and response tests use the current list. Response tests may use credits.	インストールは全件、接続と応答は表示中のクライアントを確認します。応答テストは利用枠を消費する場合があります。	설치 확인은 모든 클라이언트에, 연결 및 응답 확인은 현재 목록에 적용됩니다. 응답 확인 시 이용량이 차감될 수 있습니다.	安裝檢查涵蓋所有用戶端。連線和可用性檢查目前清單，實際測試可能消耗額度。
+搜索客户端或命令	Search clients or commands	クライアントやコマンドを検索	클라이언트 또는 명령 검색	搜尋用戶端或命令
+清除客户端搜索	Clear client search	検索をクリア	클라이언트 검색 지우기	清除用戶端搜尋
+全部客户端	All clients	すべてのクライアント	모든 클라이언트	所有用戶端
+仅已安装	Installed only	導入済みのみ	설치된 항목만	僅已安裝
+客户端	Client	クライアント	클라이언트	用戶端
+安装状态	Installation	インストール	설치 상태	安裝狀態
+连通性	Connection	接続	연결	連線
+可用性	Response	応答	응답	可用性
+操作	Actions	操作	작업	操作
+客户端管理	Clients	クライアント管理	클라이언트 관리	用戶端管理
+网关请求失败	Gateway request failed	ゲートウェイ要求失敗	게이트웨이 요청 실패	閘道要求失敗
+网关异常	Gateway error	ゲートウェイ異常	게이트웨이 오류	閘道異常
+强度	Effort	強度	강도	強度
+强度不符	Wrong effort	強度不一致	강도 불일치	強度不符
+版本未识别	Unknown version	バージョン不明	알 수 없는 버전	版本未識別
+版本异常	Version error	バージョン異常	버전 오류	版本異常
+模型异常	Model error	モデル異常	모델 오류	模型異常
+授权	Authorization	認証	인증	授權
+需选模型	Pick model	モデル未選択	모델 필요	需選模型
+额度受限	Quota limit	利用制限	할당량 제한	額度受限
+网络异常	Network error	接続エラー	네트워크 오류	網路異常
+不可用	Unavailable	利用不可	사용 불가	無法使用
+路径无效	Invalid path	パスが無効	잘못된 경로	路徑無效
+缺少入口	Missing CLI	CLI なし	CLI 없음	缺少入口
+待检查	Not tested	未確認	미확인	待檢查
+已跳过	Skipped	対象外	건너뜀	已略過
+测试中	Testing	テスト中	테스트 중	測試中
+显示全部	Show all	すべて表示	모두 표시	顯示全部
+已开启	On	オン	켜짐	已開啟
+已关闭	Off	オフ	꺼짐	已關閉
+由 DSH 使用已保存的授权	Let DSH use saved credentials	DSH の保存済み認証を使用	DSH에 저장된 인증 사용	允許 DSH 使用已儲存的授權
+浏览	Browse	参照	찾아보기	瀏覽
+选择桌面程序	Select desktop app	デスクトップアプリを選択	데스크톱 앱 선택	選擇桌面程式
+浏览桌面程序	Browse desktop apps	デスクトップアプリを参照	데스크톱 앱 찾아보기	瀏覽桌面程式
+桌面程序	Desktop app	デスクトップアプリ	데스크톱 앱	桌面程式
+留空自动识别桌面程序	Leave blank to detect the desktop app	空欄でデスクトップアプリを自動検出	비워 두면 데스크톱 앱 자동 감지	留空自動偵測桌面程式
+程序路径	Program path	プログラムのパス	프로그램 경로	程式路徑
+启用后，DSH 后台可使用已保存的账号或 API 授权。只对本次启动生效，中枢不读取密钥。	Allows DSH to use its saved account or API authorization for this launch. agentHub does not read the key.	今回の起動に限り、DSH が保存済みのアカウントや API 認証を使用します。agentHub はキーを読み取りません。	이번 실행에서 DSH가 저장한 계정 또는 API 인증을 사용합니다. agentHub는 키를 읽지 않습니다.	啟用後，DSH 後端可使用已儲存的帳戶或 API 授權。僅本次啟動生效，中樞不會讀取金鑰。
+后台命令（可选）	CLI path (optional)	CLI のパス（任意）	CLI 경로(선택 사항)	後端命令（選填）
+客户端类型	Client type	クライアントの種類	클라이언트 유형	用戶端類型
+客户端名称	Client name	クライアント名	클라이언트 이름	用戶端名稱
+例如 Codex · 代码审查	Example · Codex code review	例 · Codex コードレビュー	예 · Codex 코드 검토	例如 Codex · 程式碼審查
+留空自动检测安装位置	Leave blank to detect automatically	空欄で自動検出	비워 두면 자동 감지	留空自動偵測安裝位置
+保存后可在详情中设置默认模型和思考强度。请仅选择可信程序，登录和授权由客户端管理。	After saving, set the model and reasoning effort in Details. Only select trusted programs. The client manages sign-in and permissions.	保存後、詳細でモデルと推論の強度を設定できます。信頼できるプログラムを選んでください。ログインと認証は各クライアントが管理します。	저장 후 세부 정보에서 모델과 추론 강도를 설정하세요. 신뢰할 수 있는 프로그램을 선택하세요. 로그인과 인증은 클라이언트에서 관리합니다.	儲存後可在詳細資料中設定預設模型和思考強度。請僅選擇信任的程式，登入和授權由用戶端管理。
+请输入不含 @ 的客户端名称	Enter a name without @.	@ を含まない名前を入力してください。	@가 없는 이름을 입력하세요.	請輸入不含 @ 的用戶端名稱
+已有同名客户端，请为它设置另一个名称	This client name is taken. Choose another.	使用済みの名前です。別の名前を入力してください。	이미 사용 중인 이름입니다. 다른 이름을 입력하세요.	用戶端名稱已存在，請換一個名稱
+请选择有效的本机程序文件	Choose a valid local executable.	有効なローカルプログラムを選択してください。	유효한 로컬 프로그램 파일을 선택하세요.	請選擇有效的本機程式檔案
+配置客户端	Edit client	クライアント設定	클라이언트 설정	設定用戶端
+保存	Save	保存	저장	儲存
+模型与强度	Model & effort	モデルと強度	모델 및 강도	模型與強度
+本机安装	Local installation	インストール先	로컬 설치	本機安裝
+后台连通性	Backend connection	バックエンド接続	백엔드 연결	後端連線
+尚未检查后台接口。	Connection has not been tested.	接続はまだ確認していません。	아직 연결을 확인하지 않았습니다.	尚未檢查後端介面。
+实际可用性	Response test	応答テスト	응답 테스트	實際可用性
+尚未发起真实测试。	No response test yet.	応答はまだ確認していません。	아직 응답을 테스트하지 않았습니다.	尚未進行實際測試。
+可用性测试只发送随机校验短句，可能消耗客户端额度。	A response test sends a random code and may use credits.	ランダムな確認コードを送信します。利用枠を消費する場合があります。	임의의 확인 코드를 전송하며 이용량이 차감될 수 있습니다.	可用性測試只傳送隨機驗證短碼，可能消耗用戶端額度。
+请在 ZCode 为后台入口选择模型。如果桌面端已选择，请确认 ZCode CLI 的 /model 设置，再单独复测。	Select a model in ZCode. If one is set on desktop, check /model in ZCode CLI and test again.	ZCode でモデルを選択します。デスクトップで設定済みなら ZCode CLI の /model を確認し、再テストしてください。	ZCode에서 모델을 선택하세요. 데스크톱에서 선택했다면 ZCode CLI의 /model을 확인하고 다시 테스트하세요.	請在 ZCode 選擇後端模型。桌面版已選擇時，請確認 ZCode CLI 的 /model 設定後複測。
+打开 DSH → 设置 → 模型，登录 DeepSeek 账号或配置 API 密钥，先在 DSH 发送一句话，成功后回这里复测。	Sign in or set an API key in DSH settings under Models. Try a message in DSH, then retest here.	DSH の設定でモデルを開き、ログインまたは API キーを設定します。DSH で送信できたら再テストしてください。	DSH 설정의 모델에서 로그인하거나 API 키를 설정하세요. DSH에서 메시지를 보낸 후 다시 테스트하세요.	開啟 DSH → 設定 → 模型，登入帳戶或設定 API 金鑰，在 DSH 測試成功後再回來複測。
+可在「配置」中允许 DSH 使用已保存的授权，再单独复测。	Allow DSH to use its saved sign-in in Setup, then retest.	設定で DSH の保存済み認証を有効にし、再テストしてください。	설정에서 DSH에 저장된 인증 사용을 허용한 후 다시 테스트하세요.	在「設定」中允許 DSH 使用已儲存的授權，再單獨複測。
+移除此配置	Remove profile	この設定を削除	프로필 제거	移除此設定
+配置	Setup	構成	구성	設定檔
+返回	Back	戻る	뒤로	返回
+客户端详情	Client details	クライアントの詳細	클라이언트 세부 정보	用戶端詳細資料
+没有可检查的后台入口，请先检查安装	No CLI found. Check installations first.	CLI がありません。先にインストールを確認してください。	CLI가 없습니다. 먼저 설치를 확인하세요.	沒有可檢查的後端入口，請先檢查安裝
+所选客户端正在处理任务，请在任务结束后检查	A selected client is busy. Wait for its task to finish.	選択したクライアントのタスクが完了するまでお待ちください。	선택한 클라이언트의 작업이 끝난 후 확인하세요.	所選用戶端正在處理任務，請在結束後檢查
+安装检查	Installation check	インストール確認	설치 검사	安裝檢查
+连通性检查	Connection test	接続確認	연결 검사	連線檢查
+可用性检查	Response test	応答確認	응답 검사	可用性檢查
+进行中…	Running…	実行中…	진행 중…	進行中…
+检查已停止	Check stopped	確認を停止しました	검사를 중지했습니다	檢查已停止
+{0:HH:mm:ss}   {1}   {2} / {3} 通过   {4}	{0:HH:mm:ss}   {1}   {2} / {3} passed   {4}	{0:HH:mm:ss}   {1}   {2} / {3} 件成功   {4}	{0:HH:mm:ss}   {1}   {2} / {3} 통과   {4}	{0:HH:mm:ss}   {1}   {2} / {3} 通過   {4}
+点击详情查看处理方法	See details for next steps	詳細から対処方法を確認してください	세부 정보에서 조치 방법을 확인하세요	點選詳細資料查看處理方式
+正在验证后台接口…	Checking backend…	バックエンドを確認中…	백엔드 확인 중…	正在驗證後端介面…
+后台已响应，已核对任务接口和版本。	Backend responded. Interface and version verified.	応答があり、インターフェースとバージョンを確認しました。	백엔드 응답, 인터페이스 및 버전을 확인했습니다.	後端已回應，已核對任務介面和版本。
+客户端已正确返回本次随机校验短码。	The client returned the correct verification code.	クライアントが正しい確認コードを返しました。	클라이언트에서 올바른 확인 코드를 반환했습니다.	用戶端已正確回傳本次隨機驗證短碼。
+{0} / {1} 已安装	{0} / {1} installed	{0} / {1} 導入済み	{0} / {1} 설치됨	{0} / {1} 已安裝
+匹配 {0} 项	Matches · {0}	{0} 件一致	검색 결과 {0}개	符合 {0} 項
+已检查 {0}，剩余 {1} 项	Checked {0} · {1} left	{0} を確認済み · 残り {1} 件	{0} 확인 완료 · {1}개 남음	已檢查 {0}，剩餘 {1} 項
+选择 {0} 的本机入口	Choose an executable for {0}	{0} の実行ファイルを選択	{0} 실행 파일 선택	選擇 {0} 的本機入口
+已添加 {0}	Added {0}	{0} を追加しました	{0} 추가됨	已新增 {0}
+已保存「{0}」的配置，请重新检查连通性和可用性。	Saved {0}. Test its connection and response again.	「{0}」を保存しました。接続と応答を再確認してください。	{0} 설정을 저장했습니다. 연결과 응답을 다시 확인하세요.	已儲存「{0}」的設定，請重新檢查連線和可用性。
+上次实测	Last test	前回のテスト	마지막 검사	上次實測
+检查失败	Check failed	確認失敗	검사 실패	檢查失敗
+后台入口	CLI path	CLI のパス	CLI 경로	後端入口
+确定从中枢移除「{0}」吗？本机程序和历史任务记录会保留。	Remove “{0}” from agentHub? The app and task history will stay on this PC.	「{0}」を agentHub から削除しますか？アプリとタスク履歴は残ります。	agentHub에서 ‘{0}’을 제거할까요? 로컬 앱과 작업 기록은 유지됩니다.	確定從中樞移除「{0}」嗎？本機程式和歷史任務記錄會保留。
+已创建独立配置「{0}」，使用原客户端的账号	Created “{0}” using the original client’s account.	元のアカウントで「{0}」を作成しました。	기존 계정을 사용하는 프로필 ‘{0}’을 만들었습니다.	已建立獨立設定「{0}」，沿用原用戶端的帳戶
+「{0}」仍在使用此配置，请先更换分工	“{0}” uses this profile. Change its team first.	「{0}」で使用中です。先に役割を変更してください。	‘{0}’에서 사용 중입니다. 먼저 역할을 변경하세요.	「{0}」仍在使用此設定，請先變更分工
+已归档的「{0}」仍在使用此配置，请先取消归档并更换分工	Unarchive “{0}” and change its team first.	「{0}」のアーカイブを解除して役割を変更してください。	‘{0}’의 보관을 해제하고 먼저 역할을 변경하세요.	已封存的「{0}」仍在使用此設定，請先取消封存並變更分工
+常规	General	一般	일반	常規
+重命名	Rename	名前を変更	이름 바꾸기	重新命名
+归档	Archive	アーカイブ	보관	封存
+请输入对话名称	Enter a chat name.	チャット名を入力してください。	채팅 이름을 입력하세요.	請輸入對話名稱
+重命名对话	Rename chat	チャット名を変更	채팅 이름 변경	重新命名對話
+对话名称	Chat name	チャット名	채팅 이름	對話名稱
+请先停止这个对话的任务	Stop the task in this chat first.	このチャットのタスクを先に停止してください。	이 채팅의 작업을 먼저 중지하세요.	請先停止這個對話的任務
+删除	Delete	削除	삭제	刪除
+没有匹配的对话	No matching chats	一致するチャットがありません	일치하는 채팅이 없습니다	沒有符合的對話
+搜索对话标题或任务内容	Search titles or task text	タイトルやタスクの内容で検索	제목 또는 작업 내용 검색	搜尋對話標題或任務內容
+更换	Replace	変更	교체	更換
+未添加监督者，执行完成后直接返回结果。	Without a reviewer, results are returned directly.	確認担当がいないため、実行結果を直接返します。	검토 담당이 없어 실행 결과를 바로 반환합니다.	未新增監督者，執行完成後直接回傳結果。
+查看	View	表示	보기	檢視
+所有客户端均已分配，可新增客户端或移除已有成员。	All clients are assigned. Add a client or remove a member.	全クライアントが割り当て済みです。追加または解除してください。	모두 배정되었습니다. 클라이언트를 추가하거나 팀원을 제거하세요.	所有用戶端均已指派，可新增用戶端或移除成員。
+恢复默认分工	Reset team	既定の役割に戻す	기본 역할 복원	還原預設分工
+已恢复一名决策者和一名执行者	Restored one planner and one executor.	計画担当と実行担当を1名ずつに戻しました。	계획 및 실행 담당을 한 명씩 복원했습니다.	已還原一位決策者和一位執行者
+新增客户端	New client	クライアントを追加	새 클라이언트	新增用戶端
+未分配	Unassigned	未割り当て	미배정	未指派
+使用已有客户端的新会话	New session with an existing client	既存クライアントの新しいセッション	기존 클라이언트로 새 세션 시작	使用現有用戶端的新工作階段
+将新建独立配置，沿用所选客户端的账号、模型和额度。	A separate profile will use this client’s account, model and quota.	同じアカウント、モデル、利用枠を使う独立した設定を作成します。	이 클라이언트의 계정, 모델 및 할당량을 사용하는 별도 프로필을 만듭니다.	將建立獨立設定，沿用選定用戶端的帳戶、模型和額度。
+新建并使用	Create & use	作成して使用	만들어 사용	建立並使用
+尚未就绪	Not ready	準備未完了	준비 안 됨	尚未就緒
+返回分工	Back to roles	役割に戻る	역할로 돌아가기	返回分工
+上次检查发现以下成员无法接收任务，消息仍保留在输入框。	These clients could not receive tasks in the last check. Your draft is still here.	前回の確認で次のクライアントはタスクを受信できませんでした。下書きは残っています。	지난 검사에서 다음 클라이언트가 작업을 받을 수 없었습니다. 초안은 유지됩니다.	上次檢查發現以下成員無法接收任務，訊息仍保留在輸入框。
+仍要重试	Retry anyway	再試行	다시 시도	仍要重試
+有客户端需要处理	Some clients need attention	確認が必要なクライアント	확인이 필요한 클라이언트	有用戶端需要處理
+发送时会将任务、必要的近期对话和所选资料交给团队成员。各客户端自行连接服务，可能消耗额度。请勿输入密钥。	The team receives the task, relevant recent context and selected files. Each client connects to its own service and may use credits. Keep secrets out of chats.	タスク、必要な直近の履歴と選択した資料をチームに送ります。各クライアントは自分のサービスに接続し、利用枠を消費する場合があります。秘密鍵は入力しないでください。	작업, 필요한 최근 대화 및 선택한 자료가 팀에 전송됩니다. 각 클라이언트는 자체 서비스에 연결하며 이용량이 차감될 수 있습니다. 비밀 키를 입력하지 마세요.	傳送時會將任務、必要的近期對話和所選資料交給團隊成員。各用戶端自行連線至服務，可能消耗額度。請勿輸入金鑰。
+知道了	Got it	OK	확인	知道了
+确定删除「{0}」及其本地对话记录吗？删除后无法恢复。	Delete “{0}” and its local history? This cannot be undone.	「{0}」とローカルの履歴を削除しますか？元に戻せません。	‘{0}’ 및 로컬 기록을 삭제할까요? 되돌릴 수 없습니다.	確定刪除「{0}」及其本機記錄嗎？刪除後無法還原。
+agentHub {0} · 通过本机客户端的后台接口派发任务，收集执行结果，按分工进行复核和汇总。	agentHub {0} · Coordinate tasks through local clients, collect their results and assign reviews and summaries.	agentHub {0} · ローカルのクライアントにタスクを割り当て、結果を収集し、役割に応じて確認と集約を行います。	agentHub {0} · 로컬 클라이언트에 작업을 배정하고 결과를 수집해 역할에 따라 검토하고 요약합니다.	agentHub {0} · 透過本機用戶端的後端介面指派任務，收集執行結果，按分工進行複核和彙整。
+移除 {0}	Remove {0}	{0} を削除	{0} 제거	移除 {0}
+更换 {0}	Replace {0}	{0} を変更	{0} 교체	更換 {0}
+查看 {0}	View {0}	{0} を表示	{0} 보기	查看 {0}
+改用 {0}	Switch to {0}	{0} に変更	{0}(으)로 전환	改用 {0}
+至少保留一名{0}	Keep at least one {0}	{0}が1名以上必要です	{0}이 한 명 이상 필요합니다	至少保留一位{0}
+设置 {0} 的模型与思考强度	Model and reasoning effort for {0}	{0} のモデルと推論の強度	{0} 모델 및 추론 강도 설정	設定 {0} 的模型與思考強度
+添加 {0} 为{1}	Add {0} as {1}	{0} を{1}に追加	{0}을(를) {1}(으)로 추가	新增 {0} 為{1}
+选择一个客户端接替 {0}。选择已有其他角色的客户端时，两者将互换分工。	Choose a replacement for {0}. Selecting a client with a role swaps their roles.	{0} の代わりを選択してください。役割のあるクライアントを選ぶと担当が入れ替わります。	{0}을(를) 대신할 클라이언트를 선택하세요. 이미 역할이 있으면 두 역할이 바뀝니다.	選擇用戶端接替 {0}。若選擇已有角色的用戶端，兩者將互換分工。
+已将 {0} 设为{1}	Assigned {0} as {1}	{0} を{1}に設定しました	{0} · {1} 배정 완료	已將 {0} 設為{1}
+使用 {0} 的新会话作为{1}	Use a new {0} session as {1}	{0} の新しいセッションを{1}に使用	새 {0} 세션을 {1}(으)로 사용	使用 {0} 的新工作階段作為{1}
+{0} 尚未分配，请先选择它的角色	Assign a role to {0} first.	先に {0} の役割を選択してください。	먼저 {0}의 역할을 선택하세요.	{0} 尚未指派，請先選擇角色
+已选中	Selected	選択中	선택됨	已選取
+未选中	Not selected	未選択	선택 안 됨	未選取
+完成	Done	完了	완료	完成
+停止	Stop	停止	중지	停止
+导入导出	Import & export	インポートとエクスポート	가져오기 및 내보내기	匯入與匯出
+已归档的聊天	Archived chats	アーカイブ済みチャット	보관된 채팅	已封存的聊天
+取消	Cancel	キャンセル	취소	取消
+关闭	Close	閉じる	닫기	關閉
+找不到系统文档文件夹	Documents folder not found	ドキュメントが見つかりません	문서 폴더를 찾을 수 없습니다	找不到系統文件資料夾
+临时文件夹	Temporary folder	一時フォルダー	임시 폴더	暫存資料夾
+文档  ›  agentHub	Documents  ›  agentHub	ドキュメント  ›  agentHub	문서  ›  agentHub	文件  ›  agentHub
+执行者可写	Can write	書き込み可	쓰기 가능	執行者可寫
+请选择目录	Choose folder	フォルダーを選択	폴더 선택	請選擇目錄
+客户端默认	Client default	既定値	기본값	用戶端預設
+监督者可选	A reviewer is optional.	確認担当は任意です。	검토 담당은 선택 사항입니다.	監督者可選
+至少 1 名	At least 1	1名以上	최소 1명	至少 1 位
+可选	Optional	任意	선택 사항	選填
+当前未启用监督，执行完成后直接返回结果。	Without a reviewer, results are returned directly.	確認担当がいないため、結果を直接返します。	검토 담당이 없어 실행 결과를 바로 반환합니다.	目前未啟用監督，執行完成後直接回傳結果。
+未分配的客户端	Unassigned clients	未割り当てのクライアント	미배정 클라이언트	未指派的用戶端
+添加	Add	追加	추가	新增
+未就绪	Not ready	未準備	준비 안 됨	未就緒
+当前客户端均已分配，可新建客户端或移除已有成员。	All clients are assigned. Create a client or remove a member.	全件割り当て済みです。クライアントを追加するか、メンバーを外してください。	모두 배정되었습니다. 클라이언트를 만들거나 팀원을 제거하세요.	所有用戶端均已指派，可新增用戶端或移除成員。
+角色人数	Team size	役割ごとの人数	역할별 인원	角色人數
+确认分工	Apply roles	役割を確定	역할 적용	確認分工
+添加客户端	Add client	クライアントを追加	클라이언트 추가	新增用戶端
+减少{0}	Remove a {0}	{0}を減らす	{0} 줄이기	減少{0}
+增加{0}	Add a {0}	{0}を増やす	{0} 추가	增加{0}
+新建{0}	Create a {0}	{0}を作成	{0} 만들기	新增{0}
+已选{0}	Selected · {0}	選択済みの{0}	선택한 {0}	已選{0}
+已选 {0} 个客户端	Selected · {0}	{0} 件選択中	{0}개 선택됨	已選 {0} 個用戶端
+全部	All	すべて	전체	全部
+待登录	Sign-in needed	要ログイン	로그인 필요	待登入
+待选模型	Model setup	要モデル設定	모델 설정	待選模型
+待复查	Review	要確認	확인 필요	待複查
+已通过	Passed	成功	통과	已通過
+后台未登录	Signed out	未ログイン	로그인 필요	後端未登入
+缺少授权	Auth required	認証が必要	인증 필요	缺少授權
+授权未生效	Sign in again	要再認証	재인증 필요	授權未生效
+未选择模型	No model	モデル未選択	모델 미선택	未選擇模型
+模型不可用	Model unavailable	モデル利用不可	모델 사용 불가	模型無法使用
+配置模型	Set up model	モデル設定	모델 설정	設定模型
+短码校验通过	Verified	検証成功	확인 완료	短碼驗證通過
+需要后台登录	CLI sign-in required	CLI ログインが必要	CLI 로그인 필요	需要後端登入
+需配置模型	Model required	モデル設定が必要	모델 설정 필요	需設定模型
+返回管理	Back to clients	管理に戻る	관리로 돌아가기	返回管理
+登录与模型	Sign-in & models	ログインとモデル	로그인 및 모델	登入與模型
+按上次短码实测分组。请在客户端窗口完成登录或选模型，再点「复测」。复测可能消耗额度。	Grouped by the last response test. Sign in or select a model in the client, then retest. Retesting may use credits.	前回の応答テスト結果による分類です。クライアントでログインまたはモデル選択後に再テストしてください。利用枠を消費する場合があります。	최근 응답 검사 결과로 분류합니다. 클라이언트에서 로그인하거나 모델을 선택한 후 재검사하세요. 이용량이 차감될 수 있습니다.	依上次實測結果分組。請在用戶端登入或選擇模型，再按「複測」。複測可能消耗額度。
+复测中…	Testing…	テスト中…	검사 중…	複測中…
+缺少后台入口	Missing CLI	CLI なし	CLI 없음	缺少後端入口
+未安装	Not installed	未インストール	미설치	未安裝
+未连通	Offline	未接続	연결 안 됨	未連線
+尚未测试	Not tested	未テスト	미검사	尚未測試
+上次测试已收到正确回复。	The last test received the expected reply.	前回は正しい応答を受信しました。	지난 검사에서 올바른 응답을 받았습니다.	上次測試已收到正確回覆。
+超时	Timed out	時間切れ	시간 초과	逾時
+请求超时，请检查网络后复测。	Timed out. Check your network and retest.	タイムアウトしました。接続を確認し、再テストしてください。	시간을 초과했습니다. 네트워크를 확인하고 다시 검사하세요.	要求逾時，請檢查網路後複測。
+回复失败	Reply failed	応答失敗	응답 실패	回覆失敗
+回复失败，请检查模型和服务状态。	No reply. Check the model and service status.	応答に失敗しました。モデルとサービスの状態を確認してください。	응답 실패. 모델 및 서비스 상태를 확인하세요.	回覆失敗，請檢查模型和服務狀態。
+请先复测，或点击名称查看详情。	Retest or click a name for details.	再テストするか、名前をクリックして詳細を表示します。	재검사하거나 이름을 클릭해 세부 정보를 확인하세요.	請先複測，或點選名稱查看詳細資料。
+在客户端中检查登录和模型设置。	Check sign-in and model settings in the client.	クライアントでログインとモデル設定を確認してください。	클라이언트의 로그인과 모델 설정을 확인하세요.	請在用戶端檢查登入和模型設定。
+详情	Details	詳細	상세	詳細
+配置入口	Set up CLI	CLI 設定	CLI 설정	設定入口
+复测	Retest	再確認	재검사	複測
+暂无此类客户端	No clients in this group	該当するクライアントがありません	이 그룹에 클라이언트가 없습니다	此群組沒有用戶端
+登录选模型	Sign in & select	ログインと選択	로그인 및 선택	登入選模型
+去登录	Sign in	ログイン	로그인	前往登入
+在 Claude Code 中登录，完成后回来复测。	Sign in to Claude Code, then retest here.	Claude Code でログイン後、再テストします。	Claude Code에 로그인한 후 여기서 다시 검사하세요.	在 Claude Code 登入後回來複測。
+桌面端已登录时，内置的 Claude Code 仍可能需要单独登录。	The bundled Claude Code may need its own sign-in.	内蔵の Claude Code には別途ログインが必要な場合があります。	내장 Claude Code에 별도 로그인이 필요할 수 있습니다.	即使桌面版已登入，內建 Claude Code 仍可能需要單獨登入。
+在打开的终端中按提示登录，或输入 /login。	Follow the terminal prompts or type /login.	ターミナルの指示に従うか /login を入力します。	터미널 안내를 따르거나 /login을 입력하세요.	依照終端機提示登入，或輸入 /login。
+在 Gemini CLI 中选择登录方式，也可输入 /auth。	Choose a sign-in method in Gemini CLI or type /auth.	Gemini CLI でログイン方法を選ぶか /auth を入力します。	Gemini CLI에서 로그인 방법을 선택하거나 /auth를 입력하세요.	在 Gemini CLI 選擇登入方式，也可輸入 /auth。
+在官方配置向导中选择模型服务并登录。	Select a provider and sign in using the setup wizard.	設定ウィザードでプロバイダーを選び、ログインします。	설정 마법사에서 제공업체를 선택하고 로그인하세요.	在官方設定精靈中選擇模型服務並登入。
+在 Hermes 中选择模型服务并完成授权。	Choose a provider in Hermes and authorize it.	Hermes でプロバイダーを選び、認証します。	Hermes에서 제공업체를 선택하고 인증하세요.	在 Hermes 選擇模型服務並完成授權。
+在 Pi 中输入 /login，再用 /model 选择模型。	In Pi, type /login and use /model to pick a model.	Pi で /login を入力し、/model でモデルを選びます。	Pi에서 /login을 입력하고 /model로 모델을 선택하세요.	在 Pi 輸入 /login，再用 /model 選擇模型。
+选择模型服务并登录，必要时再用 /model 选模型。	Sign in with a provider. Use /model if needed.	プロバイダーにログインし、必要に応じて /model を使用します。	제공업체에 로그인하세요. 필요하면 /model을 사용하세요.	選擇模型服務並登入，必要時再用 /model 選擇模型。
+在 GitHub 页面完成设备授权，回来后复测。	Authorize the device on GitHub, then retest here.	GitHub でデバイスを認証し、再テストします。	GitHub에서 기기를 인증한 후 다시 검사하세요.	在 GitHub 完成裝置授權，再回來複測。
+在 Grok 的官方窗口登录后复测。	Sign in to Grok, then retest.	Grok でログイン後、再テストします。	Grok에 로그인한 후 다시 검사하세요.	在 Grok 官方視窗登入後複測。
+在 Qoder 的官方窗口登录后复测。	Sign in to Qoder, then retest.	Qoder でログイン後、再テストします。	Qoder에 로그인한 후 다시 검사하세요.	在 Qoder 官方視窗登入後複測。
+请重新检查客户端安装和后台入口。	Check the installation and CLI again.	インストールと CLI を再確認してください。	설치 및 CLI를 다시 확인하세요.	請重新檢查用戶端安裝和後端入口。
+后台入口已变更，请重新检查安装	The CLI changed. Scan for installations again.	CLI が変更されました。再検出してください。	CLI가 변경되었습니다. 설치를 다시 확인하세요.	後端入口已變更，請重新檢查安裝
+无法打开登录窗口，请重新检查后台入口	Unable to open sign-in. Check the CLI.	ログイン画面を開けません。CLI を確認してください。	로그인 창을 열 수 없습니다. CLI를 확인하세요.	無法開啟登入視窗，請重新檢查後端入口
+在 {0} 的官方登录流程中授权，完成后回来复测。	Sign in through {0}, then retest here.	{0} で認証してから再テストします。	{0}에서 인증한 후 다시 검사하세요.	在 {0} 的官方流程中登入，完成後回來複測。
+{0} 检查详情	{0} test details	{0} の確認結果	{0} 검사 결과	{0} 檢查詳細資料
+仅在后台时	When in background	バックグラウンド時	백그라운드에서만	僅在背景時
+始终	Always	常に	항상	一律
+从不	Never	通知しない	안 함	永不
+轻响	Ding	ベル	띵	輕響
+风铃	Chimes	チャイム	차임	風鈴
+和弦	Chord	和音	화음	和弦
+静音	Silent	消音	무음	靜音
+选择协作过程中需要提醒你的事项	Choose when the team should notify you	共同作業中の通知を設定します	협업 중 받을 알림을 선택하세요	選擇協作時需要提醒你的事項
+桌面通知	Desktop notifications	デスクトップ通知	데스크톱 알림	桌面通知
+协作完成	Task completion	タスクの完了	작업 완료	協作完成
+选择团队交付本轮结果后何时提醒你	Choose when to be notified that your team has finished.	チームが作業を終えたときの通知方法を選びます。	팀 작업이 끝났을 때 알림을 받을 시점을 선택하세요.	選擇團隊完成本輪任務後何時提醒你
+权限申请	Permission requests	権限のリクエスト	권한 요청	權限要求
+客户端申请操作权限或访问受限时提醒你	Notify me when a client requests permission or access is restricted.	クライアントが権限を求めたときやアクセスが制限されたときに通知します。	클라이언트가 권한을 요청하거나 접근이 제한되면 알립니다.	用戶端要求權限或存取受限時提醒你
+客户端提问	Questions from clients	クライアントからの質問	클라이언트 질문	用戶端提問
+客户端需要你补充信息才能继续时提醒你	Notify me when a client needs more information to continue.	作業を続けるために追加情報が必要なときに通知します。	작업을 계속하려면 추가 정보가 필요할 때 알립니다.	用戶端需要補充資訊才能繼續時提醒你
+反馈请求与任务异常	Feedback and errors	フィードバックとエラー	피드백 및 오류	意見回饋與任務異常
+客户端征求你的意见或任务执行失败时提醒你	Notify me when a client requests feedback or a task fails.	意見を求められたときやタスクが失敗したときに通知します。	클라이언트가 의견을 요청하거나 작업이 실패하면 알립니다.	用戶端徵求意見或任務失敗時提醒你
+通知提示音	Notification sound	通知音	알림 소리	通知提示音
+选择提醒声音，静音时仍显示桌面通知	Silent mode still shows desktop notifications.	消音でもデスクトップ通知は表示されます。	무음이어도 데스크톱 알림은 표시됩니다.	選擇提示音，靜音時仍會顯示桌面通知
+客户端拒绝访问或需要额外权限。	The client denied access or needs more permission.	クライアントがアクセスを拒否したか、追加の権限が必要です。	클라이언트가 접근을 거부했거나 추가 권한이 필요합니다.	用戶端拒絕存取或需要額外權限。
+本轮协作已完成	Team task completed	チームの作業が完了しました	팀 작업 완료	本輪協作已完成
+点击返回对话，查看任务结果。	Open the chat to see the result.	チャットに戻って結果を確認してください。	채팅을 열어 결과를 확인하세요.	點選返回對話，查看任務結果。
+工作目录访问失败	Work folder access failed	作業フォルダーにアクセスできません	작업 폴더 접근 실패	工作目錄存取失敗
+客户端无法完成本轮操作。点击查看出错的成员和原因。	Open the chat to see which client failed and why.	失敗したクライアントと原因をチャットで確認してください。	채팅에서 어떤 클라이언트가 왜 실패했는지 확인하세요.	無法完成本次操作。請點選查看出錯的成員和原因。
+请核对操作权限	Check permissions	権限を確認してください	권한 확인 필요	請核對操作權限
+客户端需要权限才能继续。点击查看请求。	Open the request to see which permission is needed.	リクエストを開いて必要な権限を確認してください。	요청을 열어 필요한 권한을 확인하세요.	用戶端需要權限才能繼續。點選查看要求。
+有客户端向你提问	A client has a question	クライアントから質問があります	클라이언트 질문 도착	有用戶端向你提問
+点击返回对话，补充任务所需的信息。	Open the chat to provide more information.	チャットで追加情報を入力してください。	채팅에서 추가 정보를 입력하세요.	點選返回對話，補充所需資訊。
+客户端正在征求你的意见	Feedback requested	ご意見をお聞かせください	피드백 요청	用戶端正在徵求意見
+点击返回对话，查看并回复反馈请求。	Open the chat to review and respond.	チャットに戻って確認し、返信してください。	채팅에서 내용을 확인하고 답변하세요.	返回對話，查看並回覆意見回饋要求。
+任务执行失败	Task failed	タスクが失敗しました	작업 실패	任務執行失敗
+点击返回对话，查看失败原因和已完成的步骤。	Open the chat to review the error and completed steps.	エラーと完了した手順をチャットで確認してください。	채팅에서 오류와 완료된 단계를 확인하세요.	點選返回對話，查看失敗原因和已完成的步驟。
+这条对话已删除	This chat has been deleted.	このチャットは削除されました。	이미 삭제된 채팅입니다.	這則對話已刪除
+自动识别	Auto-detect	自動検出	자동 감지	自動辨識
+中、英、日、韩、粤	ZH, EN, JA, KO, YUE	中国語・英語・日本語・韓国語・広東語	중국어, 영어, 일본어, 한국어, 광둥어	中、英、日、韓、粵
+普通话	Mandarin	中国標準語	표준 중국어	國語
+英语	English	英語	영어	英語
+粤语	Cantonese	広東語	광둥어	粵語
+日语	Japanese	日本語	일본어	日語
+韩语	Korean	韓国語	한국어	韓語
+多语种自动识别	Multilingual detection	多言語の自動検出	다국어 자동 감지	多語言自動辨識
+法语	French	フランス語	프랑스어	法語
+德语	German	ドイツ語	독일어	德語
+西班牙语	Spanish	スペイン語	스페인어	西班牙語
+意大利语	Italian	イタリア語	이탈리아어	義大利語
+葡萄牙语	Portuguese	ポルトガル語	포르투갈어	葡萄牙語
+俄语	Russian	ロシア語	러시아어	俄語
+阿拉伯语	Arabic	アラビア語	아랍어	阿拉伯語
+印地语	Hindi	ヒンディー語	힌디어	印地語
+越南语	Vietnamese	ベトナム語	베트남어	越南語
+泰语	Thai	タイ語	태국어	泰語
+印度尼西亚语	Indonesian	インドネシア語	인도네시아어	印尼語
+土耳其语	Turkish	トルコ語	튀르키예어	土耳其語
+荷兰语	Dutch	オランダ語	네덜란드어	荷蘭語
+波兰语	Polish	ポーランド語	폴란드어	波蘭語
+瑞典语	Swedish	スウェーデン語	스웨덴어	瑞典語
+乌克兰语	Ukrainian	ウクライナ語	우크라이나어	烏克蘭語
+马来语	Malay	マレー語	말레이어	馬來語
+芬兰语	Finnish	フィンランド語	핀란드어	芬蘭語
+丹麦语	Danish	デンマーク語	덴마크어	丹麥語
+希腊语	Greek	ギリシャ語	그리스어	希臘語
+捷克语	Czech	チェコ語	체코어	捷克語
+搜索听写语言	Search dictation languages	音声入力言語を検索	받아쓰기 언어 검색	搜尋聽寫語言
+快速听写	Fast dictation	高速音声入力	빠른 받아쓰기	快速聽寫
+更多语言	More languages	その他の言語	더 많은 언어	更多語言
+没有匹配的语言	No matching languages	一致する言語がありません	일치하는 언어가 없습니다	找不到符合的語言
+听写语言	Dictation language	音声入力の言語	받아쓰기 언어	聽寫語言
+点击发送键左侧的麦克风开始听写	Click the microphone next to Send to dictate.	送信ボタンの横にあるマイクで音声入力を開始します。	전송 버튼 옆 마이크를 클릭해 받아쓰기를 시작하세요.	點選傳送鍵左側的麥克風開始聽寫
+听写	Dictation	音声入力	받아쓰기	聽寫
+自动识别普通话、英语、日语、韩语和粤语。说短句时，指定语言通常更稳。	Detect Mandarin, English, Japanese, Korean and Cantonese. Choose a language for better results with short phrases.	中国標準語、英語、日本語、韓国語、広東語を自動検出します。短い文は言語を指定すると安定します。	표준 중국어, 영어, 일본어, 한국어, 광둥어를 감지합니다. 짧은 문장은 언어를 지정하면 더 정확합니다.	自動辨識國語、英語、日語、韓語和粵語。說短句時，指定語言通常更準確。
+使用 Whisper 本地识别多种语言。	Use Whisper to detect multiple languages on this device.	Whisper がこの端末で複数の言語を認識します。	이 기기에서 Whisper로 여러 언어를 인식합니다.	使用 Whisper 在本機辨識多種語言。
+提前加载语音模型	Preload speech model	音声モデルを事前に読み込む	음성 모델 미리 불러오기	預先載入語音模型
+在后台准备当前语言，缩短第一次听写的等待时间。空闲 10 分钟后释放内存。	Prepare the model in the background for faster dictation. Memory is released after 10 minutes of inactivity.	音声入力をすばやく開始できるように準備します。10分間使用しないとメモリを解放します。	빠른 시작을 위해 백그라운드에서 모델을 준비합니다. 10분 동안 사용하지 않으면 메모리를 해제합니다.	在背景準備目前語言，縮短首次聽寫的等待時間。閒置 10 分鐘後釋放記憶體。
+麦克风	Microphone	マイク	마이크	麥克風
+使用 Windows 默认输入设备。只有开始听写后才会录音。	Uses the default Windows input device. Recording starts only when you dictate.	Windows の既定の入力デバイスを使います。音声入力を開始したときだけ録音します。	Windows 기본 입력 장치를 사용합니다. 받아쓰기를 시작해야 녹음합니다.	使用 Windows 預設輸入裝置。開始聽寫後才會錄音。
+声音设置	Sound settings	サウンド設定	소리 설정	音效設定
+无法打开 Windows 声音设置	Could not open Windows sound settings.	Windows のサウンド設定を開けません。	Windows 소리 설정을 열 수 없습니다.	無法開啟 Windows 音效設定
+使用方法	How to use	使い方	사용 방법	使用方式
+取消这次听写，保留原草稿	Cancel dictation and keep the original draft	音声入力をキャンセルして元の下書きを残す	받아쓰기를 취소하고 기존 초안 유지	取消這次聽寫，保留原草稿
+停止录音，将文字填入输入框	Stop recording and insert the text	録音を停止してテキストを挿入	녹음을 중지하고 텍스트 삽입	停止錄音，將文字填入輸入框
+识别完最后一句后发送	Send after the last phrase is transcribed	最後の文を認識してから送信	마지막 구절을 인식한 후 전송	辨識完最後一句後傳送
+使用{0}听写。	Dictate in {0}.	{0}で音声入力します。	받아쓰기 언어 · {0}	使用{0}聽寫。
+音频仅在本机处理，不保存录音。当前引擎为 {0}。	Audio is processed on this device and never saved. Current engine · {0}	音声は端末内で処理され、録音は保存されません。使用中のエンジンは {0} です。	오디오는 기기에서 처리되며 녹음은 저장하지 않습니다. 현재 엔진 · {0}	音訊僅在本機處理，不儲存錄音。目前引擎為 {0}。
+请先处理弹窗，再查看「{0}」	Close the dialog before opening “{0}”.	ダイアログを閉じてから「{0}」を開いてください。	대화 상자를 닫은 후 ‘{0}’을 여세요.	請先處理彈出視窗，再查看「{0}」
+当前任务结束后可开始听写	Dictation is available after this task ends.	このタスクが終わると音声入力できます。	현재 작업이 끝나면 받아쓰기를 시작할 수 있습니다.	目前任務結束後即可開始聽寫
+听写中断，请重新点击麦克风。	Dictation stopped. Click the microphone to try again.	音声入力が中断されました。もう一度マイクをクリックしてください。	받아쓰기가 중단되었습니다. 마이크를 다시 클릭하세요.	聽寫中斷，請重新點選麥克風。
+没有听清，请靠近麦克风再试一次	I couldn’t hear that. Move closer to the microphone and try again.	音声を認識できません。マイクに近づいてお試しください。	잘 들리지 않습니다. 마이크 가까이에서 다시 시도하세요.	沒有聽清，請靠近麥克風再試一次
+已到输入长度上限，请检查文字后分段发送	Input limit reached. Check the text and send it in parts.	文字数の上限です。内容を確認し、分けて送信してください。	입력 한도에 도달했습니다. 확인 후 나눠 보내세요.	已達輸入長度上限，請檢查文字後分段傳送
+草稿有变化，听写内容已附在末尾，请检查后发送	Draft changed. Dictation was added at the end. Review before sending.	下書きが変更されたため、音声入力を末尾に追加しました。送信前に確認してください。	초안이 바뀌어 끝에 받아쓴 내용을 추가했습니다. 확인 후 보내세요.	草稿已變更，聽寫內容已附在結尾，請確認後傳送
+麦克风输入波形	Microphone waveform	マイク入力の波形	마이크 입력 파형	麥克風輸入波形
+取消听写	Cancel dictation	音声入力をキャンセル	받아쓰기 취소	取消聽寫
+取消听写  Esc	Cancel dictation  Esc	音声入力をキャンセル  Esc	받아쓰기 취소  Esc	取消聽寫  Esc
+正在转写…	Transcribing…	文字起こし中…	변환 중…	正在轉錄…
+停止听写	Stop dictation	音声入力を停止	받아쓰기 중지	停止聽寫
+停止并保留文字	Stop and keep text	停止してテキストを残す	중지 후 텍스트 유지	停止並保留文字
+转写后发送	Send after transcription	変換後に送信	변환 후 전송	轉錄後傳送
+听写完成后发送	Send when dictation ends	音声入力後に送信	받아쓰기 완료 후 전송	聽寫完成後傳送
+听写预览	Dictation preview	音声入力のプレビュー	받아쓰기 미리보기	聽寫預覽
+后台已响应。	Backend responded.	バックエンドが応答しました。	백엔드가 응답했습니다.	後端已回應。
+默认	Default	既定	기본값	預設
+开启	On	オン	켜기	開啟
+极低	Minimal	最小	최소	極低
+低	Low	低	낮음	低
+中	Medium	中	보통	中
+高	High	高	높음	高
+特高	Extra high	特大	매우 높음	特高
+最高	Max	最大	최대	最高
+超高	Ultra	超高	초고	超高
+持续	Persistent	継続	지속	持續
+自适应	Adaptive	適応	적응형	自適應
+自动	Auto	自動	자동	自動
+为窗口设置一张背景照片，让侧栏和对话呈现磨砂玻璃效果。	Use a photo as the background with a frosted effect behind the sidebar and chats.	背景写真を設定すると、サイドバーとチャットがすりガラス調になります。	배경 사진을 설정하면 사이드바와 채팅에 반투명 유리 효과가 적용됩니다.	為視窗設定背景相片，讓側欄和對話呈現霧面玻璃效果。
+正在加载…	Loading…	読み込み中…	불러오는 중…	載入中…
+更换照片	Change photo	写真を変更	사진 변경	更換相片
+导入照片	Import photo	写真を追加	사진 가져오기	匯入相片
+移除背景	Remove background	背景を削除	배경 제거	移除背景
+背景照片	Background photo	背景写真	배경 사진	背景相片
+请一次拖入一张照片	Drop one photo at a time.	写真は1枚ずつドロップしてください。	사진을 한 번에 한 장씩 놓으세요.	一次請拖入一張相片
+背景照片预览	Background preview	背景プレビュー	배경 미리보기	背景相片預覽
+正在处理照片…	Processing photo…	写真を処理中…	사진 처리 중…	正在處理相片…
+点击选择照片，或拖放到这里	Choose a photo or drop one here	写真を選択するか、ここにドロップ	사진을 선택하거나 여기에 놓으세요	點選相片或拖放到這裡
+支持 JPG、PNG、BMP、TIFF 和 GIF	JPG, PNG, BMP, TIFF or GIF	JPG、PNG、BMP、TIFF、GIF に対応	JPG, PNG, BMP, TIFF, GIF 지원	支援 JPG、PNG、BMP、TIFF 和 GIF
+重置透明度	Reset transparency	透明度をリセット	투명도 초기화	重設透明度
+背景透明度	Background transparency	背景の透明度	배경 투명도	背景透明度
+0% 显示照片，100% 隐藏照片	0% shows the photo and 100% hides it.	0% で完全に表示、100% で非表示になります。	0%면 사진이 보이고 100%면 숨겨집니다.	0% 顯示相片，100% 隱藏相片
+清晰	Opaque	不透明	불투명	清晰
+透明	Transparent	透明	투명	透明
+本次未开启本地保存，关闭应用后不会保留背景。	Local saving is off. The background will be lost when you close the app.	保存が無効なため、アプリを終了すると背景は失われます。	저장이 꺼져 있어 앱을 닫으면 배경이 사라집니다.	本次未啟用本機儲存，關閉應用程式後不會保留背景。
+照片仅保存在本机，不随对话导出。移除背景会保留原图。	Photos stay on this device and are excluded from chat exports. Removing the background leaves the original intact.	写真はこの端末だけに保存され、チャットのエクスポートには含まれません。背景を削除しても元の写真は残ります。	사진은 이 기기에만 저장되며 채팅 내보내기에서 제외됩니다. 배경을 지워도 원본은 유지됩니다.	相片只儲存在本機，不隨對話匯出。移除背景時會保留原圖。
+照片尺寸过大，请先缩小后再导入。	Resize this photo before importing it.	写真を小さくしてから追加してください。	크기를 줄인 후 가져오세요.	相片太大，請先縮小再匯入。
+请选择普通照片文件。	Choose a regular image file.	通常の画像ファイルを選択してください。	일반 이미지 파일을 선택하세요.	請選擇一般相片檔案。
+选择背景照片	Choose a background photo	背景写真を選択	배경 사진 선택	選擇背景相片
+无法打开照片选择窗口	Could not open the photo picker.	写真の選択画面を開けません。	사진 선택 창을 열 수 없습니다.	無法開啟相片選擇視窗
+背景照片无法读取，请重新导入。	Could not read the photo. Import it again.	背景写真を読み込めません。追加し直してください。	배경 사진을 읽지 못했습니다. 다시 가져오세요.	無法讀取背景相片，請重新匯入。
+无法导入照片，请检查图片格式、文件权限和可用空间。	Check the image format, file permissions and free space.	画像の形式、権限、空き容量を確認してください。	이미지 형식, 파일 권한 및 여유 공간을 확인하세요.	無法匯入相片，請檢查圖片格式、檔案權限與可用空間。
+无法移除背景，请检查本地存储权限	Could not remove the background. Check storage permissions.	背景を削除できません。保存先の権限を確認してください。	배경을 지우지 못했습니다. 저장소 권한을 확인하세요.	無法移除背景，請檢查本機儲存權限
+点击右侧快捷键即可修改。保存后在本应用中生效。	Click a shortcut to edit it. Saved changes apply in agentHub.	右側のショートカットをクリックすると編集できます。保存後にこのアプリで有効になります。	오른쪽 단축키를 클릭해 변경하세요. 저장하면 이 앱에 적용됩니다.	點選右側的快速鍵即可修改。儲存後在本程式中生效。
+恢复全部默认	Reset all	すべてリセット	모두 초기화	全部還原為預設
+未设置	Not set	未設定	미설정	未設定
+恢复默认	Reset	既定に戻す	초기화	還原預設
+恢复全部默认快捷键	Reset all keyboard shortcuts	ショートカットをすべてリセット	모든 단축키 초기화	還原所有預設快速鍵
+所有自定义键位和已清除的快捷键都会恢复为初始设置。	All edited or cleared shortcuts will return to their defaults.	変更または解除したすべてのショートカットが既定値に戻ります。	수정하거나 지운 모든 단축키가 기본값으로 복원됩니다.	所有自訂和已清除的快速鍵都會還原為初始設定。
+录入新快捷键	Enter a new shortcut	新しいキーを入力	새 단축키 입력	輸入新的快速鍵
+清除	Clear	クリア	지우기	清除
+清除快捷键	Clear shortcut	キーを解除	단축키 지우기	清除快速鍵
+编辑快捷键	Edit shortcut	ショートカットを編集	단축키 편집	編輯快速鍵
+请按下新的快捷键	Press the new shortcut	新しいキーを押してください	새 단축키를 누르세요	請按下新的快速鍵
+未设置快捷键	No shortcut set	キー未設定	단축키 없음	未設定快速鍵
+按住 Ctrl 或 Alt 搭配其他键，也可直接使用功能键。按 Esc 取消。	Hold Ctrl or Alt and press another key, or press a function key. Esc cancels.	Ctrl か Alt と他のキーを押すか、ファンクションキーを押します。Esc でキャンセル。	Ctrl 또는 Alt와 다른 키를 함께 누르거나 기능 키를 누르세요. Esc로 취소합니다.	按住 Ctrl 或 Alt 搭配其他鍵，也可直接按功能鍵。按 Esc 取消。
+与当前快捷键相同，请尝试其他组合。	That’s the current shortcut. Try another combination.	現在と同じです。別の組み合わせを選んでください。	현재 단축키와 같습니다. 다른 조합을 선택하세요.	與目前的快速鍵相同，請試試其他組合。
+保存后将取消此快捷键，仍可点击界面上的按钮。	Saving will clear this shortcut. The button will still work.	保存するとこのキーを解除します。画面のボタンは引き続き使えます。	저장하면 단축키가 지워집니다. 화면의 버튼은 계속 사용할 수 있습니다.	儲存後會取消此快速鍵，仍可點選介面上的按鈕。
+按 Enter 保存，或直接按下其他组合键。	Press Enter to save, or try another combination.	Enter で保存、または別のキーを入力します。	Enter로 저장하거나 다른 조합을 누르세요.	按 Enter 儲存，或直接按下其他組合鍵。
+切换侧栏	Toggle sidebar	サイドバーを切り替え	사이드바 전환	切換側欄
+切换协作图	Toggle team graph	チーム図を切り替え	협업 그래프 전환	切換協作圖
+请使用 Ctrl、Alt 或 Shift，不使用 Windows 键。	Use Ctrl, Alt or Shift. The Windows key is reserved.	Ctrl、Alt、Shift を使用してください。Windows キーは使用できません。	Windows 키 대신 Ctrl, Alt 또는 Shift를 사용하세요.	請使用 Ctrl、Alt 或 Shift，不使用 Windows 鍵。
+这是系统或窗口保留键，请换一个组合。	This combination is reserved. Try another one.	このキーは予約されています。別の組み合わせを選んでください。	예약된 키입니다. 다른 조합을 선택하세요.	這是系統或視窗保留鍵，請換一個組合。
+回车键用于发送或换行，请换一个组合。	Enter is reserved for sending or adding a line break.	Enter は送信または改行に使用します。	Enter는 전송 또는 줄바꿈에 사용됩니다.	Enter 鍵用於傳送或換行，請換一個組合。
+这是文本编辑快捷键，请换一个组合。	This shortcut is used for editing text. Try another.	テキスト編集に使うキーです。別の組み合わせを選んでください。	텍스트 편집 단축키입니다. 다른 조합을 선택하세요.	這是文字編輯快速鍵，請換一個組合。
+请同时按住 Ctrl 或 Alt，也可直接使用功能键。	Use Ctrl or Alt with another key, or a function key by itself.	Ctrl か Alt と他のキーを組み合わせるか、ファンクションキーを使ってください。	Ctrl 또는 Alt와 다른 키를 함께 누르거나 기능 키를 사용하세요.	請同時按住 Ctrl 或 Alt，也可直接使用功能鍵。
+请使用字母、数字、标点、方向键或功能键。	Use a letter, number, punctuation mark, arrow or function key.	英数字、記号、矢印またはファンクションキーを使ってください。	문자, 숫자, 문장 부호, 화살표 또는 기능 키를 사용하세요.	請使用字母、數字、標點、方向鍵或功能鍵。
+修改「{0}」的快捷键	Edit shortcut for {0}	「{0}」のキーを変更	‘{0}’ 단축키 변경	修改「{0}」的快速鍵
+已用于「{0}」，请换一个组合。	Already assigned to {0}. Try another shortcut.	「{0}」に割り当て済みです。別のキーを選んでください。	‘{0}’에 이미 지정되었습니다. 다른 조합을 선택하세요.	已用於「{0}」，請換一個組合。
+图片文件	Images	画像	이미지	影像檔
+所有文件	All files	すべてのファイル	모든 파일	所有檔案
+客户端程序	Client program	クライアント	클라이언트 프로그램	用戶端程式
+客户端命令	Client command	クライアントコマンド	클라이언트 명령	用戶端命令
+桌面应用	Desktop app	デスクトップアプリ	데스크톱 앱	桌面應用程式
+ZCode 程序	ZCode program	ZCode プログラム	ZCode 프로그램	ZCode 程式
+agentHub 对话文件 (*.json)	agentHub chats (*.json)	agentHub チャット (*.json)	agentHub 채팅 (*.json)	agentHub 對話檔案 (*.json)
+上次运行已中断，未自动重试。请先核对已完成的步骤。	The previous run was interrupted. Check completed steps before trying again.	前回の処理は中断されました。再試行の前に完了した手順を確認してください。	이전 실행이 중단되었습니다. 다시 시도하기 전에 완료된 단계를 확인하세요.	上次執行已中斷，未自動重試。請先核對已完成的步驟。
+未能读取本地记录。为保留原文件，本次不会覆盖它。	Unable to load local data. The existing file will be preserved.	ローカルデータを読み込めません。既存のファイルを保持します。	로컬 기록을 불러올 수 없습니다. 기존 파일을 보존합니다.	未能讀取本機記錄。為保留原檔，本次不會覆寫。
+无法保存本地记录，请检查磁盘空间和写入权限	Could not save. Check disk space and write permissions.	保存できません。ディスクの空き容量と権限を確認してください。	저장할 수 없습니다. 디스크 공간과 쓰기 권한을 확인하세요.	無法儲存本機記錄，請檢查磁碟空間和寫入權限
+正在停止后台任务并保存…	Stopping tasks and saving…	タスクを停止して保存中…	작업 중지 및 저장 중…	正在停止背景任務並儲存…
+当前	Current	現在	현재	目前
+请等任务完成或停止后再归档	Finish or stop the task before archiving.	タスクを完了または停止してからアーカイブしてください。	작업을 완료하거나 중지한 후 보관하세요.	請等任務完成或停止後再封存
+请先结束听写再归档	End dictation before archiving.	音声入力を終了してからアーカイブしてください。	받아쓰기를 종료한 후 보관하세요.	請先結束聽寫再封存
+空对话无法归档	Empty chats can’t be archived.	空のチャットはアーカイブできません。	빈 채팅은 보관할 수 없습니다.	空白對話無法封存
+对话已归档	Chat archived	アーカイブしました	채팅을 보관했습니다	對話已封存
+撤销	Undo	元に戻す	실행 취소	復原
+已取消归档	Chat unarchived	アーカイブを解除しました	채팅 보관을 해제했습니다	已取消封存
+打开对话	Open chat	チャットを開く	채팅 열기	開啟對話
+有草稿	Draft saved	下書きあり	초안 있음	有草稿
+你	You	あなた	나	你
+任务提示	Task notice	タスクの通知	작업 알림	任務提示
+未发送的草稿	Unsent draft	未送信の下書き	보내지 않은 초안	未傳送的草稿
+这条对话还没有消息	This chat has no messages yet.	まだメッセージがありません。	아직 메시지가 없습니다.	這個對話還沒有訊息
+取消归档并打开	Unarchive & open	解除して開く	보관 해제 후 열기	取消封存並開啟
+导出对话	Export chat	チャットをエクスポート	채팅 내보내기	匯出對話
+查看聊天记录	View chat history	履歴を表示	채팅 기록 보기	查看聊天記錄
+取消归档	Unarchive	アーカイブ解除	보관 해제	取消封存
+删除对话	Delete chat	チャットを削除	채팅 삭제	刪除對話
+对话已删除	Chat deleted	チャットを削除しました	채팅을 삭제했습니다	對話已刪除
+没有匹配的聊天	No matching chats	一致するチャットはありません	일치하는 채팅 없음	沒有符合的聊天
+还没有归档的聊天	No archived chats yet	アーカイブはまだありません	보관된 채팅이 없습니다	尚無封存的聊天
+换个关键词，或清空搜索条件。	Try another keyword or clear the search.	別の語句で検索するか、検索をクリアしてください。	다른 키워드를 입력하거나 검색어를 지우세요.	試試其他關鍵字，或清除搜尋條件。
+点击有内容的对话旁的「…」，选择「归档」。	Open the … menu next to a nonempty chat and choose Archive.	内容のあるチャットの「…」から「アーカイブ」を選びます。	내용이 있는 채팅 옆의 ‘…’에서 ‘보관’을 선택하세요.	點選有內容的對話旁的「…」，選擇「封存」。
+归档后，聊天会从侧栏隐藏。取消归档即可恢复。	Archived chats are hidden from the sidebar. Unarchive a chat to restore it.	アーカイブしたチャットはサイドバーに表示されません。解除すると戻ります。	보관한 채팅은 사이드바에서 숨겨집니다. 보관을 해제하면 복원됩니다.	封存後，聊天會從側欄隱藏。取消封存即可還原。
+搜索标题、消息或草稿	Search titles, messages or drafts	タイトル、メッセージ、下書きを検索	제목, 메시지 또는 초안 검색	搜尋標題、訊息或草稿
+清空归档搜索	Clear archive search	アーカイブ検索をクリア	보관함 검색 지우기	清除封存搜尋
+显示更多	Show more	さらに表示	더 보기	顯示更多
+有消息、草稿或附件后即可导出。	Add a message, draft or attachment to export a chat.	メッセージ、下書き、添付ファイルのあるチャットを保存できます。	메시지, 초안 또는 첨부 파일이 있으면 내보낼 수 있습니다.	有訊息、草稿或附件後即可匯出。
+将聊天保存为 JSON 文件，在另一台电脑的 agentHub 中导入。	Save chats as JSON and import them into agentHub on another PC.	チャットを JSON 形式で保存し、別のパソコンの agentHub に取り込めます。	채팅을 JSON 파일로 저장해 다른 PC의 agentHub에 가져올 수 있습니다.	將聊天儲存為 JSON 檔案，再匯入另一台電腦的 agentHub。
+对话	Chats	チャット	채팅	對話
+选择文件	Choose file	ファイルを選択	파일 선택	選擇檔案
+导入对话	Import chats	チャットをインポート	채팅 가져오기	匯入對話
+先预览，再合并。自动跳过重复对话，保留本机记录。	Preview before merging. Duplicates are skipped and existing chats are kept.	プレビュー後に統合します。重複をスキップし、既存のチャットを残します。	미리 본 후 병합합니다. 중복은 건너뛰고 기존 채팅을 유지합니다.	先預覽再合併，自動略過重複對話，保留本機記錄。
+一键导出	Export all	すべて書き出す	모두 내보내기	一鍵匯出
+导出全部对话	Export all chats	すべてのチャットをエクスポート	모든 채팅 내보내기	匯出所有對話
+更改	Change	変更	변경	變更
+保存位置	Save location	保存先	저장 위치	儲存位置
+请选择导出文件夹	Choose an export folder	保存先を選択	내보낼 폴더 선택	請選擇匯出資料夾
+文档  ›  agentHub备份	Documents  ›  agentHub备份	ドキュメント  ›  agentHub备份	문서  ›  agentHub备份	文件  ›  agentHub备份
+打开文件夹	Open folder	フォルダーを開く	폴더 열기	開啟資料夾
+查看归档	View archive	アーカイブを表示	보관함 보기	查看封存
+迁移说明	Moving chats	移行について	채팅 이전 안내	移轉說明
+文件为明文，包含聊天内容、协作记录和未发送的草稿，请妥善保管。	Keep the file safe. It includes chats, activity records and unsent drafts in plain text.	ファイルにはチャット、作業記録、未送信の下書きが平文で含まれます。安全に保管してください。	채팅, 작업 기록, 보내지 않은 초안이 평문으로 저장됩니다. 파일을 안전하게 보관하세요.	檔案是明文，含聊天內容、協作記錄和未傳送的草稿，請妥善保管。
+附件仅保留文件名。导入后使用本机工作文件夹和客户端，不会复制登录信息或自动执行任务。	Only attachment names are saved. Imported chats use local folders and clients. Sign-ins are excluded and no tasks run automatically.	添付ファイルは名前のみ保存します。移行先のフォルダーとクライアントを使用し、認証情報のコピーやタスクの自動実行は行いません。	첨부 파일은 이름만 저장됩니다. 가져온 채팅은 이 기기의 폴더와 클라이언트를 사용합니다. 로그인 정보를 복사하거나 작업을 자동 실행하지 않습니다.	附件僅保留檔名。匯入後使用本機工作資料夾和用戶端，不會複製登入資訊或自動執行任務。
+选择对话导出文件夹	Choose a chat export folder	エクスポート先のフォルダーを選択	채팅 내보내기 폴더 선택	選擇對話匯出資料夾
+无法选择文件夹，请重试	Could not select the folder. Try again.	フォルダーを選択できません。もう一度お試しください。	폴더를 선택할 수 없습니다. 다시 시도하세요.	無法選擇資料夾，請重試
+导出的文件已经移动或删除	The export was moved or deleted.	保存したファイルは移動または削除されました。	내보낸 파일이 이동 또는 삭제되었습니다.	匯出的檔案已移動或刪除
+无法打开保存位置	Could not open the save location.	保存先を開けません。	저장 위치를 열 수 없습니다.	無法開啟儲存位置
+无法选择对话文件，请重试	Could not select the chat file. Try again.	ファイルを選べません。もう一度お試しください。	채팅 파일을 선택할 수 없습니다. 다시 시도하세요.	無法選擇對話檔案，請重試
+已导出对话	Chats exported	エクスポートしました	채팅을 내보냈습니다	已匯出對話
+正在处理对话文件，请稍候	Processing chats. Please wait.	チャットを処理しています。	채팅 처리 중입니다. 잠시 기다리세요.	正在處理對話檔案，請稍候
+请先在「导入导出」中选择保存位置	Choose a save location under Import & export.	インポートとエクスポートで保存先を選んでください。	가져오기 및 내보내기에서 저장 위치를 선택하세요.	請先在「匯入與匯出」選擇儲存位置
+正在导出对话…	Exporting chats…	エクスポート中…	채팅 내보내는 중…	正在匯出對話…
+对话内容过大，请从对话菜单单独导出。	Too much data. Export chats one at a time from the chat menu.	データが大きすぎます。メニューから個別に書き出してください。	용량이 너무 큽니다. 채팅 메뉴에서 하나씩 내보내세요.	內容過大，請從對話選單個別匯出。
+导出失败，请检查保存位置、剩余空间和写入权限。	Export failed. Check the location, free space and write permissions.	保存先、空き容量、書き込み権限を確認してください。	내보내지 못했습니다. 위치, 여유 공간 및 쓰기 권한을 확인하세요.	匯出失敗，請檢查儲存位置、剩餘空間和寫入權限。
+当前无法保存本地记录，未导入对话。	Local saving is unavailable. No chats were imported.	保存できないため、インポートを中止しました。	로컬 저장이 불가능하여 가져오지 못했습니다.	目前無法儲存本機記錄，未匯入對話。
+正在读取文件并检查重复对话…	Reading file and checking for duplicates…	ファイルを読み込み、重複を確認中…	파일 읽기 및 중복 확인 중…	正在讀取檔案並檢查重複對話…
+没有可导入的非空对话。	No nonempty chats to import.	取り込めるチャットがありません。	가져올 내용이 있는 채팅이 없습니다.	沒有可匯入的非空對話。
+没有读取该文件的权限。	You don’t have permission to read this file.	このファイルを読み取る権限がありません。	이 파일을 읽을 권한이 없습니다.	沒有讀取此檔案的權限。
+文件无法读取，请检查位置或稍后再试。	Could not read the file. Check its location or try again later.	ファイルを読めません。場所を確認するか、しばらくしてから再試行してください。	파일을 읽을 수 없습니다. 위치를 확인하거나 나중에 다시 시도하세요.	無法讀取檔案，請檢查位置或稍後再試。
+对话文件格式错误或文件已损坏，未导入任何记录。	Invalid or damaged file. Nothing was imported.	形式が違うか破損しています。取り込みは行いませんでした。	파일 형식이 잘못되었거나 손상되었습니다. 가져온 항목이 없습니다.	檔案格式錯誤或已損毀，未匯入任何記錄。
+草稿	Draft	下書き	초안	草稿
+保留已有记录，使用本机默认工作文件夹。	Existing chats are kept. Imported chats use the local default folder.	既存の記録を保持し、この端末の既定フォルダーを使用します。	기존 기록을 유지하고 이 기기의 기본 폴더를 사용합니다.	保留現有記錄，使用本機預設工作資料夾。
+附件只保留文件名，使用时请重新添加。	Only attachment names are saved. Attach the files again when needed.	添付ファイルは名前だけ保存されます。必要に応じて添付し直してください。	첨부 파일은 이름만 저장됩니다. 필요할 때 다시 첨부하세요.	附件僅保留檔名，使用時請重新新增。
+确认导入	Import	インポート	가져오기	確認匯入
+正在保存导入的对话…	Saving imported chats…	取り込んだチャットを保存中…	가져온 채팅 저장 중…	正在儲存匯入的對話…
+保存失败，原有对话未更改。请检查磁盘空间和写入权限。	Save failed. Chats are unchanged. Check free space and permissions.	保存できませんでした。既存の記録は変わりません。空き容量と権限を確認してください。	저장하지 못했습니다. 기존 기록은 유지됩니다. 여유 공간과 권한을 확인하세요.	儲存失敗，現有對話未變更。請檢查磁碟空間和寫入權限。
+合并后超出本地存储容量，未更改原有对话。	The merged data exceeds the storage limit. Existing chats are unchanged.	保存容量を超えるため、既存のチャットは変更していません。	병합 시 저장 한도를 초과합니다. 기존 채팅은 유지됩니다.	合併後超出本機儲存容量，未變更現有對話。
+{0} 轮对话	Turns · {0}	{0} ターン	대화 {0}회	{0} 輪對話
+{0} 归档	Archived {0}	{0} にアーカイブ	{0} 보관됨	{0} 封存
+查看归档对话 {0}	View archived chat “{0}”	「{0}」を表示	보관된 채팅 ‘{0}’ 보기	查看封存對話 {0}
+共 {0} 条记录	Total · {0}	合計 {0} 件	총 {0}개	共 {0} 筆記錄
+{0} / {1} 条记录	{0} of {1}	{0} / {1} 件	{1}개 중 {0}개	{0} / {1} 筆記錄
+共 {0} 条对话	Total chats · {0}	チャット総数 {0} 件	전체 채팅 {0}개	共 {0} 則對話
+，含 {0} 条归档	, including {0} archived	（アーカイブ {0} 件）	 (보관됨 {0}개 포함)	，含 {0} 則封存
+。也可在对话菜单中单独导出。	. You can also export individual chats from their menus.	。チャットのメニューから個別に保存することもできます。	. 채팅 메뉴에서 개별적으로 내보낼 수도 있습니다.	。也可在對話選單中個別匯出。
+已导出 {0} 条对话	Chats exported · {0}	{0} 件を書き出しました	채팅 {0}개 내보냄	已匯出 {0} 則對話
+未新增对话，已跳过 {0} 条重复记录。	No new chats. Skipped {0} duplicates.	新規チャットはありません。重複 {0} 件をスキップしました。	새 채팅이 없습니다. 중복 {0}개를 건너뛰었습니다.	未新增對話，已略過 {0} 筆重複記錄。
+将新增 {0} 条对话	New chats · {0}	新しいチャット {0} 件	새 채팅 {0}개	將新增 {0} 則對話
+，跳过 {0} 条重复记录	, duplicates skipped · {0}	、重複 {0} 件を除外	, 중복 {0}개 건너뜀	，略過 {0} 筆重複記錄
+，跳过 {0} 条空对话	, empty chats skipped · {0}	、空のチャット {0} 件を除外	, 빈 채팅 {0}개 건너뜀	，略過 {0} 則空對話
+另有 {0} 条对话	{0} more chats	ほか {0} 件	외 {0}개 채팅	另有 {0} 則對話
+有 {0} 条对话会按本机配置调整分工或模型。	Team roles or models will be adjusted for {0} chats.	{0} 件の役割またはモデルをこの端末に合わせて変更します。	이 기기에 맞게 채팅 {0}개의 역할 또는 모델을 조정합니다.	有 {0} 則對話會依本機設定調整分工或模型。
+已导入 {0} 条对话	Chats imported · {0}	{0} 件を取り込みました	채팅 {0}개 가져옴	已匯入 {0} 則對話
+此版本的 ZCode 不提供模型选择接口。	This version of ZCode does not support model selection.	このバージョンの ZCode ではモデルを選べません。	이 버전의 ZCode는 모델 선택을 지원하지 않습니다.	此版本的 ZCode 不提供模型選擇介面。
+刷新模型	Refresh models	モデルを更新	모델 새로 고침	重新整理模型
+打开后台登录	Sign in to CLI	CLI にログイン	CLI 로그인	開啟後端登入
+保存默认值	Save defaults	既定値を保存	기본값 저장	儲存預設值
+确认	Confirm	確定	확인	確認
+测试当前选择	Test selection	選択をテスト	선택 항목 테스트	測試目前選擇
+客户端默认模型	Default model	既定のモデル	기본 모델	用戶端預設模型
+正在读取客户端提供的模型与档位…	Loading models and reasoning levels from the client…	モデルと推論の強度を取得中…	클라이언트에서 모델과 추론 강도를 불러오는 중…	正在讀取用戶端提供的模型與強度選項…
+未能刷新。	Could not refresh.	更新できません。	새로 고칠 수 없습니다.	無法重新整理。
+请输入模型标识，或选择列表中的模型	Enter a model ID or choose a model from the list.	モデル ID を入力するか一覧から選択してください。	모델 ID를 입력하거나 목록에서 모델을 선택하세요.	請輸入模型識別碼，或從清單選擇模型
+请输入有效的模型标识	Enter a valid model ID.	有効なモデル ID を入力してください。	올바른 모델 ID를 입력하세요.	請輸入有效的模型識別碼
+当前入口不支持指定模型，请重选	This client interface cannot set a model. Choose another option.	この接続ではモデルを指定できません。選び直してください。	이 인터페이스에서는 모델을 지정할 수 없습니다. 다시 선택하세요.	目前的入口不支援指定模型，請重新選擇
+当前服务中找不到所选模型，请刷新模型清单	This provider has no such model. Refresh the model list.	現在のサービスにこのモデルがありません。一覧を更新してください。	현재 서비스에 해당 모델이 없습니다. 목록을 새로 고치세요.	目前服務中找不到所選模型，請重新整理清單
+该模型不支持所选强度，请重新选择	Choose a reasoning level this model supports.	このモデルが対応している推論の強度を選んでください。	이 모델이 지원하는 추론 강도를 선택하세요.	此模型不支援所選強度，請重新選擇
+正在通过所选模型验证随机短码…	Sending a verification code to the selected model…	選択したモデルでコードを検証中…	선택한 모델로 확인 코드 테스트 중…	正在透過所選模型驗證隨機短碼…
+所选模型已正确返回本次随机校验短码。	The selected model returned the correct code.	選択したモデルが正しいコードを返しました。	선택한 모델이 올바른 코드를 반환했습니다.	所選模型已正確回傳本次隨機驗證短碼。
+登录	Sign in	ログイン	로그인	登入
+测试未完成。	Test incomplete.	テストは完了していません。	테스트를 완료하지 못했습니다.	測試未完成。
+自定义模型	Custom model	カスタムモデル	사용자 지정 모델	自訂模型
+模型	Model	モデル	모델	模型
+推荐	Recommended	推奨	권장	建議
+跟随客户端配置	Use client settings	クライアント設定を使用	클라이언트 설정 사용	沿用用戶端設定
+已选择	Selected	選択済み	선택됨	已選擇
+跟随客户端默认设置	Use client defaults	クライアントの既定値を使用	클라이언트 기본값 사용	沿用用戶端預設設定
+思考强度	Reasoning effort	推論の強度	추론 강도	思考強度
+选择或输入模型后可调整强度。	Choose or enter a model to adjust reasoning effort.	モデルを選択または入力すると推論の強度を変更できます。	모델을 선택하거나 입력하면 추론 강도를 조정할 수 있습니다.	選擇或輸入模型後可調整強度。
+该接口或模型未提供可调档位，使用客户端默认值。	No adjustable levels are available. Using client defaults.	強度の選択肢がないため、クライアントの既定値を使います。	조절 가능한 강도가 없어 클라이언트 기본값을 사용합니다.	此介面或模型未提供可調強度，將使用用戶端預設值。
+使用模型默认强度	Use the model’s default effort	モデルの既定の強度を使用	모델의 기본 추론 강도 사용	使用模型預設強度
+输入客户端中的模型标识	Enter a client model ID	クライアントのモデル ID を入力	클라이언트 모델 ID 입력	輸入用戶端中的模型識別碼
+按客户端支持的模型标识填写。测试会消耗少量额度。	Use a supported model ID. Testing uses a small amount of credit.	有効なモデル ID を入力してください。テストで少量の利用枠を消費します。	지원되는 모델 ID를 입력하세요. 테스트 시 이용량이 소량 차감됩니다.	請填寫用戶端支援的模型識別碼。測試會消耗少量額度。
+请填写客户端支持的模型标识。	Enter a model ID supported by this client.	対応するモデル ID を入力してください。	이 클라이언트가 지원하는 모델 ID를 입력하세요.	請填寫用戶端支援的模型識別碼。
+已保存的模型当前不在可用列表中。请重选或刷新。	The saved model is no longer listed. Refresh or choose another.	保存したモデルが一覧にありません。更新するか選び直してください。	저장한 모델이 목록에 없습니다. 새로 고치거나 다시 선택하세요.	已儲存的模型不在可用清單中，請重新選擇或重新整理。
+所选档位已不可用，请为该模型重新选择思考强度。	That level is unavailable. Choose another reasoning level.	指定した強度は使用できません。別の強度を選んでください。	선택한 강도를 사용할 수 없습니다. 다른 강도를 선택하세요.	所選強度已無法使用，請重新選擇思考強度。
+模型与思考强度	Model & reasoning effort	モデルと推論の強度	모델 및 추론 강도	模型與思考強度
+已更新 {0} 的默认模型。使用独立设置的角色保持不变。	Updated the default model for {0}. Role overrides are unchanged.	{0} の既定モデルを変更しました。役割別の設定は維持されます。	{0}의 기본 모델을 변경했습니다. 역할별 설정은 유지됩니다.	已更新 {0} 的預設模型。角色的獨立設定保持不變。
+{0} 个候选	{0} options	候補 {0} 件	후보 {0}개	{0} 個選項
+校验通过	Verified	検証成功	확인 완료	驗證通過
+测试会消耗少量额度。	Testing uses a small amount of credit.	テストで少量の利用枠を消費します。	테스트 시 이용량이 소량 차감됩니다.	測試會消耗少量額度。
+使用 DSH 官方线路，可填写自定义模型标识。	Using the official DSH service. You can enter a custom model ID.	DSH 公式サービスを使います。独自のモデル ID を入力できます。	DSH 공식 서비스를 사용합니다. 사용자 지정 모델 ID를 입력할 수 있습니다.	使用 DSH 官方服務，可填寫自訂模型識別碼。
+Hy4 flash 为桌面候选，其余来自后台。请测试模型权限与档位。	Hy4 flash is a desktop option. Other models come from the CLI. Test access and effort settings.	Hy4 flash はデスクトップ版の候補で、他は CLI の候補です。権限と強度をテストしてください。	Hy4 flash는 데스크톱 옵션이며 나머지는 CLI에서 제공됩니다. 권한과 강도를 테스트하세요.	Hy4 flash 是桌面版選項，其餘來自後端。請測試模型權限與強度。
+当前接口未提供模型参数，将沿用客户端设置。	No model parameter is available. Using client settings.	モデル指定に対応していないため、クライアント設定を使います。	모델 매개 변수가 없어 클라이언트 설정을 사용합니다.	目前介面未提供模型參數，將沿用用戶端設定。
+候选来自客户端。是否有权使用，请以实际测试为准。	Models are listed by the client. Test your selection to check access.	クライアントから取得した一覧です。使用できるかテストしてください。	클라이언트가 제공한 목록입니다. 테스트로 사용 권한을 확인하세요.	選項由用戶端提供。請實際測試是否有權使用。
+输入客户端使用的模型标识，留空沿用客户端设置。	Enter a model ID or leave blank to use client settings.	モデル ID を入力します。空欄ならクライアント設定を使います。	모델 ID를 입력하거나 비워 두어 클라이언트 설정을 사용하세요.	輸入模型識別碼，留空則沿用用戶端設定。
+模型标识或思考强度无效，请重新选择。	Invalid model ID or effort level. Choose again.	モデル ID または強度が無効です。選び直してください。	모델 ID 또는 추론 강도가 잘못되었습니다. 다시 선택하세요.	模型識別碼或思考強度無效，請重新選擇。
+请先为 DSH 选择模型，再调整思考强度。	Choose a DSH model before changing effort.	先に DSH のモデルを選択してください。	추론 강도를 조정하기 전에 DSH 모델을 선택하세요.	請先為 DSH 選擇模型，再調整思考強度。
+DSH 不支持此思考强度。	DSH does not support this reasoning level.	DSH はこの強度に対応していません。	DSH는 이 추론 강도를 지원하지 않습니다.	DSH 不支援此思考強度。
+Codex 版本不支持指定模型。	This Codex version cannot select a model.	この Codex ではモデルを指定できません。	이 Codex 버전은 모델 지정을 지원하지 않습니다.	此 Codex 版本不支援指定模型。
+Codex 版本不支持独立设置思考强度。	This Codex version cannot set reasoning effort independently.	この Codex では推論の強度を個別に設定できません。	이 Codex 버전은 추론 강도를 따로 지정할 수 없습니다.	此 Codex 版本不支援獨立設定思考強度。
+当前客户端没有提供选择模型的参数。	This client has no model selection parameter.	このクライアントにモデル指定の引数がありません。	이 클라이언트에 모델 선택 매개 변수가 없습니다.	目前用戶端未提供選擇模型的參數。
+当前客户端不支持这个思考强度，请重新选择。	Choose an effort level supported by this client.	このクライアントに対応する強度を選択してください。	이 클라이언트가 지원하는 강도를 선택하세요.	此用戶端不支援這個思考強度，請重新選擇。
+选择客户端类型	Choose a client type	クライアントの種類を選択	클라이언트 유형 선택	選擇用戶端類型
+关闭类型选择	Close type picker	種類選択を閉じる	유형 선택 닫기	關閉類型選擇
+搜索名称或命令	Search names or commands	名前またはコマンドを検索	이름 또는 명령 검색	搜尋名稱或命令
+没有匹配的客户端	No matching clients	該当するクライアントがありません	일치하는 클라이언트가 없습니다	沒有符合的用戶端
+{0} 种接口	Interfaces · {0}	{0} 種類	인터페이스 {0}개	{0} 種介面
+使用 {0} 接口	Use {0}	{0} を使用	{0} 사용	使用 {0} 介面
+桌面版 · Code 后台	Desktop · Code CLI	Desktop · Code CLI	데스크톱 · Code CLI	桌面版 · Code 後端
+桌面版 · WorkBuddy Code	Desktop · WorkBuddy Code	Desktop · WorkBuddy Code	데스크톱 · WorkBuddy Code	桌面版 · WorkBuddy Code
+可使用桌面版自带的后台入口，或选择独立的 codex.exe。	Use the CLI bundled with the desktop app or select a standalone codex.exe.	内蔵 CLI または単体の codex.exe を使用できます。	데스크톱 내장 CLI를 사용하거나 독립 실행형 codex.exe를 선택하세요.	可使用桌面版內建的後端入口，或選擇獨立的 codex.exe。
+识别 DeepSeek Harness 桌面版及其内置 DSH 命令。也支持独立的 dsh.exe。	Detects DeepSeek Harness and its bundled DSH command. Standalone dsh.exe is also supported.	DeepSeek Harness と内蔵 DSH を検出します。単体の dsh.exe にも対応します。	DeepSeek Harness와 내장 DSH 명령을 감지합니다. 독립 실행형 dsh.exe도 지원합니다.	偵測 DeepSeek Harness 桌面版及內建 DSH 命令，也支援獨立的 dsh.exe。
+可选择 ZCode.exe 或随附的 zcode.cjs。支持会话接口的版本可以按角色选择模型和强度。	Choose ZCode.exe or zcode.cjs. Versions with a session interface support per-role models and effort.	ZCode.exe または付属の zcode.cjs を選択します。セッション対応版では役割ごとにモデルと強度を選べます。	ZCode.exe 또는 포함된 zcode.cjs를 선택하세요. 세션 지원 버전은 역할별 모델과 강도를 설정할 수 있습니다.	可選擇 ZCode.exe 或隨附的 zcode.cjs。支援工作階段介面的版本可依角色選擇模型與強度。
+使用 Claude Code 命令行。请选择 claude.exe 或对应的 npm 入口。	Select claude.exe or the Claude Code npm entry point.	claude.exe または Claude Code の npm エントリを選択します。	claude.exe 또는 Claude Code npm 실행 파일을 선택하세요.	請選擇 claude.exe 或對應的 Claude Code npm 入口。
+自动识别 Claude 桌面版和它下载的 Code 后台。桌面聊天和后台命令的授权可能不同。	Detects Claude Desktop and its Code CLI. The CLI may require a separate sign-in.	Claude デスクトップ版と Code CLI を検出します。別途 CLI へのログインが必要な場合があります。	Claude 데스크톱과 Code CLI를 감지합니다. CLI에 별도 로그인이 필요할 수 있습니다.	自動偵測 Claude 桌面版和 Code 後端。桌面聊天與命令列可能需個別登入。
+使用 Gemini CLI。请在客户端完成登录，并使用支持计划模式的版本。	Sign in to Gemini CLI and use a version that supports plan mode.	Gemini CLI にログインし、プランモード対応版を使用してください。	Gemini CLI에 로그인하고 계획 모드를 지원하는 버전을 사용하세요.	請登入 Gemini CLI，並使用支援計畫模式的版本。
+使用 grok 单次任务模式，不自动批准工具请求。请在客户端核对权限。	Uses grok in single-task mode. Tool requests require approval. Check client permissions.	grok の単発モードを使用します。ツールを自動承認しません。クライアントで権限を確認してください。	grok 단일 작업 모드를 사용합니다. 도구 요청은 자동 승인되지 않습니다. 권한을 확인하세요.	使用 grok 單次任務模式，不自動核准工具要求。請在用戶端核對權限。
+自动识别 OpenCode 桌面版及随附的 opencode-cli.exe，也可以单独配置 opencode 命令。	Detects OpenCode Desktop and opencode-cli.exe. You can also configure opencode separately.	OpenCode と付属の opencode-cli.exe を検出します。opencode コマンドも指定できます。	OpenCode 데스크톱과 opencode-cli.exe를 감지합니다. opencode 명령을 별도로 설정할 수 있습니다.	自動偵測 OpenCode 桌面版及隨附的 opencode-cli.exe，也可單獨設定 opencode 命令。
+使用 agent exec 临时会话，沿用客户端自身的服务配置。不会向聊天频道投递消息。	Uses a temporary agent exec session with the client’s provider settings. No messages are posted to channels.	クライアント設定で agent exec の一時セッションを使います。チャットチャンネルには送信しません。	클라이언트 설정으로 agent exec 임시 세션을 사용합니다. 채팅 채널에는 메시지를 보내지 않습니다.	使用 agent exec 暫時工作階段，沿用用戶端服務設定，不會向聊天頻道傳送訊息。
+使用 Hermes Agent 的 Windows 命令行，只读模式处理文本，可写模式启用文件工具。	Uses Hermes Agent for Windows. Read-only mode handles text. Write mode enables file tools.	Windows 版 Hermes Agent を使用します。読み取り専用はテキスト処理、書き込み時はファイルツールが使えます。	Windows용 Hermes Agent를 사용합니다. 읽기 전용 모드는 텍스트만 처리하며 쓰기 모드에서는 파일 도구를 사용합니다.	使用 Hermes Agent 的 Windows 命令列。唯讀模式處理文字，可寫模式啟用檔案工具。
+使用 Pi Coding Agent 命令行，临时会话限制为指定的本地工具。	Pi Coding Agent uses a temporary session restricted to the selected local tools.	Pi Coding Agent の一時セッションでは指定のローカルツールだけを使います。	Pi Coding Agent의 임시 세션은 지정된 로컬 도구만 사용합니다.	使用 Pi Coding Agent 命令列，暫時工作階段僅可使用指定的本機工具。
+分别识别 MiniMax Code 桌面版和 mcode 命令。桌面端能聊天时，后台仍可能需要单独登录。	Detects MiniMax Code and mcode separately. Desktop users may still need to sign in to the CLI.	MiniMax Code と mcode を個別に検出します。CLI には別途ログインが必要な場合があります。	MiniMax Code와 mcode를 각각 감지합니다. CLI에 따로 로그인해야 할 수 있습니다.	分別偵測 MiniMax Code 桌面版與 mcode 命令，後端可能仍需單獨登入。
+分别识别 Kimi Code 桌面版和 kimi 命令。后台需要支持 Markdown 智能体文件的版本。	Detects Kimi Code and kimi separately. The CLI must support Markdown agent files.	Kimi Code と kimi を別々に検出します。Markdown エージェントファイル対応の CLI が必要です。	Kimi Code와 kimi를 별도로 감지합니다. CLI가 Markdown 에이전트 파일을 지원해야 합니다.	分別偵測 Kimi Code 桌面版與 kimi 命令。後端需支援 Markdown 智慧體檔案。
+使用 Antigravity CLI 的 agy.exe。单独的图形界面没有单次任务参数。	Uses agy.exe from Antigravity CLI. The desktop UI alone cannot run one-shot tasks.	Antigravity CLI の agy.exe を使用します。GUI 単体には単発実行の引数がありません。	Antigravity CLI의 agy.exe를 사용합니다. GUI만으로는 단일 작업을 실행할 수 없습니다.	使用 Antigravity CLI 的 agy.exe。單獨的圖形介面沒有單次任務參數。
+使用 Oh My Pi 的 omp 命令。JavaScript 入口需要 Bun 运行环境。	Uses the Oh My Pi omp command. Its JavaScript entry point requires Bun.	Oh My Pi の omp を使用します。JavaScript 版には Bun が必要です。	Oh My Pi의 omp 명령을 사용합니다. JavaScript 실행에는 Bun이 필요합니다.	使用 Oh My Pi 的 omp 命令。JavaScript 入口需要 Bun 執行環境。
+使用独立 GitHub Copilot CLI，需在该客户端完成登录。	Sign in to the standalone GitHub Copilot CLI.	単体の GitHub Copilot CLI にログインしてください。	독립 실행형 GitHub Copilot CLI에 로그인하세요.	使用獨立的 GitHub Copilot CLI，需在該用戶端登入。
+优先使用 WorkBuddy 内置的后台命令。若后台独立要求登录，请在该命令中完成授权。	Prefers the CLI bundled with WorkBuddy. Sign in to it separately if prompted.	WorkBuddy 内蔵 CLI を優先します。必要なら CLI にもログインしてください。	WorkBuddy 내장 CLI를 우선 사용합니다. 메시지가 표시되면 별도로 로그인하세요.	優先使用 WorkBuddy 內建的後端命令。如另有登入提示，請在該命令中完成授權。
+使用独立 CodeBuddy Code 命令行，支持 codebuddy 和 cbc。	Uses standalone CodeBuddy Code with codebuddy or cbc.	単体の CodeBuddy Code を codebuddy または cbc で使用します。	독립형 CodeBuddy Code에서 codebuddy 또는 cbc를 사용합니다.	使用獨立 CodeBuddy Code 命令列，支援 codebuddy 和 cbc。
+使用 qoder 或 qodercli 的非交互模式。请先在客户端完成账号配置。	Uses qoder or qodercli in noninteractive mode. Set up your account in the client first.	qoder または qodercli を非対話モードで使います。先にアカウントを設定してください。	qoder 또는 qodercli의 비대화형 모드를 사용합니다. 먼저 계정을 설정하세요.	使用 qoder 或 qodercli 的非互動模式。請先在用戶端設定帳戶。
+已有附件在所选文件夹外，请移除附件或使用临时文件夹	An attachment is outside this folder. Remove it or use a temporary folder.	添付ファイルがフォルダー外にあります。削除するか一時フォルダーを使ってください。	첨부 파일이 이 폴더 밖에 있습니다. 제거하거나 임시 폴더를 사용하세요.	附件在所選資料夾之外，請移除附件或使用暫存資料夾
+任务进行中，本轮工作文件夹已锁定	The work folder is locked while the task runs.	タスク実行中は作業フォルダーを変更できません。	작업 중에는 작업 폴더가 잠깁니다.	任務進行中，本輪工作資料夾已鎖定
+本轮工作文件夹已锁定，任务结束后可更改	Change the work folder after the current task ends.	タスクの完了後に作業フォルダーを変更できます。	작업이 끝나면 작업 폴더를 변경할 수 있습니다.	本輪工作資料夾已鎖定，任務結束後可變更
+选择新对话的默认文件夹	Choose a default folder for new chats	新しいチャットの既定フォルダーを選択	새 채팅의 기본 폴더 선택	選擇新對話的預設資料夾
+选择本次对话的工作文件夹	Choose a work folder for this chat	このチャットの作業フォルダーを選択	현재 채팅의 작업 폴더 선택	選擇本次對話的工作資料夾
+请选择可用的本地文件夹	Select an available local folder.	使用できるローカルフォルダーを選んでください。	사용할 수 있는 로컬 폴더를 선택하세요.	請選擇可用的本機資料夾
+无法访问所选文件夹，请重新选择	Cannot access this folder. Choose another one.	アクセスできません。別のフォルダーを選択してください。	해당 폴더에 접근할 수 없습니다. 다른 폴더를 선택하세요.	無法存取所選資料夾，請重新選擇
+跟随系统文档	Windows Documents	ドキュメントに合わせる	Windows 문서 폴더	跟隨系統文件
+默认文件夹	Default folder	既定のフォルダー	기본 폴더	預設資料夾
+自选文件夹	Custom folder	指定フォルダー	사용자 지정 폴더	自選資料夾
+设为新对话的默认文件夹	Use as default for new chats	新しいチャットの既定にする	새 채팅의 기본 폴더로 지정	設為新對話的預設資料夾
+文件权限	File permissions	ファイルの権限	파일 권한	檔案權限
+执行者每轮都可以在此文件夹中创建和修改文件。决策者和监督者只读。	Executors can create and edit files here on every turn. Planners and reviewers have read-only access.	実行担当は毎回このフォルダーでファイルを作成、編集できます。計画担当と確認担当は読み取り専用です。	실행 담당은 매번 이 폴더에서 파일을 만들고 수정할 수 있습니다. 계획 및 검토 담당은 읽기만 가능합니다.	執行者每輪都可以在此資料夾建立和修改檔案。決策者與監督者僅可讀取。
+确定	OK	OK	확인	確定
+可选。仅手动检查时调用客户端测试读写，可能消耗额度。发送任务无需检查。	Optional. A manual read/write test may use credits. You can send tasks without it.	任意の読み書きテストです。利用枠を消費する場合があります。タスクの送信にテストは不要です。	수동 읽기 및 쓰기 검사는 선택 사항이며 이용량이 차감될 수 있습니다. 검사 없이도 작업을 보낼 수 있습니다.	選用。手動測試讀寫時可能消耗額度，傳送任務時無須檢查。
+让 Claude Desktop 和 WorkBuddy 各自回报目录并通过本地回调试写一个临时文件。	Ask Claude Desktop and WorkBuddy to report their folder and write a temporary test file locally.	Claude Desktop と WorkBuddy で作業場所を確認し、一時ファイルの書き込みをテストします。	Claude Desktop과 WorkBuddy가 각각 폴더를 보고하고 임시 파일을 쓰도록 합니다.	讓 Claude Desktop 和 WorkBuddy 各自回報目錄，並透過本機回呼試寫暫存檔案。
+新对话将使用这个位置，已有任务的工作文件夹保持不变。	New chats will use this folder. Existing tasks keep their current folders.	新しいチャットに適用されます。既存タスクの作業フォルダーは変わりません。	새 채팅에 적용됩니다. 기존 작업 폴더는 변경되지 않습니다.	新對話將使用這個位置，現有任務的工作資料夾保持不變。
+每轮使用独立的临时目录。请及时将生成的文件移到常用位置。	Each turn gets a separate temporary folder. Move any files you want to keep.	毎回別の一時フォルダーを使用します。残したいファイルは別の場所に移動してください。	매번 별도의 임시 폴더를 사용합니다. 보관할 파일은 다른 위치로 옮기세요.	每輪使用獨立的暫存目錄。請及時將產生的檔案移至常用位置。
+跟随 Windows 的“文档”位置，首次发送时创建。悬停查看完整路径。	Created in Windows Documents when you first send a task. Hover to see the full path.	初回送信時に Windows のドキュメントに作成します。カーソルを合わせるとパスを確認できます。	처음 작업을 전송할 때 Windows 문서 폴더에 생성합니다. 마우스를 올려 전체 경로를 확인하세요.	跟隨 Windows「文件」位置，首次傳送時建立。將游標移到上方可查看完整路徑。
+新对话默认使用这个文件夹，可在「设置 → 常规」中修改。	This is the default for new chats. Change it in Settings → General.	新しいチャットの既定フォルダーです。設定 → 一般で変更できます。	새 채팅의 기본 폴더입니다. 설정 → 일반에서 변경하세요.	新對話預設使用這個資料夾，可在「設定 → 常規」中變更。
+这个文件夹只用于当前对话，也可以设为默认。	This folder applies to this chat only. You can also make it the default.	このチャットだけに使用します。既定にすることもできます。	이 채팅에만 사용됩니다. 기본값으로 지정할 수도 있습니다.	這個資料夾僅用於目前對話，也可設為預設值。
+已勾选	Checked	オン	선택됨	已勾選
+未勾选	Unchecked	オフ	선택 안 됨	未勾選
+工作文件夹	Work folder	作業フォルダー	작업 폴더	工作資料夾
+请选择文件夹	Choose a folder	フォルダーを選択	폴더 선택	請選擇資料夾
+本轮使用临时文件夹	Use a temporary folder for this turn	今回は一時フォルダーを使用	이번에는 임시 폴더 사용	本輪使用暫存資料夾
+无法定位系统文档	Cannot locate Documents	ドキュメントが見つかりません	문서 폴더를 찾을 수 없음	無法定位系統文件
+工作文件夹与权限	Work folder and permissions	作業フォルダーと権限	작업 폴더 및 권한	工作資料夾與權限
+每轮自动允许执行者写入工作文件夹，实际访问受客户端和 Windows 权限限制。	Executors have write access on each turn, subject to client and Windows permissions.	実行担当には毎回書き込みを許可します。クライアントと Windows の権限による制限があります。	실행 담당은 매번 쓸 수 있지만 클라이언트 및 Windows 권한의 제한을 받습니다.	每輪自動允許執行者寫入，實際存取受用戶端和 Windows 權限限制。
+无法定位本机的“文档”文件夹，请选择其他文件夹。	Windows Documents is unavailable. Choose another folder.	ドキュメントが見つかりません。別のフォルダーを選択してください。	문서 폴더를 찾을 수 없습니다. 다른 폴더를 선택하세요.	找不到本機的「文件」資料夾，請選擇其他資料夾。
+默认位置已有同名文件，请选择其他文件夹。	A file already exists at this location. Choose another folder.	同名のファイルがあります。別の場所を選んでください。	같은 이름의 파일이 있습니다. 다른 폴더를 선택하세요.	預設位置已有同名檔案，請選擇其他資料夾。
+系统文档位置暂不可用，请选择其他文件夹。	Documents is temporarily unavailable. Choose another folder.	ドキュメントを現在使用できません。別のフォルダーを選んでください。	문서 폴더를 사용할 수 없습니다. 다른 폴더를 선택하세요.	系統文件位置暫時無法使用，請選擇其他資料夾。
+请选择本地项目文件夹，不能使用整个磁盘。	Choose a local project folder, not an entire drive.	ドライブ全体ではなくローカルのプロジェクトフォルダーを選んでください。	드라이브 전체가 아닌 로컬 프로젝트 폴더를 선택하세요.	請選擇本機專案資料夾，不能使用整個磁碟。
+文件夹不可用。请检查磁盘连接，或重新选择工作文件夹。	Check the drive connection or select another work folder.	ドライブ接続を確認するか、別の作業フォルダーを選んでください。	드라이브 연결을 확인하거나 다른 작업 폴더를 선택하세요.	資料夾無法使用。請檢查磁碟連線或重新選擇工作資料夾。
+无法打开或创建工作文件夹，请检查权限或选择其他位置。	Could not open or create the folder. Check permissions or select another location.	フォルダーを開くか作成できません。権限を確認するか別の場所を選んでください。	폴더를 열거나 만들 수 없습니다. 권한을 확인하거나 다른 위치를 선택하세요.	無法開啟或建立工作資料夾，請檢查權限或選擇其他位置。
+请选择普通的本地文件。	Choose a regular local file.	通常のローカルファイルを選んでください。	일반 로컬 파일을 선택하세요.	請選擇一般的本機檔案。
+选择本轮任务的附件	Choose an attachment for this task	タスクの添付ファイルを選択	이번 작업의 첨부 파일 선택	選擇本輪任務的附件
+请选择工作文件夹内的附件，或切换到临时文件夹	Select a file inside the work folder or switch to a temporary folder.	作業フォルダー内のファイルを選ぶか、一時フォルダーに切り替えてください。	작업 폴더 안의 파일을 선택하거나 임시 폴더로 전환하세요.	請選擇工作資料夾中的附件，或改用暫存資料夾
+无法访问此附件，请选择普通的本地文件	Cannot access this attachment. Select a regular local file.	添付ファイルにアクセスできません。通常のローカルファイルを選んでください。	첨부 파일에 접근할 수 없습니다. 일반 로컬 파일을 선택하세요.	無法存取附件，請選擇一般的本機檔案
+按 Ctrl+V 粘贴文件，或将文件拖入输入框。	Paste files with Ctrl+V or drag them into the input box.	Ctrl+V でファイルを貼り付けるか、入力欄にドラッグします。	Ctrl+V로 파일을 붙여넣거나 입력란으로 드래그하세요.	按 Ctrl+V 貼上檔案，或將檔案拖曳至輸入框。
+请选择文件，文件夹可在下方设为工作目录	Choose files. You can set a folder as the work folder below.	ファイルを選択してください。フォルダーは下の作業フォルダーに設定できます。	파일을 선택하세요. 아래에서 작업 폴더를 설정할 수 있습니다.	請選擇檔案，資料夾可在下方設為工作目錄
+外部附件将在发送时临时复制到工作文件夹。	Files from other folders will be copied temporarily into the work folder when you send.	送信時に外部の添付ファイルを作業フォルダーに一時コピーします。	전송할 때 외부 첨부 파일을 작업 폴더에 임시로 복사합니다.	外部附件將在傳送時暫時複製到工作資料夾。
+导入的附件只保留了文件名，请重新添加或移除后再发送	Only the attachment name was imported. Reattach or remove it before sending.	添付ファイル名のみを取り込みました。再添付または削除してから送信してください。	이름만 가져왔습니다. 전송 전에 파일을 다시 첨부하거나 제거하세요.	匯入的附件僅保留檔名，請重新新增或移除後再傳送
+附件已变化，请重新添加后发送	The attachment changed. Reattach it before sending.	添付ファイルが変更されました。再添付してください。	첨부 파일이 변경되었습니다. 다시 첨부하세요.	附件已變更，請重新新增後再傳送
+附件位于当前工作目录之外，请重新选择	The attachment is outside the work folder. Choose another file.	作業フォルダーの外にあります。選び直してください。	첨부 파일이 작업 폴더 밖에 있습니다. 다시 선택하세요.	附件位於工作目錄之外，請重新選擇
+无法打开工作目录或附件，请重新选择	Cannot open the work folder or attachment. Choose again.	作業フォルダーまたは添付ファイルを開けません。選び直してください。	작업 폴더 또는 첨부 파일을 열 수 없습니다. 다시 선택하세요.	無法開啟工作目錄或附件，請重新選擇
+附件已变化，请重新选择文件。	The attachment changed. Select it again.	添付ファイルが変わりました。もう一度選択してください。	첨부 파일이 변경되었습니다. 다시 선택하세요.	附件已變更，請重新選擇檔案。
+选择文件夹	Select folder	フォルダーを選択	폴더 선택	選擇資料夾
+文件变化记录可能不完整，请打开目录核对。	The change list may be incomplete. Check the folder.	変更の一覧が不完全な可能性があります。フォルダーを確認してください。	변경 목록이 불완전할 수 있습니다. 폴더를 확인하세요.	檔案變更記錄可能不完整，請開啟目錄核對。
+未检测到仍保留在此目录中的新增或修改文件。	No new or modified files remain in this folder.	このフォルダーに追加・変更されたファイルは残っていません。	이 폴더에 추가 또는 수정된 파일이 남아 있지 않습니다.	此目錄中未偵測到仍保留的新增或修改檔案。
+原工作目录已变化	The original work folder has changed.	元の作業フォルダーが変更されました。	기존 작업 폴더가 변경되었습니다.	原工作目錄已變更
+原文件已移动或不在本轮工作目录内	The file moved or is outside the work folder.	ファイルは移動済みか、作業フォルダーの外にあります。	파일이 이동했거나 작업 폴더 밖에 있습니다.	原檔已移動或不在本輪工作目錄中
+无法打开原工作文件夹，请检查路径	Cannot open the original work folder. Check the path.	元のフォルダーを開けません。パスを確認してください。	기존 작업 폴더를 열 수 없습니다. 경로를 확인하세요.	無法開啟原工作資料夾，請檢查路徑
+本轮临时文件夹	Temporary work folder	今回の一時フォルダー	이번 임시 폴더	本輪暫存資料夾
+打开本轮工作文件夹	Open this task’s work folder	今回の作業フォルダーを開く	이번 작업 폴더 열기	開啟本輪工作資料夾
+定位文件	Locate file	場所を開く	파일 찾기	顯示檔案位置
+已核实 {0} 个写入文件	Verified files · {0}	書き込み確認済み {0} 件	쓰기 확인된 파일 {0}개	已核實 {0} 個寫入檔案
+另有其他文件变化	Other files changed	ほかの変更あり	다른 변경 있음	另有其他檔案變更
+共检测到 {0} 个文件变化，点击执行步骤查看。	Files changed · {0}. Open the execution step to see all.	変更は {0} 件です。実行ステップで詳細を確認できます。	파일 변경 {0}개. 실행 단계에서 전체를 확인하세요.	共偵測到 {0} 個檔案變更，請點選執行步驟查看。
+请先检查后台入口。	Check the CLI first.	まず CLI を確認してください。	먼저 CLI를 확인하세요.	請先檢查後端入口。
+未找到 DSH 交互命令。	DSH interactive command not found.	DSH の対話型コマンドが見つかりません。	DSH 대화형 명령을 찾을 수 없습니다.	找不到 DSH 互動命令。
+目录已变化，请重新选择工作文件夹	The location changed. Select the work folder again.	場所が変わりました。作業フォルダーを選び直してください。	경로가 변경되었습니다. 작업 폴더를 다시 선택하세요.	目錄已變更，請重新選擇工作資料夾
+请先检查客户端安装和后台入口	Check installation and the CLI first.	先にインストール状況と CLI を確認してください。	먼저 설치 및 CLI를 확인하세요.	請先檢查用戶端安裝和後端入口
+未能打开客户端。请在客户端中手动打开并确认工作文件夹。	Open the client manually and confirm the work folder.	クライアントを手動で開き、作業フォルダーを確認してください。	클라이언트를 직접 열어 작업 폴더를 확인하세요.	無法開啟用戶端。請手動開啟並確認工作資料夾。
+请等当前检查结束	Wait for the current check to finish.	進行中の確認が終わるまでお待ちください。	진행 중인 검사가 끝날 때까지 기다리세요.	請等目前的檢查結束
+临时文件夹会在每轮发送时单独创建	A new temporary folder is created for each turn.	送信するたびに一時フォルダーを作成します。	전송할 때마다 별도의 임시 폴더가 만들어집니다.	每輪傳送時會分別建立暫存資料夾
+请选择本地项目子目录	Select a local project subfolder.	ローカルのプロジェクトサブフォルダーを選択してください。	로컬 프로젝트 하위 폴더를 선택하세요.	請選擇本機專案子目錄
+这是独立的读写测试，发送任务时不会执行。测试会创建并清理临时文件，可能消耗客户端额度。	This separate test creates and removes temporary files and may use credits. Sending tasks does not run the test.	送信時には実行されない個別の読み書きテストです。一時ファイルを作成して削除します。利用枠を消費する場合があります。	작업 전송과 별개로 임시 파일을 만들고 삭제하는 읽기 및 쓰기 검사입니다. 이용량이 차감될 수 있습니다.	這是獨立的讀寫測試，傳送任務時不會執行。測試會建立和清理暫存檔，可能消耗用戶端額度。
+权限检查	Check access	権限を確認	권한 확인	權限檢查
+更换文件夹	Change folder	フォルダーを変更	폴더 변경	變更資料夾
+检查中…	Checking…	確認中…	확인 중…	檢查中…
+去确认	Confirm	確認する	확인하기	前往確認
+读写	Read/write	読み書き	읽기 및 쓰기	讀寫
+重新检查	Check again	再確認	다시 확인	重新檢查
+本次权限检查通过，所有成员均可按所选方式访问目录。	All team members have the requested access.	全員が指定の権限でアクセスできます。	모든 팀원이 지정된 권한으로 접근할 수 있습니다.	權限檢查通過，所有成員均可按所選方式存取目錄。
+可重新检查，或更换工作文件夹。	Check again or choose a different folder.	再確認するか、別のフォルダーを選択してください。	다시 확인하거나 다른 폴더를 선택하세요.	可重新檢查，或變更工作資料夾。
+实际目录已变化，请关闭窗口并重新选择工作文件夹。	The location changed. Close this dialog and choose the folder again.	場所が変わりました。画面を閉じてフォルダーを選び直してください。	경로가 변경되었습니다. 창을 닫고 폴더를 다시 선택하세요.	實際目錄已變更，請關閉視窗並重新選擇工作資料夾。
+工作目录或团队配置已变化，请重新检查。	The work folder or team changed. Check again.	作業場所またはチームが変わりました。再確認してください。	작업 폴더 또는 팀 구성이 변경되었습니다. 다시 확인하세요.	工作目錄或團隊設定已變更，請重新檢查。
+已停止检查，暂未发送任务。	Check stopped. No task was sent.	確認を停止しました。タスクは未送信です。	검사를 중지했습니다. 작업은 전송되지 않았습니다.	已停止檢查，未傳送任務。
+检查未完成。	Check incomplete.	確認が完了していません。	검사를 완료하지 못했습니다.	檢查未完成。
+权限检查已停止，未发送任务。	Access check stopped. No task was sent.	権限確認を停止しました。タスクは未送信です。	권한 확인을 중지했습니다. 작업은 전송되지 않았습니다.	已停止權限檢查，未傳送任務。
+登录 {0} 后台	Sign in to {0} CLI	{0} の CLI にログイン	{0} CLI 로그인	登入 {0} 後端
+在 {0} 中确认文件夹	Confirm folder in {0}	{0} でフォルダーを確認	{0}에서 폴더 확인	在 {0} 中確認資料夾
+在 {0} 中核对并确认该目录后，再回来重新检查。	Confirm the folder in {0}, then check again here.	{0} でフォルダーを確認してから再実行してください。	{0}에서 폴더를 확인한 후 여기서 다시 검사하세요.	請在 {0} 中核對並確認目錄，再回來重新檢查。
+不发送草稿	Draft stays local	下書きは送信しません	초안은 전송되지 않음	不傳送草稿
+有 {0} 个客户端未通过。可查看原因或重新检查。	Failed checks · {0}. Review the details or check again.	失敗 {0} 件。詳細を確認するか再実行してください。	실패한 클라이언트 {0}개. 세부 정보를 확인하거나 다시 시도하세요.	有 {0} 個用戶端未通過。可查看原因或重新檢查。
+请等当前任务或检查结束	Wait for the current task or check to finish.	実行中のタスクまたは確認が終わるまでお待ちください。	현재 작업이나 검사가 끝날 때까지 기다리세요.	請等目前的任務或檢查結束
+请先选择可用的本地项目文件夹	Choose an available local project folder first.	先に使用可能なローカルのプロジェクトフォルダーを選択してください。	먼저 사용 가능한 로컬 프로젝트 폴더를 선택하세요.	請先選擇可用的本機專案資料夾
+请先选择本地项目子目录	Choose a local project subfolder first.	先にプロジェクトのサブフォルダーを選択してください。	먼저 로컬 프로젝트 하위 폴더를 선택하세요.	請先選擇本機專案子目錄
+打开目录	Open folder	フォルダーを開く	폴더 열기	開啟目錄
+两个客户端分别通过本地回调试写临时文件，中枢核对位置后清理。不会发送当前草稿或附件。	Both clients write a temporary file locally. agentHub verifies its location and removes it. No draft or attachment is sent.	各クライアントが一時ファイルを作成し、agentHub が場所を確認して削除します。下書きや添付ファイルは送信しません。	각 클라이언트가 임시 파일을 쓰면 agentHub가 위치를 확인하고 삭제합니다. 초안과 첨부 파일은 전송하지 않습니다.	兩個用戶端各自試寫暫存檔，中樞核對位置後清理。不會傳送目前的草稿或附件。
+等待中	Waiting	待機中	대기 중	等待中
+此结果仅确认后台目录和本地试写。登录状态与正式任务中的文件写入会单独显示。	This checks the working directory and a local test write only. Sign-in and task file changes are shown separately.	ここでは作業場所とローカルの書き込みだけを確認します。ログインと実際の変更は別に表示されます。	작업 폴더와 로컬 시험 쓰기만 확인합니다. 로그인 및 실제 작업 변경 사항은 따로 표시됩니다.	僅確認後端目錄和本機試寫。登入狀態與正式任務中的檔案寫入會分別顯示。
+重新验证	Verify again	再検証	다시 검증	重新驗證
+停止验证	Stop test	検証を停止	검증 중지	停止驗證
+验证写入目录	Verify write location	書き込み先を確認	쓰기 위치 확인	驗證寫入目錄
+正在试写	Testing write	書き込み中	쓰기 검사 중	正在試寫
+正在等待客户端回报工作目录…	Waiting for the client’s working directory…	クライアントの作業場所を確認中…	클라이언트가 작업 경로를 보낼 때까지 대기 중…	正在等待用戶端回報工作目錄…
+未通过	Failed	失敗	실패	未通過
+目录一致 · 已核对并清理试写文件	Folder matched · Test file verified and removed	場所が一致 · テストファイルを確認して削除しました	폴더 일치 · 테스트 파일 확인 및 삭제 완료	目錄一致 · 已核對並清理試寫檔案
+目录已变化，请重新选择。	The folder changed. Select it again.	フォルダーが変わりました。選択し直してください。	폴더가 변경되었습니다. 다시 선택하세요.	目錄已變更，請重新選擇。
+已停止	Stopped	停止済み	중지됨	已停止
+没有完成本次验证。	Verification did not finish.	検証が完了しませんでした。	검증을 완료하지 못했습니다.	未完成本次驗證。
+正在核对客户端目录…	Verifying client folders…	クライアントの作業場所を確認中…	클라이언트 폴더 확인 중…	正在核對用戶端目錄…
+工作目录已变化，请重新选择。	The work folder changed. Select it again.	作業フォルダーが変わりました。選択し直してください。	작업 폴더가 변경되었습니다. 다시 선택하세요.	工作目錄已變更，請重新選擇。
+本次验证已停止。	Verification stopped.	検証を停止しました。	검증을 중지했습니다.	本次驗證已停止。
+读写已验证	Read/write verified	読み書き確認済み	읽기 및 쓰기 확인됨	讀寫已驗證
+读取已验证	Read verified	読み取り確認済み	읽기 확인됨	讀取已驗證
+校验文件位置已变化，无法确认目录权限。	The test file moved. Access could not be verified.	テストファイルが移動したため権限を確認できません。	시험 파일 위치가 변경되어 접근 권한을 확인할 수 없습니다.	驗證檔案位置已變更，無法確認目錄權限。
+校验回执内容异常。	Unexpected verification response.	検証結果が正しくありません。	예상하지 못한 검증 응답입니다.	驗證回執內容異常。
+此调用模式仅支持文本，不能核实文件访问。请换用支持文件工具的成员，或使用临时文件夹纯对话。	This mode only supports text. Use a client with file tools or a temporary folder for text chat.	このモードはテキスト専用です。ファイル対応のクライアントか、テキスト用の一時フォルダーを使用してください。	이 모드는 텍스트만 지원합니다. 파일 도구를 지원하는 클라이언트를 사용하거나 임시 폴더에서 채팅하세요.	此模式僅支援文字，無法驗證檔案存取。請使用支援檔案工具的成員，或以暫存資料夾進行文字對話。
+未收到正确的写入回执。请确认客户端信任此目录并允许编辑。	Write verification failed. Make sure the client trusts this folder and allows edits.	書き込みを確認できません。フォルダーが信頼され、編集できるか確認してください。	쓰기를 확인할 수 없습니다. 클라이언트가 이 폴더를 신뢰하고 편집을 허용하는지 확인하세요.	未收到正確的寫入回執。請確認用戶端信任此目錄並允許編輯。
+未读到指定文件的校验内容。请确认客户端信任此目录且可读取文件。	Could not read the test file. Check folder trust and read access.	テストファイルを読めません。信頼設定と読み取り権限を確認してください。	시험 파일을 읽을 수 없습니다. 폴더 신뢰 및 읽기 권한을 확인하세요.	未讀到指定檔案的驗證內容，請確認用戶端信任目錄且可讀取檔案。
+中枢无法在此目录创建或读取校验文件，请检查 Windows 文件夹权限。	agentHub could not create or read the test file. Check Windows folder permissions.	テストファイルの作成または読み取りができません。Windows のフォルダー権限を確認してください。	시험 파일을 만들거나 읽을 수 없습니다. Windows 폴더 권한을 확인하세요.	中樞無法在此目錄建立或讀取驗證檔案，請檢查 Windows 資料夾權限。
+文件核验失败。	File verification failed.	ファイルの検証に失敗しました。	파일 검증에 실패했습니다.	檔案驗證失敗。
+未能清理本次校验文件，请检查工作文件夹。	Could not remove the test file. Check the work folder.	テストファイルを削除できません。作業フォルダーを確認してください。	시험 파일을 삭제할 수 없습니다. 작업 폴더를 확인하세요.	未能清理驗證檔案，請檢查工作資料夾。
+正在验证	Verifying	検証中	검증 중	正在驗證
+此成员的核验结果已过期，请重试。	The check for this member expired. Try again.	このメンバーの確認結果は期限切れです。再試行してください。	해당 팀원의 검증이 만료되었습니다. 다시 시도하세요.	此成員的驗證結果已過期，請重試。
+无法核实目录的实际位置。	Could not verify the folder location.	実際のフォルダーの場所を確認できません。	폴더의 실제 위치를 확인할 수 없습니다.	無法核實目錄的實際位置。
+请使用本机磁盘上的工作目录。	Choose a work folder on a local drive.	ローカルドライブのフォルダーを指定してください。	로컬 드라이브에 있는 작업 폴더를 선택하세요.	請使用本機磁碟上的工作目錄。
+工作文件夹已移动或不可访问。	The work folder moved or is unavailable.	作業フォルダーが移動したかアクセスできません。	작업 폴더가 이동했거나 접근할 수 없습니다.	工作資料夾已移動或無法存取。
+无法锁定工作文件夹，请检查目录和权限。	Could not lock the work folder. Check its location and permissions.	作業フォルダーを固定できません。場所と権限を確認してください。	작업 폴더를 잠글 수 없습니다. 위치와 권한을 확인하세요.	無法鎖定工作資料夾，請檢查目錄和權限。
+无法使用指定的工作文件夹，已停止调用。	Stopped because the selected work folder is unavailable.	指定したフォルダーを使用できないため停止しました。	선택한 작업 폴더를 사용할 수 없어 중지했습니다.	無法使用指定的工作資料夾，已停止呼叫。
+客户端工作目录与所选目录不一致。请核对工作目录与权限。	The client is using a different folder. Check the path and permissions.	作業場所が設定と異なります。パスと権限を確認してください。	클라이언트의 폴더가 다릅니다. 경로와 권한을 확인하세요.	用戶端工作目錄與所選目錄不一致。請核對工作目錄和權限。
+刚刚	Just now	たった今	방금	剛剛
+思考摘要	Reasoning summary	推論の要約	추론 요약	思考摘要
+工作摘要	Work summary	作業の要約	작업 요약	工作摘要
+思考过程	Reasoning	思考過程	추론 과정	思考過程
+思考摘要与进度	Reasoning and progress	推論の要約と進捗	추론 요약 및 진행 상황	思考摘要與進度
+工作摘要与进度	Work summary and progress	作業の要約と進捗	작업 요약 및 진행 상황	工作摘要與進度
+正在思考	Thinking	思考中	생각 중	正在思考
+思考与执行进度	Reasoning and task progress	思考と実行の進捗	추론 및 실행 진행 상황	思考與執行進度
+执行进度	Progress	実行状況	진행 상황	執行進度
+收起	Collapse	折りたたむ	접기	收合
+展开	Expand	展開	펼치기	展開
+已展开	Expanded	展開済み	펼쳐짐	已展開
+已收起	Collapsed	折りたたみ済み	접힘	已收合
+查看思考过程	Show reasoning	思考過程を表示	추론 과정 보기	查看思考過程
+查看执行进度	Show task progress	実行状況を表示	진행 상황 보기	查看執行進度
+复制完整思考过程	Copy full reasoning	思考過程をコピー	전체 추론 과정 복사	複製完整思考過程
+回到最新内容	Jump to latest	最新の内容へ	최신 내용으로 이동	回到最新內容
+完整思考过程	Full reasoning	思考過程の全文	전체 추론 과정	完整思考過程
+执行进度列表	Progress log	実行履歴	진행 기록	執行進度清單
+上下拖动调整高度，双击恢复默认高度	Drag vertically to resize. Double-click to reset.	上下にドラッグして高さを変更。ダブルクリックで元に戻します。	위아래로 끌어 높이를 조정하세요. 두 번 클릭하면 초기화됩니다.	上下拖曳調整高度，按兩下還原預設高度
+调整过程面板高度	Resize progress panel	進捗パネルの高さを調整	진행 패널 높이 조절	調整過程面板高度
+此步骤只记录了状态，没有可回看的思考文本。	Only status was recorded for this step.	この手順には状態だけが記録されています。	이 단계에는 상태만 기록되었습니다.	此步驟僅記錄狀態，沒有可回看的思考文字。
+已分配任务	Assigned task	割り当てたタスク	배정된 작업	已指派任務
+复核结论	Review findings	確認結果	검토 결과	複核結論
+决策建议	Recommendation	提案内容	계획 제안	決策建議
+执行结果	Result	実行結果	실행 결과	執行結果
+客户端已回报所选工作目录	Client confirmed the work folder	クライアントが作業場所を確認しました	작업 폴더 확인됨	用戶端已回報所選工作目錄
+已建立后台会话	Session started	セッション開始	세션 시작됨	已建立後端工作階段
+正在生成回复	Generating reply	回答を生成中	답변 생성 중	正在產生回覆
+正在调用工具	Using a tool	ツールを使用中	도구 사용 중	正在呼叫工具
+正在处理请求	Processing request	リクエストを処理中	요청 처리 중	正在處理要求
+正在运行命令	Running command	コマンド実行中	명령 실행 중	正在執行命令
+命令已结束	Command finished	コマンド完了	명령 완료	命令已結束
+客户端报告了文件改动	The client reported file changes	ファイルの変更を検出	파일 변경 보고됨	用戶端回報了檔案變更
+正在调用客户端工具	Using a client tool	クライアントのツールを使用中	클라이언트 도구 사용 중	正在呼叫用戶端工具
+正在返回回复	Receiving reply	回答を受信中	응답 수신 중	正在回傳回覆
+{0} 秒	{0}s	{0} 秒	{0}초	{0} 秒
+{0} 分 {1} 秒	{0}m {1}s	{0} 分 {1} 秒	{0}분 {1}초	{0} 分 {1} 秒
+收到的任务	Received task	受け取ったタスク	받은 작업	收到的任務
+已确认模型	Model confirmed	モデルを確認済み	모델 확인됨	已確認模型
+{0} / {1} 个客户端通过本地试写	{0} / {1} clients passed the local write test	{0} / {1} 件の書き込み成功	{0} / {1}개 클라이언트가 로컬 쓰기 검사 통과	{0} / {1} 個用戶端通過本機試寫
+隐藏标签页	Hide tabs	タブを隠す	탭 숨기기	隱藏分頁
+显示标签页	Show tabs	タブを表示	탭 표시	顯示分頁
+切换标签页	Toggle tabs	タブの表示切替	탭 표시 전환	切換分頁
+查找  Ctrl+F	Find  Ctrl+F	検索  Ctrl+F	찾기  Ctrl+F	尋找  Ctrl+F
+磁盘文件已改变，当前草稿已保留	The file changed on disk. Your draft is safe.	ファイルが変更されました。編集中の内容は保持されています。	디스크의 파일이 변경되었습니다. 초안은 유지됩니다.	磁碟檔案已變更，目前的草稿已保留
+此次修改创建了「{0}」。拒绝后将移除这个文件。	This change created “{0}”. Rejecting it removes the file.	この変更で「{0}」が作成されました。却下するとファイルが削除されます。	이 변경으로 “{0}” 파일이 생성되었습니다. 거부하면 파일이 삭제됩니다.	此次變更新增了「{0}」。拒絕後將移除此檔案。
+此文件已删除	This file was deleted	このファイルは削除されました	삭제된 파일입니다	此檔案已刪除
+打开	Open	開く	열기	開啟
+打开或新建文件	Open or create a file	ファイルを開く・作成	파일 열기 또는 만들기	開啟或新增檔案
+打开文件	Open file	ファイルを開く	파일 열기	開啟檔案
+待审阅	Pending	未確認	검토 대기	待審閱
+放大标签页	Expand tab	タブを拡大	탭 확대	放大分頁
+放弃「{0}」中尚未保存的修改？	Discard unsaved changes to “{0}”?	「{0}」の未保存の変更を破棄しますか？	“{0}”의 저장하지 않은 변경을 취소할까요?	放棄「{0}」中尚未儲存的變更？
+放弃并退出	Discard and exit	破棄して終了	버리고 종료	放棄並結束
+放弃更改	Discard changes	変更を破棄	변경 사항 취소	放棄變更
+复制路径	Copy path	パスをコピー	경로 복사	複製路徑
+更改历史暂时仅保存在本次会话中	Change history is only available in this session.	変更履歴はこのセッション中のみ利用できます。	이번 세션에서만 변경 기록을 볼 수 있습니다.	變更記錄目前僅保留於本次工作階段
+关闭 {0}	Close {0}	{0} を閉じる	{0} 닫기	關閉 {0}
+关闭查找	Close search	検索を閉じる	찾기 닫기	關閉搜尋
+还有 {0} 个文件尚未保存。退出前要保存吗？	You have {0} unsaved files. Save before exiting?	未保存のファイルが {0} 件あります。終了する前に保存しますか？	저장하지 않은 파일이 {0}개 있습니다. 종료 전에 저장할까요?	還有 {0} 個檔案尚未儲存。結束前要儲存嗎？
+还原失败，文件已变化或不可写	Could not restore the file. It changed or is read-only.	ファイルが変更されたか書き込みできないため、復元できませんでした。	파일이 변경되었거나 쓰기 권한이 없어 복원하지 못했습니다.	還原失敗，檔案已變更或無法寫入
+将「{0}」还原到本次修改前的内容？	Restore “{0}” to its state before this change?	「{0}」を今回の変更前に戻しますか？	“{0}”을 이번 변경 전 상태로 복원할까요?	將「{0}」還原到此次變更前的內容？
+接受	Accept	承認	수락	接受
+拒绝	Reject	却下	거부	拒絕
+拒绝更改	Reject change	変更を却下	변경 거부	拒絕變更
+客户端正在使用此目录，请在任务结束后保存	A client is using this folder. Save when the task finishes.	クライアントの処理が終わってから保存してください。	클라이언트가 이 폴더를 사용 중입니다. 작업이 끝나면 저장하세요.	用戶端正在使用此目錄，請在任務結束後儲存
+没有匹配的文件	No matching files	一致するファイルなし	일치하는 파일 없음	沒有相符的檔案
+请输入现有目录中的文本文件名	Enter a text file name in an existing folder.	既存フォルダー内のテキストファイル名を入力してください。	기존 폴더에 텍스트 파일 이름을 입력하세요.	請輸入現有目錄中的文字檔名
+请先保存或放弃当前编辑	Save or discard the current edits first.	編集中の内容を保存または破棄してください。	먼저 현재 편집 내용을 저장하거나 버리세요.	請先儲存或放棄目前的編輯
+请选择当前工作文件夹内的文件	Choose a file in the current workspace.	現在の作業フォルダー内のファイルを選んでください。	현재 작업 폴더 안에서 파일을 선택하세요.	請選擇目前工作資料夾內的檔案
+全部保存	Save all	すべて保存	모두 저장	全部儲存
+确认还原	Restore	復元する	복원 확인	確認還原
+筛选更改…	Filter changes…	変更を絞り込み…	변경 필터링…	篩選變更…
+筛选文件…	Filter files…	ファイルを絞り込み…	파일 필터링…	篩選檔案…
+上一处更改	Previous change	前の変更	이전 변경	上一處變更
+上一个匹配	Previous match	前の一致	이전 일치 항목	上一個相符項目
+上一页	Previous page	前のページ	이전 페이지	上一頁
+十六进制	Hex	16 進数	16진수	十六進位
+收起文件列表	Hide file list	ファイル一覧を閉じる	파일 목록 숨기기	收合檔案清單
+手动编辑	Manual edit	手動編集	직접 편집	手動編輯
+刷新	Refresh	更新	새로 고침	重新整理
+同名文件已存在	A file with this name already exists.	同名のファイルがすでにあります。	같은 이름의 파일이 이미 있습니다.	已有同名檔案
+退出放大	Restore layout	元のサイズに戻す	확대 종료	還原版面
+外部修改	External edit	外部の変更	외부 변경	外部修改
+未保存	Unsaved	未保存	저장 안 됨	未儲存
+文本过大或包含无效字符，未保存	The text is too large or contains invalid characters. No changes were saved.	テキストが大きすぎるか無効な文字が含まれるため、保存できません。	텍스트가 너무 크거나 잘못된 문자가 있어 저장하지 못했습니다.	文字過大或包含無效字元，未儲存
+文件更改	File changes	ファイルの変更	파일 변경	檔案變更
+新增 {0} 行，删除 {1} 行	{0} lines added, {1} lines removed	{0} 行追加、{1} 行削除	{0}줄 추가, {1}줄 삭제	新增 {0} 行，刪除 {1} 行
+文件夹为空	This folder is empty	フォルダーは空です	빈 폴더입니다	資料夾為空
+文件浏览器	File explorer	ファイル一覧	파일 탐색기	檔案瀏覽器
+文件名或相对路径	File name or relative path	ファイル名または相対パス	파일 이름 또는 상대 경로	檔名或相對路徑
+文件尚未保存	Unsaved files	未保存のファイル	저장하지 않은 파일	檔案尚未儲存
+文件无法保存，请检查权限和占用情况	Cannot save. Check permissions and whether the file is in use.	保存できません。権限とファイルの使用状況を確認してください。	저장할 수 없습니다. 권한과 파일 사용 여부를 확인하세요.	無法儲存檔案，請檢查權限及使用狀態
+文件已有后续修改，无法直接还原	The file has newer changes and cannot be restored directly.	新しい変更があるため、そのまま復元できません。	이후 변경 내용이 있어 바로 복원할 수 없습니다.	檔案已有後續變更，無法直接還原
+文字预览	Text preview	テキストのプレビュー	텍스트 미리 보기	文字預覽
+无法打开文件	Unable to open file	ファイルを開けません	파일을 열 수 없습니다	無法開啟檔案
+无法打开文件夹	Unable to open folder	フォルダーを開けません	폴더를 열 수 없습니다	無法開啟資料夾
+无法读取文件，请检查位置和权限	Could not read this file. Check its path and permissions.	ファイルを読み込めません。場所と権限を確認してください。	파일을 읽을 수 없습니다. 경로와 권한을 확인하세요.	無法讀取檔案，請檢查位置與權限
+无法复制路径	Cannot copy path	パスをコピーできません	경로를 복사할 수 없습니다	無法複製路徑
+无法显示更改	Cannot display changes	変更を表示できません	변경을 표시할 수 없습니다	無法顯示變更
+下一处更改	Next change	次の変更	다음 변경	下一處變更
+下一个匹配	Next match	次の一致	다음 일치 항목	下一個相符項目
+下一页	Next page	次のページ	다음 페이지	下一頁
+显示更改	Show changes	変更を表示	변경 보기	顯示變更
+协作图 · 已固定	Team graph · Pinned	チーム図 · 固定済み	협업 그래프 · 고정됨	協作圖 · 已釘選
+新建	Created	作成	생성	新增
+新建文件	New file	新規ファイル	새 파일	新增檔案
+修改	Modified	変更	수정	修改
+压缩包目录	Archive contents	アーカイブの内容	압축 파일 내용	壓縮檔內容
+要保存对「{0}」的修改吗？	Save changes to “{0}”?	「{0}」の変更を保存しますか？	“{0}”의 변경을 저장할까요?	要儲存對「{0}」的修改嗎？
+已复制路径	Path copied	パスをコピーしました	경로 복사됨	已複製路徑
+已还原此次更改	Change reverted	変更を元に戻しました	변경을 되돌렸습니다	已還原此次變更
+已接受	Accepted	承認済み	수락됨	已接受
+已拒绝	Rejected	却下済み	거부됨	已拒絕
+隐藏更改	Hide changes	変更を隠す	변경 숨기기	隱藏變更
+用记事本打开	Open in Notepad	メモ帳で開く	메모장에서 열기	用記事本開啟
+原编码无法表示这些字符，未保存	The original encoding cannot represent these characters. No changes were saved.	元の文字コードで表現できない文字があるため保存できません。	원래 인코딩에서 지원하지 않는 문자가 있어 저장하지 못했습니다.	原編碼無法表示這些字元，未儲存
+在文件中查找	Find in file	ファイル内を検索	파일에서 찾기	在檔案中尋找
+暂无更改	No changes yet	変更はありません	아직 변경 없음	尚無變更
+正在比较…	Comparing…	比較中…	비교 중…	正在比較…
+正在读取…	Loading…	読み込み中…	읽는 중…	正在讀取…
+返回编辑	Back to editor	編集に戻る	편집으로 돌아가기	返回編輯
+查看文件	View file	ファイルを表示	파일 보기	檢視檔案
+查看全部 {0} 个文件	View all {0} files	すべてのファイルを表示（{0} 件）	파일 {0}개 모두 보기	檢視全部 {0} 個檔案
+文本预览	Text preview	テキストプレビュー	텍스트 미리 보기	文字預覽
+已截断，完整内容请在外部打开	Preview truncated. Open externally for the full file.	一部のみ表示しています。全文は外部で開いてください。	미리 보기가 잘렸습니다. 전체 파일은 외부에서 여세요.	預覽已截斷，請在外部開啟完整內容

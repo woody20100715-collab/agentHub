@@ -1,0 +1,61 @@
+Language	简体中文	English	日本語	한국어	繁體中文
+Install	安装 agentHub	Install agentHub	agentHub のインストール	agentHub 설치	安裝 agentHub
+Intro	让多个 AI 客户端在本机分工协作。	Bring your local AI clients together.	複数の AI クライアントをこの PC で連携させます。	이 PC의 AI 클라이언트가 함께 작업합니다.	讓多個 AI 用戶端在本機分工協作。
+Start	立即安装	Install	インストール	설치	立即安裝
+Folder	安装位置	Install location	インストール先	설치 위치	安裝位置
+Size	需要 {0} MB	{0} MB required	必要容量 {0} MB	{0} MB 필요	需要 {0} MB
+Choose	选择文件夹	Select folder	フォルダーを選択	폴더 선택	選擇資料夾
+Change	更改安装位置	Change install location	インストール先を変更	설치 위치 변경	更改安裝位置
+Shortcut	创建桌面快捷方式	Create a desktop shortcut	デスクトップにショートカットを作成	바탕 화면 바로 가기 만들기	建立桌面捷徑
+Local	仅为当前 Windows 用户安装	Only for your Windows account	現在の Windows ユーザーのみ	현재 Windows 사용자에게만 설치	僅為目前的 Windows 使用者安裝
+Cancel	取消	Cancel	キャンセル	취소	取消
+Back	返回	Back	戻る	뒤로	返回
+Finish	完成	Done	完了	완료	完成
+Exit	关闭	Close	閉じる	닫기	關閉
+Minimize	最小化	Minimize	最小化	최소화	最小化
+Installing	正在安装 agentHub	Installing agentHub	インストール中	agentHub 설치 중	正在安裝 agentHub
+Repairing	正在修复 agentHub	Repairing agentHub	修復中	agentHub 복구 중	正在修復 agentHub
+Upgrading	正在更新 agentHub	Updating agentHub	更新中	agentHub 업데이트 중	正在更新 agentHub
+Removing	正在卸载 agentHub	Removing agentHub	アンインストール中	agentHub 제거 중	正在解除安裝 agentHub
+Preparing	正在校验安装包	Verifying the installer	パッケージを検証中	설치 파일 확인 중	正在驗證安裝套件
+Copying	正在安装程序文件	Installing files	ファイルをインストール中	파일 설치 중	正在安裝程式檔案
+Links	正在创建快捷方式	Creating shortcuts	ショートカットを作成中	바로 가기 만드는 중	正在建立捷徑
+Checking	正在核对已安装的文件	Checking installed files	ファイルを確認中	설치된 파일 확인 중	正在檢查已安裝的檔案
+Stopping	正在取消，请稍候…	Cancelling…	キャンセル中…	취소 중…	正在取消，請稍候…
+BusyHint	安装期间请保持此窗口打开。	Keep this window open until setup finishes.	完了するまでこの画面を閉じないでください。	완료될 때까지 창을 열어 두세요.	請保持此視窗開啟，直到安裝完成。
+Ready	安装完成	Installation complete	インストール完了	설치 완료	安裝完成
+Repaired	修复完成	Repair complete	修復完了	복구 완료	修復完成
+Updated	更新完成	Update complete	更新完了	업데이트 완료	更新完成
+Go	打开 agentHub	Open agentHub	agentHub を開く	agentHub 열기	開啟 agentHub
+GoHint	现在可以连接本机客户端，开始协作。	Connect your local clients and start working.	クライアントを接続して作業を始めましょう。	로컬 클라이언트를 연결하고 작업을 시작하세요.	現在可以連接本機用戶端，開始協作。
+Later	稍后打开	Open later	後で開く	나중에 열기	稍後開啟
+Removed	已卸载 agentHub	agentHub removed	アンインストール完了	agentHub 제거 완료	已解除安裝 agentHub
+Keep	对话、设置和工作文件已保留。	Your chats, settings and work files are safe.	チャット、設定、作業ファイルは保持されます。	대화, 설정, 작업 파일은 유지됩니다.	對話、設定與工作檔案已保留。
+Manage	管理 agentHub	Manage agentHub	agentHub の管理	agentHub 관리	管理 agentHub
+ManageHint	已安装当前版本，可修复缺失或损坏的文件。	Repair missing or damaged files in this version.	不足または破損したファイルを修復できます。	누락되거나 손상된 파일을 복구할 수 있습니다.	已安裝目前版本，可修復遺失或損毀的檔案。
+Repair	修复安装	Repair	修復	복구	修復安裝
+Upgrade	更新 agentHub	Update agentHub	agentHub の更新	agentHub 업데이트	更新 agentHub
+UpgradeNow	立即更新	Update	更新	업데이트	立即更新
+UpgradeHint	更新会保留你的对话、设置和工作文件。	Updates keep your chats, settings and work files.	更新後もチャット、設定、作業ファイルを保持します。	업데이트 후에도 대화, 설정, 작업 파일은 유지됩니다.	更新會保留你的對話、設定與工作檔案。
+Remove	卸载	Uninstall	アンインストール	제거	解除安裝
+Confirm	卸载 agentHub？	Uninstall agentHub?	agentHub を削除しますか？	agentHub를 제거할까요?	解除安裝 agentHub？
+ConfirmHint	将移除程序文件和快捷方式，保留你的对话、设置和工作文件。	This removes the app and its shortcuts. Your chats, settings and work files will stay on this PC.	アプリとショートカットを削除します。チャット、設定、作業ファイルは保持されます。	앱과 바로 가기를 제거합니다. 대화, 설정, 작업 파일은 유지됩니다.	將移除程式檔案與捷徑，保留你的對話、設定與工作檔案。
+RemoveNow	确认卸载	Uninstall	削除する	제거 확인	確認解除安裝
+Stopped	已取消操作	Cancelled	キャンセルしました	취소됨	已取消操作
+Failed	未能完成操作	Setup could not finish	操作を完了できませんでした	작업을 완료하지 못했습니다	無法完成操作
+Retry	重试	Try again	再試行	다시 시도	重試
+BadPath	请选择可写的本机文件夹，避开程序的数据目录和链接目录。	Choose a writable local folder outside linked folders and app data.	リンク先やアプリのデータ以外の書き込み可能なフォルダーを選択してください。	앱 데이터와 연결된 폴더를 제외한 쓰기 가능한 로컬 폴더를 선택하세요.	請選擇可寫入的本機資料夾，避開程式的資料與連結目錄。
+NotEmpty	所选位置已有文件，请换一个空文件夹。	This folder contains files. Choose an empty folder.	空のフォルダーを選択してください。	비어 있는 폴더를 선택하세요.	所選位置已有檔案，請選擇空資料夾。
+Space	安装盘或临时文件夹空间不足，请释放空间后重试。	Free up space on the install or temporary drive and retry.	インストール先や一時フォルダーの空き容量を確保してください。	설치 또는 임시 드라이브의 여유 공간을 확보하세요.	安裝磁碟或暫存資料夾空間不足，請釋放空間後重試。
+Native	Windows 安装服务未能完成操作，请检查安装位置和权限。	Windows Installer could not finish. Check the folder and permissions.	インストール先と権限を確認してください。	설치 경로와 권한을 확인하세요.	Windows 安裝服務無法完成操作，請檢查安裝位置與權限。
+Running	请等任务结束，退出正在运行的 agentHub 后重试。	Finish your tasks, close agentHub and try again.	作業を終えて agentHub を閉じ、再試行してください。	작업을 마치고 agentHub를 종료한 후 다시 시도하세요.	請等任務結束並退出執行中的 agentHub 後重試。
+Busy	另一个安装程序正在运行，请稍后再试。	Another installation is in progress. Try again later.	別のインストールが完了してから再試行してください。	진행 중인 설치가 끝나면 다시 시도하세요.	另一個安裝程式正在執行，請稍後再試。
+Blocked	系统策略阻止了安装，请联系设备管理员。	System policy blocked setup. Contact your administrator.	ポリシーによりブロックされました。管理者にお問い合わせください。	시스템 정책으로 차단되었습니다. 관리자에게 문의하세요.	系統原則阻止了安裝，請聯絡裝置管理員。
+Newer	本机已安装更高版本。	A newer version is already installed.	新しいバージョンがインストールされています。	더 최신 버전이 설치되어 있습니다.	本機已安裝較新版本。
+Changed	安装状态已改变，请重新打开安装程序。	The installation changed. Reopen setup.	状態が変わりました。セットアップを開き直してください。	상태가 변경되었습니다. 설치 프로그램을 다시 여세요.	安裝狀態已變更，請重新開啟安裝程式。
+VerifyFailed	部分程序文件未通过校验，请重新打开安装程序并选择修复。	Some files failed verification. Reopen setup and select Repair.	ファイルの検証に失敗しました。再度開いて修復してください。	파일 확인에 실패했습니다. 다시 열고 복구를 선택하세요.	部分程式檔案未通過驗證，請重新開啟安裝程式並選擇修復。
+Corrupt	安装包不完整，请重新获取安装包。	This installer is incomplete. Get a new copy.	インストーラーを再取得してください。	설치 파일을 다시 받으세요.	安裝套件不完整，請重新取得安裝套件。
+Restart	请在方便时重启 Windows 以完成操作。	Restart Windows when convenient to finish.	Windows を再起動して完了してください。	Windows를 다시 시작하면 완료됩니다.	請在方便時重新啟動 Windows 以完成操作。
+PathOpen	打开安装目录	Open install folder	インストール先を開く	설치 폴더 열기	開啟安裝目錄
+AlreadyOpen	请先退出已打开的 agentHub，再启动此版本。	Close the running copy of agentHub before opening this version.	実行中の agentHub を終了してください。	실행 중인 agentHub를 먼저 종료하세요.	請先退出執行中的 agentHub，再啟動此版本。
+More	更多选项	More options	その他のオプション	추가 옵션	更多選項
