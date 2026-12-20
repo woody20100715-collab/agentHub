@@ -26,6 +26,12 @@ zh-CN	en-US	ja-JP	ko-KR	zh-TW
 外观	Appearance	外観	모양	外觀
 键盘快捷键	Keyboard shortcuts	キーボードショートカット	키보드 단축키	鍵盤快速鍵
 关于 agentHub	About agentHub	agentHub について	agentHub 정보	關於 agentHub
+QQ 群	QQ group	QQグループ	QQ 그룹	QQ 群組
+复制 QQ 群号 {0}	Copy QQ group number {0}	QQグループ番号 {0} をコピー	QQ 그룹 번호 {0} 복사	複製 QQ 群組號碼 {0}
+加入 Discord	Join Discord	Discord に参加	Discord 참여	加入 Discord
+打开 Discord 邀请 {0}	Open Discord invite {0}	Discord の招待リンクを開く {0}	Discord 초대 링크 열기 {0}	開啟 Discord 邀請連結 {0}
+无法打开 Discord 邀请	Couldn’t open the Discord invite	Discord の招待リンクを開けません	Discord 초대 링크를 열 수 없습니다	無法開啟 Discord 邀請連結
+复制链接	Copy link	リンクをコピー	링크 복사	複製連結
 还原	Restore	元のサイズに戻す	이전 크기로	還原
 最大化	Maximize	最大化	최대화	最大化
 最小化	Minimize	最小化	최소화	最小化

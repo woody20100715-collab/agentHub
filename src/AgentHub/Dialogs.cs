@@ -368,11 +368,36 @@ namespace AgentHub
                 using (var process=System.Diagnostics.Process.Start(start)) {}
             } catch (Exception) { Notice("无法打开文件"); }
         }
+        const string QqGroupNumber="1132226438";
+        const string DiscordInvite="https://discord.gg/vEA2KxFy";
+        void OpenDiscordInvite()
+        {
+            try {
+                var start=new System.Diagnostics.ProcessStartInfo(DiscordInvite) { UseShellExecute=true };
+                using (var process=System.Diagnostics.Process.Start(start)) {}
+            } catch (Exception) {
+                ActionNotice("无法打开 Discord 邀请","复制链接",delegate { CopyResult(DiscordInvite); });
+            }
+        }
+        static Button CommunityButton(string title,string value,string icon,string hint,Action click)
+        {
+            var text=Stack(Label(title,13,TextInk,true),Space(RawLabel(value,12.5,Secondary),0,2));
+            var action=Btn(Pair(text,Space(Icon(icon,16,Secondary),6)),click,56,0,Tint,11,null,hint);
+            action.HorizontalContentAlignment=HorizontalAlignment.Stretch;
+            action.Padding=Inset(12,0);
+            return action;
+        }
         void AboutHub()
         {
             var content=Stack(Space(CenterOf(Logo("hub",46)),0,4,0,14),
                 Body(Message("agentHub {0} · 通过本机客户端的后台接口派发任务，收集执行结果，按分工进行复核和汇总。",typeof(Desk).Assembly.GetName().Version.ToString(3)),14,Secondary,23),
                 Space(Body("发送时会将任务、必要的近期对话和所选资料交给团队成员。各客户端自行连接服务，可能消耗额度。请勿输入密钥。",13.5,Muted,22),0,12));
+            var community=Columns(-1,10,-1);
+            Put(community,CommunityButton("QQ 群",QqGroupNumber,"copy",Message("复制 QQ 群号 {0}",QqGroupNumber),
+                delegate { CopyResult(QqGroupNumber); }));
+            Put(community,CommunityButton("加入 Discord",DiscordInvite.Substring("https://".Length),"open",
+                Message("打开 Discord 邀请 {0}",DiscordInvite),OpenDiscordInvite),2);
+            content.Children.Add(Space(community,0,16));
             content.Children.Add(Space(Body("© 2026 woody20100715-collab · "+Translate("保留所有权利。"),12.5,Muted,20),0,14));
             var guides=Row(Press("使用指南",delegate { ReadGuide(GuideFile()); },false,null,32),
                 Space(Press("许可条款",delegate { ReadGuide("LICENSE"); },false,null,32),7));

@@ -8,9 +8,11 @@
 </p>
 <h1 align="center">agentHub</h1>
 <p align="center">Windows에서 로컬 AI 클라이언트에 작업을 나누고 진행 상황과 파일 변경을 한곳에서 확인하세요.</p>
-<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.28 · 독점 소프트웨어</strong></p>
+<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · 독점 소프트웨어</strong></p>
 
 [설치 및 업데이트](#install) · [첫 작업](#start) · [파일 검토](#files) · [소스 빌드](#build) · [저작권](COPYRIGHT.md#ko)
+
+**QQ 그룹** `1132226438` · [Discord 참여하기](https://discord.gg/vEA2KxFy)
 
 ![agentHub 협업 그래프](docs/images/main.png)
 

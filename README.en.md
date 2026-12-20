@@ -8,9 +8,11 @@
 </p>
 <h1 align="center">agentHub</h1>
 <p align="center">Coordinate your local AI clients from one Windows desktop app.</p>
-<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.28 · Proprietary software</strong></p>
+<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · Proprietary software</strong></p>
 
 [Installation](#install) · [First task](#start) · [File review](#files) · [Build from source](#build) · [Copyright](COPYRIGHT.md#en)
+
+**QQ group** `1132226438` · [Join us on Discord](https://discord.gg/vEA2KxFy)
 
 ![agentHub team view](docs/images/main.png)
 

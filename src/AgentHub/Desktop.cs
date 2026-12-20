@@ -19,7 +19,7 @@ using System.Windows.Shell;
 [assembly: AssemblyTitle("agentHub")]
 [assembly: AssemblyProduct("agentHub")]
 [assembly: AssemblyDescription("本机多客户端协作中枢")]
-[assembly: AssemblyVersion("1.6.28.0")]
+[assembly: AssemblyVersion("1.6.29.0")]
 [assembly: AssemblyCopyright("Copyright © 2026 woody20100715-collab. All rights reserved.")]
 
 namespace AgentHub

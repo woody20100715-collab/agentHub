@@ -1,5 +1,13 @@
 # 版本记录
 
+## 1.6.29 · 2026-12-20
+
+- 简体中文　仓库首页和「关于 agentHub」新增 QQ 群号和 Discord 邀请链接。
+- 繁體中文　儲存庫首頁和「關於 agentHub」新增 QQ 群組號碼和 Discord 邀請連結。
+- English　The repository homepage and About agentHub now show the QQ group number and a Discord invite link.
+- 日本語　リポジトリのトップページと「agentHub について」に QQ グループ番号と Discord の招待リンクを追加しました。
+- 한국어　저장소 홈과 ‘agentHub 정보’에 QQ 그룹 번호와 Discord 초대 링크를 추가했습니다.
+
 ## 1.6.28 · 2026-12-20
 
 - 简体中文　仓库首页、版权说明、许可与随附文档支持五种语言。

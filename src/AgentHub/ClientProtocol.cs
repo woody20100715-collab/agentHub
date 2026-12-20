@@ -145,7 +145,7 @@ namespace AgentHub
             }
             public void InitializeCodex()
             {
-                Request("initialize",new {clientInfo=new { name="agent_hub",title="agentHub",version="1.6.28"}});
+                Request("initialize",new {clientInfo=new { name="agent_hub",title="agentHub",version="1.6.29"}});
                 Send(new {method="initialized"});
             }
             public void WaitForReply()

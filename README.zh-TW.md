@@ -8,9 +8,11 @@
 </p>
 <h1 align="center">agentHub</h1>
 <p align="center">在 Windows 上整合本機 AI 用戶端，分配工作、追蹤進度並審閱檔案。</p>
-<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.28 · 專有軟體</strong></p>
+<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · 專有軟體</strong></p>
 
 [安裝與更新](#install) · [開始協作](#start) · [檔案審閱](#files) · [從原始碼建置](#build) · [著作權聲明](COPYRIGHT.md#zh-tw)
+
+**QQ 群組** `1132226438` · [加入 Discord](https://discord.gg/vEA2KxFy)
 
 ![agentHub 協作圖](docs/images/main.png)
 

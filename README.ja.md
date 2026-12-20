@@ -8,9 +8,11 @@
 </p>
 <h1 align="center">agentHub</h1>
 <p align="center">Windows 上の AI クライアントに作業を割り振り、進捗とファイルの変更を一か所で確認。</p>
-<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.28 · 独自ライセンス</strong></p>
+<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · 独自ライセンス</strong></p>
 
 [インストール](#install) · [最初のタスク](#start) · [ファイルの確認](#files) · [ビルド](#build) · [著作権](COPYRIGHT.md#ja)
+
+**QQ グループ** `1132226438` · [Discord に参加](https://discord.gg/vEA2KxFy)
 
 ![agentHub のチーム図](docs/images/main.png)
 

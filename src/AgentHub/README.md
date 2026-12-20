@@ -1,8 +1,14 @@
-# agentHub 1.6.28
+# agentHub 1.6.29
 
 [简体中文](../../README.md) · [繁體中文](../../README.zh-TW.md) · [English](../../README.en.md) · [日本語](../../README.ja.md) · [한국어](../../README.ko.md)
 
 © 2026 woody20100715-collab。保留所有权利。
+
+## 加入社区
+
+**QQ 群** `1132226438` · [加入 Discord](https://discord.gg/vEA2KxFy)
+
+打开「帮助 → 关于 agentHub」，点击 QQ 群号即可复制，点击「加入 Discord」即可打开邀请页面。
 
 ## 关闭窗口和退出
 
