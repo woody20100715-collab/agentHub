@@ -9,7 +9,7 @@
 <h1 align="center">agentHub</h1>
 <p align="center">把任务交给一组本机 AI 客户端，集中查看分工、进度和文件变更。</p>
 <p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · 专有软件</strong></p>
-<p align="center"><a href="src/AgentHub/README.md">使用手册</a> · <a href="docs/BUILD.md">构建指南</a> · <a href="docs/ARCHITECTURE.md">架构</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="LICENSE">许可条款</a></p>
+<p align="center"><a href="docs/USAGE.md">完整使用教程</a> · <a href="docs/BUILD.md">构建指南</a> · <a href="docs/ARCHITECTURE.md">架构</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="LICENSE">许可条款</a></p>
 
 **QQ 群** `1132226438` · [加入 Discord](https://discord.gg/vEA2KxFy)
 
