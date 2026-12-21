@@ -348,7 +348,7 @@ namespace AgentHub
         }
         string GuideFile()
         {
-            return new [] { "README.md","README.en.md","README.ja.md","README.ko.md","README.zh-TW.md" }[languageColumn];
+            return new [] { "README.zh-CN.md","README.md","README.ja.md","README.ko.md","README.zh-TW.md" }[languageColumn];
         }
         void ReadGuide(string name)
         {

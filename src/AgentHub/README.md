@@ -1,6 +1,6 @@
 # agentHub 1.6.29
 
-[简体中文](../../README.md) · [繁體中文](../../README.zh-TW.md) · [English](../../README.en.md) · [日本語](../../README.ja.md) · [한국어](../../README.ko.md)
+[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](../../README.zh-TW.md) · [日本語](../../README.ja.md) · [한국어](../../README.ko.md)
 
 © 2026 woody20100715-collab。保留所有权利。
 

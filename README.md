@@ -1,63 +1,72 @@
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/agentHub-白色.png">
-    <img width="96" src="assets/agentHub-黑色.png" alt="agentHub 标志">
+    <img width="96" src="assets/agentHub-黑色.png" alt="agentHub">
   </picture>
 </p>
 <h1 align="center">agentHub</h1>
-<p align="center">把任务交给一组本机 AI 客户端，集中查看分工、进度和文件变更。</p>
-<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · 专有软件</strong></p>
-<p align="center"><a href="docs/USAGE.md">完整使用教程</a> · <a href="docs/BUILD.md">构建指南</a> · <a href="docs/ARCHITECTURE.md">架构</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="LICENSE">许可条款</a></p>
+<p align="center">Coordinate your local AI clients from one Windows desktop app.</p>
+<p align="center"><strong>Windows 10 / 11 · x64 · v1.6.29 · Proprietary software</strong></p>
 
-**QQ 群** `1132226438` · [加入 Discord](https://discord.gg/vEA2KxFy)
+[Installation](#install) · [First task](#start) · [File review](#files) · [Build from source](#build) · [Copyright](COPYRIGHT.md#en)
 
-![agentHub 协作视图](docs/images/main.png)
+**QQ group** `1132226438` · [Join us on Discord](https://discord.gg/vEA2KxFy)
 
-## 开始一次协作
+![agentHub team view](docs/images/main.png)
 
-1. 在 Windows 上安装并登录要使用的客户端。打开「客户端管理」，依次检查安装、连通性和可用性。
-2. 选择工作文件夹。安排至少一名决策者和一名执行者，按需增加监督者。各角色可根据客户端支持情况选择模型和思考强度。
-3. 在输入框描述任务。可以粘贴文件、拖入附件或使用麦克风听写。
-4. 从协作图查看当前角色和进度。点击结果中的文件，核对绿色新增和红色删除的内容。
-5. 完成审阅后选择接受或拒绝。拒绝时会先确认还原内容。磁盘已有其他修改时会阻止覆盖。
+<a id="install"></a>
+## Installation
 
-agentHub 通过客户端已有的后台入口调用任务，客户端负责登录、模型连接和计费。应用不会把多个模型直接连在一起。不同客户端对模型切换、目录权限和进度展示的支持不同。
+Use the authorized x64 installer or extract the complete portable package. Keep the editor libraries, license files and `voice` folder beside `agentHub.exe`. Before updating, right-click the running app’s tray icon and choose **Quit**. Reopen the installer to repair or uninstall the app. Uninstalling preserves conversations, settings and work files.
 
-## 文件与后台运行
+<a id="start"></a>
+## First task
 
-- **文件工作区** 支持多个标签、目录筛选、代码编辑、图片缩放、PDF 翻页和 Office 文本预览。协作图始终固定在首个标签。
-- **修改审阅** 列表中的新增与删除数字对应打开时展示的文件版本。可回看已保存的版本、跳转到下一处更改或还原修改。
-- **系统托盘** 点击右上角关闭按钮时，当前窗口隐藏，任务继续运行。单击托盘图标恢复，右键选择「退出」彻底关闭。可在「设置 → 常规」关闭此行为。
-- **本地偏好** 支持五种界面语言、深浅色主题、背景照片、通知、快捷键、星轨启动动画和离线语音听写。
+1. Install your preferred clients and sign in through their own interfaces. Open client management and check installation, connectivity and availability.
+2. Choose your working folder and assign at least one planner and one executor. Reviewers are optional. Model and reasoning controls depend on the client.
+3. Describe the task. Paste or attach files, or dictate using the microphone. You can follow each step in the pinned team graph.
+4. Open a file from the response to review additions in green and deletions in red. Accept keeps the written version. Reject asks for confirmation and restores the previous contents if the file has no later edits.
+
+agentHub uses the clients’ background interfaces. Each client manages its own service, authentication and usage charges. Select the interface language in **Settings → General**. Dictation language is configured separately.
+
+<a id="files"></a>
+## File review
+
+Browse the folder, filter names, open several tabs and compare saved versions. Code and text can be edited up to 4 MiB. Images, PDFs and Office documents have preview modes. Use `Ctrl+O` to open, `Ctrl+F` to find, `Ctrl+S` to save and `Ctrl+G` to hide or show the panel. Rapid changes may be grouped.
+
+By default, closing the window keeps tasks running. Click the tray icon to restore the window or right-click it to quit. Turn off **Close to system tray** in General to exit when the window closes.
 
 <details>
-<summary>查看文件审阅、托盘设置和安装界面</summary>
+<summary>View the editor, tray preference and installer</summary>
 
-![文件审阅](docs/images/review.png)
-![常规设置](docs/images/tray.png)
-![安装界面](docs/images/setup.png)
+![File review](docs/images/review.png)
+![Tray preference](docs/images/tray.png)
+![Installation](docs/images/setup.png)
 
 </details>
 
-## 安装与构建
+## Data and permissions
 
-使用授权渠道提供的 Windows x64 安装程序，或将完整运行包解压到本机目录。升级前先从系统托盘退出已运行的版本。额外安装说明见[安装器文档](src/installer/README.md)。
+Local settings, history and encrypted snapshots are stored under `%LOCALAPPDATA%\AgentHub`. Your selected clients receive task text, necessary context and attachments. They may connect to external services. Speech recognition runs locally. Check folder permissions and back up important files before authorizing writes.
 
-从源码构建需要 Windows x64、.NET Framework 4.8、Python 3.11 及以上版本和 Pillow。首次构建会下载并校验编辑器、语音组件和 SDK 引用。详见[构建指南](docs/BUILD.md)。
+<a id="build"></a>
+## Build from source
 
-```powershell
+Use Windows x64, .NET Framework 4.8, Python 3.11 or later and `curl.exe`. The first build downloads pinned dependencies, checks their SHA-256 hashes and generates the particle animation.
+
+~~~powershell
 python -m pip install -r requirements.txt
 .\build.ps1
-```
+~~~
 
-## 数据与权限
+Run `src\AgentHub\bin\AgentHub.exe`. To build a portable ZIP and the offline Windows installer together, use `.\build.ps1 -Archive -Installer` in a fresh output folder. The files appear in `outputs`. SHA-256 verifies integrity. The current build has no Authenticode signature.
 
-聊天、设置、背景和更改记录存放在当前用户的本地目录中。任务提示、必要的历史内容和所选附件会交给本机客户端，客户端可能将这些内容发送到其服务。授权客户端写入前请核对工作目录，并备份重要文件。参见[数据处理说明](docs/PRIVACY.md)。
+## Copyright
 
-## 权利声明
+© 2026 [woody20100715-collab](https://github.com/woody20100715-collab). All rights reserved.
 
-© 2026 [woody20100715-collab](https://github.com/woody20100715-collab)。保留所有权利。
+Unauthorized modifications, redistribution, rebranding, attribution removal and claims of authorship are prohibited, subject to applicable law and the full license. Access to this repository does not grant redistribution rights.
 
-未经许可，禁止对原创部分二次修改、重新发布、换标分发、删除署名或冒充作者。访问本仓库不代表获得发布授权。适用例外和完整条款见[专有许可](LICENSE)、[版权说明](COPYRIGHT.md)与[第三方声明](THIRD_PARTY_NOTICES.md)。
+[License](LICENSE) · [Copyright](COPYRIGHT.md#en) · [Third-party notices](THIRD_PARTY_NOTICES.md)

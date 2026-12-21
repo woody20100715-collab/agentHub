@@ -61,7 +61,7 @@ def build():
             KeyPath='yes' if is_key else 'no')
     files=sorted((path for path in PAYLOAD.rglob('*') if path.is_file()),key=lambda path:str(path).lower())
     required=('agentHub.exe','ICSharpCode.AvalonEdit.dll','DiffPlex.dll','voice/VoiceDecoder.exe',
-              'COPYRIGHT.md','THIRD_PARTY_NOTICES.md','LICENSE','README.md','README.zh-TW.md','README.en.md','README.ja.md','README.ko.md')
+              'COPYRIGHT.md','THIRD_PARTY_NOTICES.md','LICENSE','README.md','README.zh-CN.md','README.zh-TW.md','README.ja.md','README.ko.md')
     if len(files)!=31 or not all((PAYLOAD/path).is_file() for path in required):
         raise ValueError('Unexpected application package')
     inventory=[]

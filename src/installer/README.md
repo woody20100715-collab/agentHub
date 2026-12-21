@@ -1,6 +1,6 @@
 # agentHub Windows 安装器
 
-[简体中文](../../README.md) · [繁體中文](../../README.zh-TW.md) · [English](../../README.en.md) · [日本語](../../README.ja.md) · [한국어](../../README.ko.md)
+[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](../../README.zh-TW.md) · [日本語](../../README.ja.md) · [한국어](../../README.ko.md)
 
 安装器面向 Windows 10 和 11 的 x64 环境，使用系统的 .NET Framework 4.8 和 Windows Installer。发布的 EXE 包含完整的应用程序、文件编辑器和离线听写组件。下载后直接运行安装器即可。
 
