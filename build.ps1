@@ -24,7 +24,7 @@ try {
         $encoding=[Text.UTF8Encoding]::new($true)
         $manual=[IO.File]::ReadAllText((Join-Path $app 'README.md')).Replace('../../README','README')
         [IO.File]::WriteAllText((Join-Path $stage '使用说明.md'),$manual,$encoding)
-        foreach ($guide in @('README.md','README.zh-TW.md','README.en.md','README.ja.md','README.ko.md')) {
+        foreach ($guide in @('README.md','README.zh-CN.md','README.zh-TW.md','README.ja.md','README.ko.md')) {
             $body=[IO.File]::ReadAllText((Join-Path $PSScriptRoot $guide))
             $body=$body -replace '(?s)<p align="center">\s*<picture>.*?</picture>\s*</p>', ''
             $body=$body -replace '(?s)<details>.*?</details>', ''

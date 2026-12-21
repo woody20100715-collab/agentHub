@@ -1,6 +1,6 @@
 # agentHub 完整使用教程
 
-[返回首页](../README.md) · [繁體中文](../README.zh-TW.md) · [English](../README.en.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md)
+[English](../README.md) · [返回首页](../README.zh-CN.md) · [繁體中文](../README.zh-TW.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md)
 
 本文是 agentHub 的完整中文使用教程，适用于 Windows 10/11 x64 和 v1.6.29。教程覆盖安装、客户端配置、协作分工、文件审阅、数据迁移、语音听写和常见故障处理。
 
